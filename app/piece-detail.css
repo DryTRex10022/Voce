@@ -1,0 +1,197 @@
+/* Repertoire detail · one spacing rhythm for actions, resources and reading. */
+.piece-detail-layout {
+  --piece-gutter: clamp(14px, 2.45vw, 26px);
+  --piece-interval: clamp(16px, 2.2vw, 24px);
+  min-inline-size: 0;
+}
+.shell .piece-detail-layout .piece-buttons {
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: var(--control-gap);
+  margin: var(--piece-interval) 0;
+}
+.piece-detail-layout .piece-buttons button { flex: 0 1 auto; }
+.piece-score-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--control-gap) var(--piece-interval);
+  padding: clamp(12px, 1.65vw, 20px) var(--piece-gutter);
+  border: 1px solid var(--surface-edge);
+  border-radius: var(--radius-panel);
+  background: var(--surface);
+}
+.piece-score-main {
+  display: flex;
+  flex: 1 1 210px;
+  min-inline-size: 0;
+  align-items: flex-start;
+  gap: 12px;
+}
+.piece-file-symbol {
+  width: var(--control-height);
+  min-width: var(--control-height);
+  height: var(--control-height);
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-field);
+  background: var(--control-active);
+  color: var(--gold);
+}
+.piece-score-copy { min-inline-size: 0; overflow-wrap: anywhere; }
+.piece-score-copy h3 {
+  margin: 0;
+  color: var(--ink);
+  font: 500 var(--size-subhead)/1.1 var(--serif);
+}
+.piece-score-copy p { margin: 4px 0 0; font-size: .875rem; line-height: 1.45; color: var(--muted); }
+.piece-score-copy .score-links { gap: 4px 10px; }
+.piece-score-copy .score-links :is(a,button) { min-height: var(--control-height); }
+.shell .piece-detail-layout .notebook {
+  container: piece-notebook / inline-size;
+  margin: var(--piece-interval) 0;
+  padding: var(--piece-gutter);
+  border: 1px solid var(--surface-edge);
+  border-radius: var(--radius-panel);
+  background: var(--surface);
+}
+.piece-notebook-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-block-end: 14px;
+}
+.piece-notebook-header h3 {
+  color: var(--ink);
+  font: 500 clamp(1.7rem, 3.2vw, 2.1rem)/1.1 var(--serif);
+  letter-spacing: -.025em;
+}
+.piece-notebook-header small { display: block; margin-top: 5px; color: var(--muted); }
+.piece-notebook-main-action,
+.piece-notebook-tools,
+.piece-reading-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px var(--control-gap); }
+.piece-notebook-tools { margin-block-end: 12px; }
+.shell .piece-notebook-tools .btn {
+  min-height: var(--control-height);
+  padding-inline: 12px;
+  font-size: .875rem;
+  font-weight: 500;
+  color: var(--body);
+  background: transparent;
+  border-color: var(--hair);
+  white-space: normal;
+}
+.shell .piece-notebook-tools .btn[aria-expanded=true] {
+  background: var(--control-active);
+  border-color: var(--surface-edge-hover);
+  color: var(--gold);
+}
+.piece-pronunciation {
+  min-inline-size: 0;
+  margin-block: 4px 16px;
+  border-block: 1px solid var(--hair);
+}
+.shell .piece-pronunciation > summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 8px 10px;
+  min-height: var(--control-height);
+  padding: 8px 4px;
+  color: var(--body);
+  cursor: pointer;
+  font: 500 .875rem/1.35 var(--sans);
+  list-style: none;
+  border-radius: 6px;
+}
+.piece-pronunciation > summary::-webkit-details-marker { display: none; }
+.piece-pronunciation > summary :is(svg,small) { color: var(--muted); }
+.piece-pronunciation > summary small { font-size: .75rem; font-variant-numeric: tabular-nums; }
+.piece-disclosure-icon { grid-column: 4; }
+.piece-pronunciation[open] .piece-disclosure-icon { transform: rotate(180deg); }
+.piece-pronunciation[open] > summary { border-bottom: 1px solid var(--hair); }
+.piece-pronunciation-body { padding: 12px 4px 16px; }
+.shell .piece-pronunciation label.piece-audio-upload {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  max-width: 100%;
+  min-height: var(--control-height);
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--control-radius);
+  color: var(--body);
+  cursor: pointer;
+  font-size: .875rem;
+}
+.piece-audio-upload:focus-within { outline: 2px solid var(--gold); outline-offset: 3px; }
+.piece-audio-upload:has(input:disabled) { opacity: .5; cursor: default; }
+.piece-audio-upload > input[type=file] {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  border: 0;
+  clip-path: inset(50%);
+}
+.piece-reading-controls { display: grid; min-inline-size: 0; gap: 8px; }
+.shell .piece-text-layers {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-radius: 24px;
+}
+.shell .piece-text-layers > button {
+  min-height: var(--control-height);
+  min-inline-size: 0;
+  padding: 5px 4px;
+  color: var(--muted);
+  font-size: .875rem;
+  text-align: center;
+  overflow-wrap: normal;
+}
+.shell .piece-text-layers:not([data-selected]) > button[aria-pressed=true] {
+  color: var(--gold);
+  background: var(--control-active);
+}
+.piece-text-layers-mobile { display: none; }
+.piece-reading-actions { justify-content: space-between; }
+.shell .piece-reading-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--control-height);
+  padding-inline: 8px;
+  font-size: .875rem;
+  color: var(--muted);
+}
+.shell .piece-reading-actions button[aria-pressed=true] { color: var(--gold); }
+.piece-reading-text {
+  margin: 12px 0 0;
+  padding: 7px 0 0;
+  border-top: 1px solid var(--hair);
+  max-inline-size: 67ch;
+}
+.piece-reading-text article { padding: 9px 0; }
+.piece-reading-text .original { line-height: 1.42; }
+.piece-text-empty { margin: 14px 0 2px; color: var(--muted); }
+@container piece-notebook (max-width: 31rem) {
+  .shell .piece-text-layers { display: none; }
+  .piece-text-layers-mobile { display: block; }
+  .piece-text-layers-mobile .select { width: 100%; }
+}
+@media (max-width: 520px) {
+  .piece-score-card > .btn { margin-inline-start: calc(var(--control-height) + 12px); }
+  .piece-notebook-main-action .btn { padding-inline: 11px; }
+}
+@media (min-width: 720px) {
+  .shell dialog:has(.panel:not([hidden]) > .piece-detail-layout) {
+    width: min(760px, calc(100vw - 48px));
+  }
+}

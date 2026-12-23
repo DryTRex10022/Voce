@@ -1,0 +1,120 @@
+{
+  "version": "1.0-draft",
+  "status": "pending_owner_approval",
+  "purpose": "Classical sung diction; reference-constrained transcription, not a complete phonetic engine",
+  "strict_mode": true,
+  "output": {
+    "preserve_original_lines": true,
+    "ipa_brackets": true,
+    "show_source_per_segment": true,
+    "allow_manual_edit": true,
+    "preserve_original_source_ipa": true
+  },
+  "verification_labels": [
+    "exact_reference_match",
+    "dictionary_verified",
+    "rule_derived",
+    "manual_approved",
+    "needs_review"
+  ],
+  "missing_evidence": "Return null IPA for unresolved segments, with reason and alternatives only if supported by an approved source. Never label inferred output dictionary_verified.",
+  "context": {
+    "required_when_relevant": [
+      "neighboring_words",
+      "word_stress",
+      "morphology",
+      "score_syllables",
+      "phrase_breaks"
+    ],
+    "corrections": "Store approved correction with word, context, source, profile version and date; do not generalize a contextual correction automatically."
+  },
+  "normalization": {
+    "encoding": "UTF-8",
+    "unicode": "NFC",
+    "legacy_pdf_glyphs": "Reject private-use characters in imported IPA until visually checked and mapped to standard Unicode. Keep original source separately."
+  },
+  "language": "German",
+  "sources": [
+    {
+      "id": "de_sample",
+      "file": "Ideal german ipa.pdf",
+      "pages": "1–2",
+      "role": "preferred display and personal pronunciation examples"
+    },
+    {
+      "id": "de_chart",
+      "file": "German-Charts.pdf",
+      "pages": "1–4",
+      "role": "supplemental lyric diction, only nonconflicting rules"
+    },
+    {
+      "id": "duden",
+      "role": "exclusive external lexical authority",
+      "access": "manual verified entries or authorized integration only; not connected or verified"
+    }
+  ],
+  "priority": {
+    "lexical": "Duden verified entry; if absent mark lexical verification missing",
+    "display": "de_sample",
+    "supplement": "de_chart only where compatible with approved personal standard",
+    "conflict": "show both and require approval; never silently mix or claim Duden verification"
+  },
+  "format": {
+    "length": ":",
+    "primary_stress": "'",
+    "syllable_separator": null,
+    "diphthongs": {
+      "ei/ai": "aɪ̯",
+      "au": "aʊ̯"
+    }
+  },
+  "rules": [
+    [
+      "de_sample",
+      1,
+      "Use sample diphthong notation rather than chart aːe and aːo when displaying the personal profile."
+    ],
+    [
+      "de_sample",
+      1,
+      "Use [ɐ] in attested unstressed -er endings and [ɐ̯] in attested vocalized postvocalic r; preserve consonantal [r] where evidenced."
+    ],
+    [
+      "de_sample",
+      1,
+      "Preserve attested syllabic [n̩] where applicable; flag conflicts with full [ən] for singing rather than generalizing."
+    ],
+    [
+      "de_chart",
+      2,
+      "Distinguish ich-Laut [ç] and ach-Laut [x] according to context."
+    ],
+    [
+      "de_chart",
+      2,
+      "Apply final devoicing where verified; use lexical and morpheme boundaries."
+    ],
+    [
+      "de_chart",
+      3,
+      "Treat -ig pronunciations contextually; do not extrapolate without lexical verification."
+    ],
+    [
+      "de_chart",
+      4,
+      "Distinguish initial sp/st from medial occurrences; observe morpheme boundaries."
+    ],
+    [
+      "de_chart",
+      4,
+      "Recognize sch, ss/ß, w and z; use the verified lexical entry where present."
+    ]
+  ],
+  "review_queue": [
+    "German sample and chart disagree on diphthongs, syllable dots, length/stress notation and some endings.",
+    "eu/äu notation is not attested in the personal sample; owner must approve.",
+    "Glottal stop policy is not established by the sample.",
+    "Some sample vowel lengths and chart rows may need correction; do not treat either as infallible.",
+    "Duden access and entries have not been verified; never assert Duden verification without actual evidence."
+  ]
+}

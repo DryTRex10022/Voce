@@ -1,0 +1,61 @@
+{
+  "actsCopy": [
+    "In the church of Sant’Andrea della Valle, the escaped political prisoner Cesare Angelotti seeks refuge. Mario Cavaradossi, a painter working on a portrait of Mary Magdalene, recognizes him and agrees to help. Tosca arrives and, seeing signs that another woman has been there, becomes momentarily jealous; Mario reassures her and they plan to meet later that evening. Scarpia enters, investigates Angelotti’s escape and quickly senses that Tosca’s possessive nature can be manipulated. By planting suspicion in her mind, he pushes her to follow Mario, hoping she will lead him to Angelotti’s hiding place. The act ends with Scarpia’s terrifying vow to possess Tosca while church bells, choir and orchestra swell around him.",
+    "At the Palazzo Farnese, Scarpia questions Tosca while Mario is arrested and tortured offstage. Tosca tries to resist, but when she hears Mario’s cries of pain she reveals Angelotti’s hiding place. News arrives that Napoleon has actually won at Marengo, and Mario openly celebrates the victory, sealing his fate. Left alone with Tosca, Scarpia offers a bargain: he will spare Mario if Tosca submits to him. Desperate and revolted, she appears to accept. He writes a safe-conduct pass and promises a mock execution for Mario. As Scarpia reaches for her, Tosca seizes a knife and kills him, then places candles beside the body in a ritual gesture of dignity and horror.",
+    "Before dawn at Castel Sant’Angelo, Mario reflects on love and impending death. Tosca arrives and tells him that Scarpia is dead and that the execution will only be simulated. She joyfully explains how he must pretend to fall when the soldiers fire, imagining a future of freedom beyond Rome. But Scarpia has deceived her: the firing squad uses real bullets, and Mario is killed. When Scarpia’s murder is discovered and Tosca is cornered, she refuses capture and throws herself from the battlements, proclaiming that she will meet Scarpia before God."
+  ],
+  "music_highlights": [
+    "Recondita armonia",
+    "Non la sospiri la nostra casetta",
+    "Te Deum",
+    "Vissi d’arte",
+    "E lucevan le stelle",
+    "O dolci mani"
+  ],
+  "overview": "A celebrated singer is drawn into a brutal struggle with the chief of police when state power, jealousy and desire close in around her lover. Love, faith, art and political violence collide in one of Puccini’s most concentrated tragedies.",
+  "genre": "Opera",
+  "acts": 3,
+  "duration_minutes": 125,
+  "premiere_date": "14 January 1900",
+  "based_on": "La Tosca by Victorien Sardou",
+  "setting_place": "Rome, Italy",
+  "setting_time": "June 1800, during the Napoleonic wars",
+  "historical_context": "Set against political unrest after the Battle of Marengo, the opera intertwines private love with public violence. Puccini transforms Sardou’s historical melodrama into a tightly concentrated music drama built on theatrical momentum, stark emotional contrasts and vivid orchestral color.",
+  "principal_characters": [
+    {
+      "name": "Floria Tosca",
+      "voice_type": "Soprano",
+      "description": "A famous singer: passionate, devout, jealous and capable of terrible courage."
+    },
+    {
+      "name": "Mario Cavaradossi",
+      "voice_type": "Tenor",
+      "description": "A painter and liberal sympathizer, generous and idealistic."
+    },
+    {
+      "name": "Baron Scarpia",
+      "voice_type": "Baritone",
+      "description": "Chief of police: politically powerful, sadistic, manipulative and predatory."
+    },
+    {
+      "name": "Cesare Angelotti",
+      "voice_type": "Bass",
+      "description": "An escaped political prisoner and former Roman consul."
+    },
+    {
+      "name": "Spoletta",
+      "voice_type": "Tenor",
+      "description": "Scarpia’s agent, efficient and morally compromised."
+    },
+    {
+      "name": "Sciarrone",
+      "voice_type": "Bass",
+      "description": "A police officer in Scarpia’s service."
+    },
+    {
+      "name": "The Sacristan",
+      "voice_type": "Bass",
+      "description": "A comic yet socially revealing church official."
+    }
+  ]
+}

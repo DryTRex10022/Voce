@@ -1,0 +1,48 @@
+dialog:has(.panel:not([hidden]) .opera-detail.immersive){width:min(1360px,96vw);background:#0c0b0c}
+.panel:has(.immersive){padding:0}
+.opera-detail.immersive{--edge:clamp(18px,5vw,76px);position:relative;padding:0 var(--edge) 44px;color:#f5ebdb;font-family:var(--sans)}
+.immersive .modal-head{position:absolute;top:10px;right:12px;z-index:3}
+.immersive .modal-head>div:first-child{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.immersive .modal-head button,.opera-world .air{background:#0c0b0cbd;color:#efdcbb;border-radius:24px}
+.opera-world{position:relative;isolation:isolate;margin:0 calc(-1 * var(--edge));padding:clamp(76px,7vw,114px) var(--edge) 40px;min-height:min(42vw,600px);display:flex;align-items:center}
+.opera-sky,.opera-sky:after,.embers,.embers b{position:absolute;inset:0}
+.opera-sky{overflow:hidden;background-size:cover;background-position:68% top;z-index:-1}
+.opera-sky:after{content:'';background:linear-gradient(0deg,#0c0b0c,transparent 30%),linear-gradient(90deg,#090809ed,#090809af 35%,transparent 68%)}
+.embers b{animation:votive 3.7s ease-in-out infinite alternate}
+.embers i{position:absolute;width:2px;height:2px;background:#ffdb8d;border-radius:50%;box-shadow:0 0 5px #ffae42;animation:drift linear infinite}
+.embers[data-paused=true]>*{animation-play-state:paused}
+@keyframes votive{from{opacity:.26}to{opacity:.82}}
+@keyframes drift{0%,100%{opacity:0}50%{opacity:.7}100%{transform:translate(20px,-100px)}}
+.opera-copy{width:min(49%,510px);text-shadow:0 1px 5px #000}
+.opera-copy strong{font:400 clamp(10px,1vw,14px) var(--sans);letter-spacing:.34em;text-transform:uppercase;color:#e3c18c}
+.opera-name{margin:3px 0 15px -.04em}
+.opera-facts{display:flex;flex-wrap:wrap;gap:6px 12px;color:#ebcc99;font-size:14px}
+.opera-facts span+span:before{content:'·';margin-right:12px}
+.immersive p:not(.notes){font:400 19px/1.44 var(--serif);color:#e3dace}
+.immersive .opera-copy p{font-size:clamp(19px,1.58vw,23px);color:#fff3e4;margin:20px 0 0}
+.opera-world .air{position:absolute;bottom:0;right:var(--edge);font:13px var(--sans);min-height:44px;padding:0 12px}
+.immersive .op-summary>div>:not(.op-actions){display:none}
+.immersive .op-summary{margin:-40px 130px 0 0;position:relative}
+.immersive .op-actions{margin:0;min-height:44px}
+.immersive .op-tabs{display:flex;flex-wrap:wrap;gap:0 2vw;margin:14px 0 28px}
+.immersive .op-tabs button{font-family:var(--sans);flex:auto}
+.folio{display:grid;grid-template-columns:1.25fr 1.15fr 1fr;border-bottom:1px solid #cfaa7038;padding:4px 0 24px}
+.folio section{padding-right:2vw}
+.folio section+section{padding-left:3vw;border-left:1px solid #cfaa7038}
+.immersive.opera-detail h3:not(.op-summary h3){font:italic 400 29px var(--serif);color:#e3bf87;margin:24px 0 12px}
+.immersive.opera-detail .folio section h3:first-child{margin-top:0}
+.folio p{margin:8px 0}
+.folio small{display:block;color:#ceae81;font:13px var(--sans)}
+[data-reduce=true] .embers,[data-reduce=true] .air{display:none}
+@media(prefers-reduced-motion:reduce){.embers,.opera-world .air{display:none}}
+@media(max-width:950px){.opera-sky{background-position:59% top}.opera-copy{width:53%}.opera-sky:after{background:linear-gradient(0deg,#0c0b0c,transparent 42%),linear-gradient(90deg,#090809ef,#090809ad 43%,transparent 75%)}}
+@media(max-width:720px){
+.opera-world{padding-top:48vw;padding-bottom:50px}
+.opera-sky{height:72vw;background-position:right top}
+.opera-sky:after{background:linear-gradient(0deg,#0c0b0c,transparent 58%),linear-gradient(90deg,#09080977,transparent)}
+.opera-copy{width:100%}.opera-name{font-size:88px}.opera-facts{gap:4px 7px;font-size:13px}.opera-facts span+span:before{margin-right:7px}
+.folio{display:block}.folio section+section{padding:18px 0 0;border:0}
+.immersive .op-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.immersive .op-tabs button{font-size:13px;padding:2px}
+.immersive .op-actions{gap:0 12px}
+}

@@ -1,0 +1,169 @@
+/* Separate Tenebris edition. Original artwork, routes, forms and record shapes remain. */
+@font-face {
+  font-family: Manrope; src:url('/fonts/Manrope-Latin.woff2') format('woff2');
+  font-weight:400 800; font-display:swap;
+}
+.shell.tenebris-edition {
+  --edition-type:Manrope,Inter,system-ui,sans-serif;
+  --sans:var(--edition-type);
+  --edition-ink:#f2e7dc; --edition-fill:#c89e79; --edition-edge:#b8977741;
+  --edition-muted:#c0b5ac; --edition-base:#090909; --edition-panel:#161413;
+  --edition-tone:#dab6931a; --edition-focus:#e2bf9e;
+  --control-track:#13110fe8; --control-active:#c9a48324;
+  --surface-edge:#b8977738; --surface-edge-hover:#dab69371;
+  --size-overview:clamp(3.35rem,6.65vw,6.6rem);
+  --size-section:clamp(2.85rem,6.05vw,6rem);
+  --radius-editorial:25px; --radius-collection:23px; --radius-panel:24px;
+  --rail-radius:0px; --rail-selected:#dab6931a; --rail-hover:#dab69313;
+  --rail-width:clamp(206px,16.3vw,239px);
+  background:var(--edition-base);color:var(--edition-ink);font-family:var(--edition-type);
+}
+.shell.tenebris-edition[data-appearance=charcoal] {
+  --edition-base:#171513;--edition-panel:#221d19;--edition-tone:#dab69322;
+}
+.tenebris-edition .edition-strip {
+  min-height:69px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:0 var(--px);border-bottom:1px solid var(--edition-edge);font-size:.8rem;color:var(--edition-muted);
+}
+.tenebris-edition .edition-strip b{color:var(--edition-ink)}
+.tenebris-edition .edition-strip span span{padding-inline:6px;color:var(--bronze)}
+.tenebris-edition .edition-label{
+  color:var(--gold);font-size:.64rem;letter-spacing:.13em;text-transform:uppercase;
+  border:1px solid var(--edition-edge);border-radius:100px;padding:5px 10px;white-space:nowrap;
+}
+.shell.tenebris-edition .home h1,.shell.tenebris-edition .inner h1{
+  color:var(--edition-ink);font-family:var(--edition-type);font-weight:560;
+  line-height:.97;letter-spacing:-.073em;text-wrap:pretty;
+}
+.shell.tenebris-edition .home h1{max-width:min(100%,11.2em);margin:18px 0 0}
+.shell.tenebris-edition .home .wrap{
+  min-height:clamp(385px,38vw,505px);padding-block:52px 63px;display:flex;flex-direction:column;justify-content:center;
+}
+.shell.tenebris-edition .inner .wrap{min-height:clamp(235px,23vw,324px)}
+.shell.tenebris-edition .home .backdrop{background-position:66% 45%}
+.shell.tenebris-edition .home .backdrop:after,
+.shell.tenebris-edition .inner .backdrop[data-section]::after{
+  background:linear-gradient(0deg,var(--edition-base),transparent 54%),
+    linear-gradient(90deg,var(--edition-base) 0%,#090909da 25%,#09090950 66%,#09090910);
+}
+.tenebris-edition .edition-intro{
+  margin-top:17px;max-width:40ch;font-size:clamp(.94rem,1.3vw,1.125rem);line-height:1.55;color:var(--body);
+}
+.shell.tenebris-edition .home .hero-actions{margin-top:22px}
+.shell.tenebris-edition .home .hero-actions .btn{letter-spacing:normal;text-transform:none;font-weight:750;font-size:.85rem}
+.shell.tenebris-edition .btn.gold{background:var(--edition-fill);color:#1c120d}
+.shell.tenebris-edition .btn.gold:hover{background:#dab693}
+.shell.tenebris-edition .btn.outline{border-color:var(--edition-edge);background:#100d0b90}
+.shell.tenebris-edition :is(.btn,.air,.pw-practice,.pw-tabs button){border-radius:var(--control-radius)}
+.shell.tenebris-edition :is(.pw-practice,.pw-practice:hover){background:var(--edition-fill);color:#1c120d}
+.shell.tenebris-edition :is(h2,h3,.card h2,.card-head h2,.modal-head h2,.pw-hero h2,.op-info h2){
+  font-family:var(--edition-type);letter-spacing:-.048em;font-weight:600;
+}
+.shell.tenebris-edition .pw-hero h2{line-height:1.07}
+.shell.tenebris-edition :is(.piece-workspace,.pwm-section){--pw-accent:#e0bb97}
+.shell.tenebris-edition .immersive .opera-name{
+  font-family:var(--edition-type);font-weight:560;text-transform:none;transform:none;
+  width:100%;font-size:clamp(2.9rem, min(var(--fit,21cqi),7vw),7rem);letter-spacing:-.07em;
+}
+.shell.tenebris-edition .immersive .opera-copy p{font-family:var(--edition-type);font-size:clamp(1rem,1.5vw,1.3rem)}
+.tenebris-edition .edition-section-heading{margin-bottom:16px;padding-top:16px;border-top:1px solid var(--edition-edge)}
+.tenebris-edition .edition-section-heading h2{font-size:clamp(1.7rem,3vw,2.65rem)}
+.shell.tenebris-edition .edition-shortcuts .ten-cards{margin-bottom:29px;gap:15px}
+.shell.tenebris-edition .edition-shortcuts .ten-cards button{min-height:clamp(156px,15vw,220px)}
+.shell.tenebris-edition .edition-shortcuts .ten-cards span{font-family:var(--edition-type);font-weight:690;font-size:clamp(1.15rem,1.7vw,1.55rem);letter-spacing:-.055em}
+.shell.tenebris-edition .edition-shortcuts .ten-cards small{min-height:0;margin-top:3px;letter-spacing:0;text-transform:none}
+.shell.tenebris-edition .opera-card{background:var(--edition-panel)}
+.shell.tenebris-edition .opera-card .op-poster .opera-key{object-position:72% center}
+.shell.tenebris-edition .opera-card .op-info h2{font-size:clamp(1rem,1.4vw,1.22rem);letter-spacing:-.035em}
+.shell.tenebris-edition .rep-page>.catalogue.card{
+  padding:0;background:transparent;border:0;box-shadow:none;
+}
+.shell.tenebris-edition .rep-page>.catalogue .list-switch{border-top:1px solid var(--edition-edge);padding-top:16px}
+.shell.tenebris-edition .rep-page .piece-row:hover{background-color:var(--edition-tone)}
+.shell.tenebris-edition :is(.op-search input[type=search],.cr-filters input[type=search]){border-radius:100px}
+.shell.tenebris-edition :is(.cr-feature,.cr-monitor){background:var(--edition-panel);border-color:var(--edition-edge)}
+.shell.tenebris-edition .cr-feature{margin-top:16px}
+.shell.tenebris-edition .cr-row .cr-day{color:var(--gold);font-variant-numeric:tabular-nums}
+.shell.tenebris-edition #studio-nav .brand{
+  flex-direction:row;align-items:center;gap:10px;font:800 1.65rem/1 var(--edition-type);letter-spacing:-.07em;
+}
+.shell.tenebris-edition #studio-nav .brand img{width:24px}
+@media(min-width:951px){
+  .shell.tenebris-edition{--rail:var(--rail-width)}
+  .shell.tenebris-edition.compact-rail{--rail:76px}
+  .shell.tenebris-edition #studio-nav{inset:0 auto 0 0;width:var(--rail);background:#0b0a0a;border-right:1px solid var(--edition-edge);box-shadow:none}
+  .shell.tenebris-edition #studio-nav .aside-head{justify-content:flex-start;padding:24px 19px 16px}
+  .shell.tenebris-edition #studio-nav .fold{top:15px;right:9px}
+  .shell.tenebris-edition.compact-rail #studio-nav .aside-head{padding-inline:0;justify-content:center}
+  .shell.tenebris-edition.compact-rail #studio-nav .brand{font-size:0;gap:0}
+}
+@media(max-width:950px){
+  .shell.tenebris-edition #studio-nav{--rail-radius:24px}
+  .tenebris-edition .edition-strip{display:none}
+}
+@media(max-width:720px){
+  .shell.tenebris-edition{--size-overview:clamp(2.65rem,9.25vw,4.65rem);--size-section:clamp(2.55rem,9.8vw,4.25rem)}
+  .shell.tenebris-edition .home .wrap{min-height:355px;padding-block:42px}
+  .shell.tenebris-edition .inner .wrap{min-height:clamp(188px,47vw,250px)}
+  .shell.tenebris-edition .home .backdrop{background-position:68% 48%}
+  .shell.tenebris-edition .edition-shortcuts .ten-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .shell.tenebris-edition .edition-shortcuts .ten-cards button{min-height:133px}
+  .shell.tenebris-edition .immersive .opera-name{font-size:clamp(2.65rem,12.5vw,4.3rem);overflow-wrap:anywhere}
+}
+.tenebris-edition .edition-collection{display:grid;min-width:0;gap:21px}
+.tenebris-edition .edition-collection.has-featured{grid-template-columns:minmax(0,1.35fr) minmax(200px,.65fr);align-items:start}
+.tenebris-edition .edition-collection-list{min-width:0}
+.tenebris-edition .edition-feature-piece{
+  position:static;min-width:0;display:block;padding:0;border:1px solid var(--edition-edge);
+  border-radius:var(--radius-panel);background:var(--edition-panel);overflow:hidden;
+}
+.tenebris-edition .edition-feature-piece img{display:block;width:100%;height:145px;object-fit:cover;object-position:center 42%}
+.tenebris-edition .edition-feature-piece>div{padding:16px}
+.tenebris-edition .edition-feature-piece h3{margin:5px 0 0;overflow-wrap:anywhere}
+.tenebris-edition .edition-feature-piece p{margin:4px 0 12px;color:var(--edition-muted)}
+@media(max-width:850px){.tenebris-edition .edition-collection.has-featured{grid-template-columns:1fr}}
+
+/* Overview: editorial metrics, with link-style labels rather than extra button surfaces. */
+.shell.tenebris-edition .studio-progress {
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  border:0;padding:0;gap:clamp(10px,1.35vw,22px);
+  margin-block:0 clamp(24px,3vw,42px);
+}
+.shell.tenebris-edition .studio-progress > button {
+  display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:7px;
+  min-block-size:88px;padding:8px 4px;
+  border:0;background:transparent;box-shadow:none;
+}
+.shell.tenebris-edition .studio-progress .progress-label {
+  display:block;max-inline-size:100%;padding:0 2px;color:var(--edition-muted);
+  font-size:.875rem;font-weight:650;letter-spacing:normal;line-height:1.35;text-transform:none;
+  text-decoration:underline;text-decoration-color:var(--surface-edge-hover);
+  text-underline-offset:.26em;overflow-wrap:anywhere;
+}
+.shell.tenebris-edition .studio-progress > button > strong {
+  max-inline-size:100%;color:var(--edition-ink);font-weight:620;font-size:clamp(1.35rem,2.4vw,2.25rem);
+  line-height:1.12;letter-spacing:-.037em;white-space:normal;overflow-wrap:anywhere;
+}
+.shell.tenebris-edition .studio-progress > button:is(:hover,:focus-visible) {
+  background:transparent;box-shadow:none;transform:none;
+}
+.shell.tenebris-edition .studio-progress > button:is(:hover,:focus-visible) .progress-label {
+  color:var(--edition-focus);text-decoration-color:currentColor;
+}
+.shell.tenebris-edition .studio-progress > button:focus-visible {outline:none}
+.shell.tenebris-edition .studio-progress > button:focus-visible .progress-label {
+  outline:2px solid currentColor;outline-offset:3px;
+}
+.shell.tenebris-edition .dashboard {column-gap:clamp(22px,3vw,42px)}
+.shell.tenebris-edition .dashboard > .card {
+  background:transparent;border:0;border-top:1px solid var(--edition-edge);border-radius:0;
+  box-shadow:none;padding:var(--surface-pad) 0 0;
+}
+.shell.tenebris-edition .dashboard .activity .select.compact select {
+  min-height:44px;border-radius:var(--control-radius);border-color:var(--edition-edge);
+}
+.shell.tenebris-edition .dashboard .current .piece-row {border-radius:0}
+@media (max-width:720px) {
+  .shell.tenebris-edition .studio-progress{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:12px}
+  .shell.tenebris-edition .studio-progress > button{min-block-size:88px}
+}

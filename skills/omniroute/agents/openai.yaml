@@ -1,0 +1,15 @@
+interface:
+  display_name: omniroute
+  short_description: 'Use only for explicit OmniRoute setup, authorized model-routing
+    evaluation, or VOCE
+
+    API cost analysis. Do not change the existing provider during ordinary VOCE development.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

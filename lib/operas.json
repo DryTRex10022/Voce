@@ -1,0 +1,3290 @@
+[
+  {
+    "id": "boris-godunov",
+    "title": "Борис Годунов",
+    "translation": "Boris Godunov",
+    "composer": "Modest Mussorgsky",
+    "librettist": "Modest Mussorgsky",
+    "language": "Russian",
+    "period": "Romantic",
+    "composed": "1868–69 · revised 1871–72",
+    "premiere": "8 Feb 1874 · Mariinsky Theatre, St Petersburg (27 Jan O.S.)",
+    "duration": 155,
+    "setting": "Russia and the Polish–Lithuanian Commonwealth, 1598–1605",
+    "context": "Mussorgsky drew on Pushkin’s drama and Karamzin’s history of Russia. The chorus takes the part of the people at a moment of dynastic crisis.",
+    "plot": "Boris accepts the crown. A runaway monk assumes the identity of the dead heir Dmitry, and a story about the child’s death follows Boris into the throne room.",
+    "edition": "The 1869 score has four parts and seven tableaux. The 1872 revision adds the Polish scenes and Kromy, rewrites the royal apartments and omits St Basil’s. A score containing both crowd scenes combines versions. Check the orchestration separately from the scene order.",
+    "roles": [
+      {
+        "name": "Boris Godunov",
+        "voices": [
+          "Bass",
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Fyodor",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Xenia",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Vasily Shuysky",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Shchelkalov",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Pimen",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Grigory / False Dmitry",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Varlaam",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Missail",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Innkeeper",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Holy Fool",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Marina Mniszech",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Rangoni",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "Prologue · Novodevichy and the Kremlin",
+        "summary": "The crowd is told to beg Boris to rule. Bells accompany his coronation, but he confesses his unease."
+      },
+      {
+        "act": "I · Cell and frontier inn",
+        "summary": "Pimen recalls the murder in Uglich. Grigory learns the prince would be his age. At the inn, Varlaam sings of Kazan and exposes Grigory’s false reading of the warrant."
+      },
+      {
+        "act": "II · The royal apartments",
+        "summary": "Boris comforts his children. Shuysky describes the dead boy. The clock strikes and Boris sees the child."
+      },
+      {
+        "act": "III · Sandomierz",
+        "summary": "Rangoni presses Marina to use the pretender. At the fountain she binds their romance to his pursuit of the throne."
+      },
+      {
+        "act": "IV · Duma and Kromy",
+        "summary": "Pimen tells of a miraculous cure at the boy’s tomb. Boris bids Fyodor farewell and dies. At Kromy the crowd follows the pretender. The Holy Fool remains."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/repertoire/opera/godunov_2026/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Boris_Godunov_(Mussorgsky,_Modest)"
+      },
+      {
+        "name": "Libretto · Russian transliteration",
+        "url": "https://www.opera-arias.com/mussorgsky/boris-godunov/libretto/"
+      },
+      {
+        "name": "Parallel reading guide · English",
+        "url": "https://operaforme.com/en/boris-godunov"
+      },
+      {
+        "name": "Stage history · Mikhailovsky Theatre",
+        "url": "https://mikhailovsky.ru/en/press/news/the_stage_history_of_boris_godunov/"
+      },
+      {
+        "name": "1869 libretto · La Scala",
+        "url": "https://www.teatroallascala.org/static/upload/bor/boris-godunov_libretto.pdf#page=1"
+      }
+    ],
+    "art": 0,
+    "alternate": [
+      {
+        "act": "I · Monastery and coronation",
+        "summary": "At Novodevichy the crowd calls for Boris. In the Kremlin bells announce the new tsar."
+      },
+      {
+        "act": "II · Cell and frontier inn",
+        "summary": "Pimen tells Grigory about Dmitry. At the Lithuanian frontier Varlaam reads the warrant and Grigory escapes."
+      },
+      {
+        "act": "III · The royal apartments",
+        "summary": "Family business gives way to Shuysky’s account of the dead prince. Boris is overcome by visions."
+      },
+      {
+        "act": "IV · St Basil’s and the Duma",
+        "summary": "Outside the cathedral the Holy Fool confronts Boris. In the council chamber Pimen’s testimony precedes Boris’s farewell and death."
+      }
+    ]
+  },
+  {
+    "id": "magic-flute",
+    "title": "Die Zauberflöte",
+    "translation": "The Magic Flute",
+    "composer": "Wolfgang Amadeus Mozart",
+    "librettist": "Emanuel Schikaneder",
+    "language": "German",
+    "period": "Classical",
+    "composed": "1791",
+    "premiere": "30 Sep 1791 · Theater auf der Wieden, Vienna",
+    "duration": 180,
+    "setting": "A mythical realm of temples, forests and mountains",
+    "context": "Viennese popular theatre mixes spoken dialogue, spectacular machinery and ritual. Schikaneder created the role of Papageno.",
+    "plot": "Tamino sets out to rescue Pamina from Sarastro. As he learns whom to trust, Pamina becomes his partner in the trials.",
+    "edition": "K. 620. The original German Singspiel includes speech. The score catalogue distinguishes early Simrock prints from later vocal reductions.",
+    "roles": [
+      {
+        "name": "Sarastro",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Tamino",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Pamina",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Queen of the Night",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Papageno",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Papagena",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Monostatos",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Speaker",
+        "voices": [
+          "Bass-baritone"
+        ]
+      },
+      {
+        "name": "First Lady",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Second Lady",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Third Lady",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "First Armoured Man",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Second Armoured Man",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · The portrait and the temples",
+        "summary": "The Queen gives Tamino his mission. Papageno meets Pamina. At the three gates the Speaker challenges Tamino’s assumptions. Sarastro separates the lovers for their trials."
+      },
+      {
+        "act": "II · Silence, fire and water",
+        "summary": "Sarastro invokes Isis and Osiris. The Queen demands vengeance. Sarastro answers Pamina with In diesen heil’gen Hallen. The lovers pass through fire and water while Papageno finds Papagena."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/repertoire/opera/fleita1/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Die_Zauberfl%C3%B6te,_K.620_(Mozart,_Wolfgang_Amadeus)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/mozart/die-zauberflote/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/mozart/die-zauberflote/libretto/english/"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "don-giovanni",
+    "title": "Don Giovanni",
+    "translation": "Don Juan",
+    "composer": "Wolfgang Amadeus Mozart",
+    "librettist": "Lorenzo Da Ponte",
+    "language": "Italian",
+    "period": "Classical",
+    "composed": "1787 · additions in 1788",
+    "premiere": "29 Oct 1787 · Estates Theatre, Prague",
+    "duration": 205,
+    "setting": "Seville, in a legendary Spanish past",
+    "context": "Da Ponte and Mozart turned the Don Juan story into a dramma giocoso with a comic servant and a supernatural judge.",
+    "plot": "After killing Donna Anna’s father, Giovanni pursues new conquests until the dead man accepts his invitation to dinner.",
+    "edition": "K. 527. Prague 1787 and Vienna 1788 differ. Ottavio’s Dalla sua pace and Elvira’s Mi tradì belong to the Vienna additions.",
+    "roles": [
+      {
+        "name": "Don Giovanni",
+        "voices": [
+          "Baritone",
+          "Bass-baritone"
+        ]
+      },
+      {
+        "name": "Leporello",
+        "voices": [
+          "Bass",
+          "Bass-baritone"
+        ]
+      },
+      {
+        "name": "Commendatore",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Donna Anna",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Don Ottavio",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Donna Elvira",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Masetto",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Zerlina",
+        "voices": [
+          "Soprano"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Garden and ballroom",
+        "summary": "The Commendatore dies. Leporello shows Elvira the catalogue. Giovanni targets Zerlina at her wedding and escapes exposure at the ball."
+      },
+      {
+        "act": "II · Disguises and supper",
+        "summary": "Master and servant trade cloaks. At the cemetery the statue nods. It arrives at supper and demands repentance. Giovanni refuses."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/repertoire/opera/dongiov/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Don%20Giovanni,%20K.527%20(Mozart,%20Wolfgang%20Amadeus)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/mozart/don-giovanni/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/mozart/don-giovanni/libretto/english/"
+      }
+    ],
+    "art": 2
+  },
+  {
+    "id": "figaro",
+    "title": "Le nozze di Figaro",
+    "translation": "The Marriage of Figaro",
+    "composer": "Wolfgang Amadeus Mozart",
+    "librettist": "Lorenzo Da Ponte",
+    "language": "Italian",
+    "period": "Classical",
+    "composed": "1785–86",
+    "premiere": "1 May 1786 · Burgtheater, Vienna",
+    "duration": 195,
+    "setting": "The Almaviva estate near Seville, late eighteenth century",
+    "context": "Da Ponte adapted the second play in Beaumarchais’s Figaro trilogy. The barber of the earlier story now works in the Count’s household.",
+    "plot": "Figaro and Susanna need to outwit their employer before they can marry. The Countess helps them expose the Count’s infidelity.",
+    "edition": "K. 492. The Vienna revival of 1789 supplied alternative arias for Susanna. Check the chosen numbers against the 1786 score.",
+    "roles": [
+      {
+        "name": "Figaro",
+        "voices": [
+          "Bass",
+          "Bass-baritone"
+        ]
+      },
+      {
+        "name": "Susanna",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Count Almaviva",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Countess Almaviva",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Cherubino",
+        "voices": [
+          "Mezzo-soprano",
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Marcellina",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Bartolo",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Basilio",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Don Curzio",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Barbarina",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Antonio",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · A room for the couple",
+        "summary": "Susanna explains why the Count gave them this room. Cherubino is discovered and sent to the army."
+      },
+      {
+        "act": "II · The Countess’s chamber",
+        "summary": "Cherubino jumps from the window. Susanna emerges from the closet, forcing everyone to improvise."
+      },
+      {
+        "act": "III · The hall",
+        "summary": "A lawsuit reveals Figaro’s parents. Susanna and the Countess arrange a meeting by letter. The weddings proceed."
+      },
+      {
+        "act": "IV · The garden",
+        "summary": "The women exchange clothes. Figaro recognises Susanna by her voice. The Count begs his wife for forgiveness."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/playbill/2026/11/10/3_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Le_nozze_di_Figaro,_K.492_(Mozart,_Wolfgang_Amadeus)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/mozart/le-nozze-di-figaro/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/mozart/le-nozze-di-figaro/libretto/english/"
+      }
+    ],
+    "art": 3
+  },
+  {
+    "id": "cosi",
+    "title": "Così fan tutte",
+    "translation": "All Women Do the Same",
+    "composer": "Wolfgang Amadeus Mozart",
+    "librettist": "Lorenzo Da Ponte",
+    "language": "Italian",
+    "period": "Classical",
+    "composed": "1789–90",
+    "premiere": "26 Jan 1790 · Burgtheater, Vienna",
+    "duration": 210,
+    "setting": "Naples, late eighteenth century",
+    "context": "The last Mozart–Da Ponte opera builds an experiment in fidelity around six soloists. Despina plays two additional identities within the plot.",
+    "plot": "Alfonso wagers that two sisters will accept new lovers. He sends their fiancés back in disguise, each courting the other’s beloved.",
+    "edition": "K. 588. Mozart replaced Guglielmo’s Rivolgete a lui lo sguardo with Non siate ritrosi. The former survives as K. 584.",
+    "roles": [
+      {
+        "name": "Don Alfonso",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Despina",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Fiordiligi",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Dorabella",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Ferrando",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Guglielmo",
+        "voices": [
+          "Baritone"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · A wager in Naples",
+        "summary": "Alfonso stages a military departure. The disguised men return as foreigners. Despina impersonates a doctor after a feigned poisoning."
+      },
+      {
+        "act": "II · The wedding contract",
+        "summary": "The sisters choose partners. Despina returns as a notary. A military march announces the soldiers and the men reveal the wager."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/playbill/2026/11/23/1_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Cos%C3%AC_fan_tutte,_K.588_(Mozart,_Wolfgang_Amadeus)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/mozart/cosi-fan-tutte/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/mozart/cosi-fan-tutte/libretto/english/"
+      }
+    ],
+    "art": 4
+  },
+  {
+    "id": "seraglio",
+    "title": "Die Entführung aus dem Serail",
+    "translation": "The Abduction from the Seraglio",
+    "composer": "Wolfgang Amadeus Mozart",
+    "librettist": "Gottlieb Stephanie the Younger after Christoph Friedrich Bretzner",
+    "language": "German",
+    "period": "Classical",
+    "composed": "1781–82",
+    "premiere": "16 Jul 1782 · Burgtheater, Vienna",
+    "duration": 230,
+    "setting": "Pasha Selim’s seaside estate in the Ottoman Empire",
+    "context": "Written for Vienna’s German-language theatre, this Singspiel gives Selim spoken dialogue and Osmin a demanding low bass part.",
+    "plot": "Belmonte and Pedrillo plan an escape for Konstanze and Blonde. Osmin catches them, leaving their fate to Selim.",
+    "edition": "K. 384. Spoken scenes connect the musical numbers. Early prints date from 1785–86. Dialogue and cuts vary with the production.",
+    "roles": [
+      {
+        "name": "Osmin",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Belmonte",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Konstanze",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Blonde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Pedrillo",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Selim",
+        "voices": [
+          "Spoken"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Outside the palace",
+        "summary": "Belmonte encounters Osmin and finds his servant Pedrillo. He gains entry in the guise of an architect."
+      },
+      {
+        "act": "II · The garden",
+        "summary": "Blonde resists Osmin. Konstanze stands firm before Selim. Pedrillo gets Osmin drunk and the couples reunite."
+      },
+      {
+        "act": "III · Midnight",
+        "summary": "A serenade signals the escape. Osmin catches the fugitives. Selim learns Belmonte’s parentage and chooses mercy."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/repertoire/opera/serail/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Die_Entfuhrung_aus_dem_Serail_(Mozart,_Wolfgang_Amadeus)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/mozart/die-entf%C3%BChrung-aus-dem-serail/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/mozart/die-entf%C3%BChrung-aus-dem-serail/libretto/english/"
+      }
+    ],
+    "art": 5
+  },
+  {
+    "id": "don-carlos",
+    "title": "Don Carlos",
+    "translation": "Don Carlo",
+    "composer": "Giuseppe Verdi",
+    "librettist": "Joseph Méry and Camille du Locle after Friedrich Schiller",
+    "language": "French",
+    "period": "Romantic",
+    "composed": "1866–67 · revisions through 1886",
+    "premiere": "11 Mar 1867 · Paris Opéra, Salle Le Peletier",
+    "duration": 260,
+    "setting": "France and Spain under Philip II, sixteenth century",
+    "context": "The Paris commission brought Schiller’s drama into French grand opera. Its public ceremonies frame private collisions between church, crown and family.",
+    "plot": "Carlos loves Élisabeth, who must marry his father. His friend Posa channels the prince’s turmoil into the cause of Flanders.",
+    "edition": "Paris 1867 has five acts in French. Milan 1884 has four in Italian and omits Fontainebleau. Modena 1886 restores Fontainebleau. Below is the five-act path. The timed example and linked parallel text are Italian.",
+    "roles": [
+      {
+        "name": "Philippe II / Filippo II",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Grand Inquisiteur / Grande Inquisitore",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Carlos / Carlo",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Rodrigue / Rodrigo",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Élisabeth / Elisabetta",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Princesse Eboli",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Moine / Frate",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Thibault / Tebaldo",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Comte de Lerme",
+        "voices": [
+          "Tenor"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Fontainebleau",
+        "summary": "Carlos and Élisabeth meet in the forest. News arrives that peace requires her to marry Philip."
+      },
+      {
+        "act": "II · Saint-Just and the monastery garden",
+        "summary": "Posa swears friendship to Carlos and gains the king’s confidence."
+      },
+      {
+        "act": "III · Garden and public square",
+        "summary": "Carlos mistakes Eboli for the queen. At the auto-da-fé he draws his sword and Posa disarms him."
+      },
+      {
+        "act": "IV · The king’s study and prison",
+        "summary": "Philip confronts the Grand Inquisitor. Eboli confesses. Posa takes the blame and is shot."
+      },
+      {
+        "act": "V · Saint-Just",
+        "summary": "The lovers say farewell by the emperor’s tomb. A mysterious monk intervenes."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/playbill/2024/12/28/2_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Don%20Carlos%20(Verdi,%20Giuseppe)"
+      },
+      {
+        "name": "Libretto · Italian version",
+        "url": "https://www.opera-arias.com/verdi/don-carlo/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/verdi/don-carlo/libretto/english/"
+      },
+      {
+        "name": "1867 French libretto · Corago",
+        "url": "https://corago.unibo.it/libretto/0001167451"
+      }
+    ],
+    "art": 6
+  },
+  {
+    "id": "boccanegra",
+    "title": "Simon Boccanegra",
+    "translation": "Simon Boccanegra",
+    "composer": "Giuseppe Verdi",
+    "librettist": "Francesco Maria Piave · revision by Arrigo Boito",
+    "language": "Italian",
+    "period": "Romantic",
+    "composed": "1857 · revised 1881",
+    "premiere": "12 Mar 1857 · La Fenice, Venice",
+    "duration": 180,
+    "setting": "Genoa and its coast, fourteenth century",
+    "context": "A drama by Antonio García Gutiérrez provided the story of a seafarer elected doge during a struggle between patricians and plebeians.",
+    "plot": "Simon finds his lost daughter under another name. His enemy Fiesco learns the truth only as poison takes effect.",
+    "edition": "The 1881 La Scala revision adds the Council Chamber confrontation. This guide follows that revision. The separate 1857 libretto lets you compare the first finale.",
+    "roles": [
+      {
+        "name": "Simon Boccanegra",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Jacopo Fiesco / Andrea",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Amelia Grimaldi / Maria",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Gabriele Adorno",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Paolo Albiani",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Pietro",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "Prologue · Genoa",
+        "summary": "Fiesco mourns Maria. Simon cannot return their missing granddaughter. The people proclaim him doge."
+      },
+      {
+        "act": "I · Garden and Council Chamber",
+        "summary": "Twenty-five years later, a portrait identifies Amelia as Simon’s daughter. In council, Simon forces Paolo to curse the unknown kidnapper."
+      },
+      {
+        "act": "II · Doge’s apartments",
+        "summary": "Paolo poisons the water. Gabriele nearly kills Simon before discovering Amelia’s parentage."
+      },
+      {
+        "act": "III · Palace by the sea",
+        "summary": "Fiesco and Simon reconcile. Simon blesses the couple, names Gabriele his successor and dies."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/playbill/2026/7/12/2_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Simon_Boccanegra_(Verdi,_Giuseppe)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/verdi/simon-boccanegra/libretto/"
+      },
+      {
+        "name": "English translation · Library record",
+        "url": "https://catalog.freelibrary.org/Record/767914/Description"
+      },
+      {
+        "name": "1857 libretto · Italian",
+        "url": "https://www.librettidopera.it/zpdf/boccanegra1857_bn.pdf#page=1"
+      }
+    ],
+    "art": 7
+  },
+  {
+    "id": "macbeth",
+    "title": "Macbeth",
+    "translation": "Macbeth",
+    "composer": "Giuseppe Verdi",
+    "librettist": "Francesco Maria Piave with Andrea Maffei",
+    "language": "Italian",
+    "period": "Romantic",
+    "composed": "1846–47 · revised 1865",
+    "premiere": "14 Mar 1847 · Teatro della Pergola, Florence",
+    "duration": 175,
+    "setting": "Scotland and the English border, eleventh century",
+    "context": "Verdi’s first Shakespeare opera divides the witches into three choral groups. Its Paris revision reshaped several major scenes.",
+    "plot": "A prophecy drives Macbeth to murder. Each new assurance of safety prompts another crime until the warnings come true.",
+    "edition": "Florence 1847 and Paris 1865 have different endings. The revision includes La luce langue and a ballet. Macbeth’s death aria belongs to the first version.",
+    "roles": [
+      {
+        "name": "Macbeth",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Lady Macbeth",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Banco",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Macduff",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Malcolm",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Dama",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Medico",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Heath and castle",
+        "summary": "The witches greet Macbeth as king. Lady Macbeth presses him to kill Duncan during the night."
+      },
+      {
+        "act": "II · Park and banquet",
+        "summary": "Banco senses danger. His son escapes the ambush. Banco’s ghost takes Macbeth’s place at the feast."
+      },
+      {
+        "act": "III · The cavern",
+        "summary": "The apparitions promise Macbeth safety and reveal Banco’s royal descendants."
+      },
+      {
+        "act": "IV · Refugees and battle",
+        "summary": "Macduff grieves. Lady Macbeth sleepwalks. Malcolm’s army advances behind branches and Macduff defeats Macbeth."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/playbill/2026/2/19/1_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Macbeth_(Verdi,_Giuseppe)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/verdi/macbeth/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/verdi/macbeth/libretto/english/"
+      }
+    ],
+    "art": 8
+  },
+  {
+    "id": "rigoletto",
+    "title": "Rigoletto",
+    "translation": "Rigoletto",
+    "composer": "Giuseppe Verdi",
+    "librettist": "Francesco Maria Piave",
+    "language": "Italian",
+    "period": "Romantic",
+    "composed": "1850–51",
+    "premiere": "11 Mar 1851 · La Fenice, Venice",
+    "duration": 180,
+    "setting": "Mantua, sixteenth century",
+    "context": "Censorship moved Victor Hugo’s story of a French king and his jester to a ducal court in Mantua.",
+    "plot": "Rigoletto hires an assassin to avenge his daughter. Gilda’s choice turns his plan against him.",
+    "edition": "The opera premiered in three acts. La maledizione was a working title. The published score and the earlier Hugo play differ in names and setting.",
+    "roles": [
+      {
+        "name": "Rigoletto",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Gilda",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Duke of Mantua",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Sparafucile",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Maddalena",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Monterone",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Giovanna",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Marullo",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Borsa",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Count Ceprano",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Palace and street",
+        "summary": "Monterone curses the jester. Rigoletto meets Sparafucile. The Duke woos Gilda and courtiers abduct her."
+      },
+      {
+        "act": "II · The court",
+        "summary": "Gilda tells her father what happened. He vows revenge while she asks for mercy."
+      },
+      {
+        "act": "III · The inn",
+        "summary": "A quartet exposes the Duke’s infidelity. Gilda returns in disguise to save him. Rigoletto opens the sack and finds his daughter."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/playbill/2025/6/21/3_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Rigoletto_(Verdi,_Giuseppe)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/verdi/rigoletto/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/verdi/rigoletto/libretto/english/"
+      },
+      {
+        "name": "Score catalogue · Wise Music",
+        "url": "https://www.wisemusicclassical.com/work/34163/Rigoletto--Giuseppe-Verdi/"
+      }
+    ],
+    "art": 9
+  },
+  {
+    "id": "aida",
+    "title": "Aida",
+    "translation": "Aida",
+    "composer": "Giuseppe Verdi",
+    "librettist": "Antonio Ghislanzoni",
+    "language": "Italian",
+    "period": "Romantic",
+    "composed": "1870–71",
+    "premiere": "24 Dec 1871 · Khedivial Opera House, Cairo",
+    "duration": 215,
+    "setting": "Memphis and Thebes in ancient Egypt",
+    "context": "Commissioned for Cairo, the work grew from a scenario associated with the Egyptologist Auguste Mariette. The huge public ceremonies give way to an intimate final duet.",
+    "plot": "Aida, an enslaved Ethiopian princess, loves the commander of Egypt’s army. Her father forces her to seek a military secret.",
+    "edition": "The Cairo premiere preceded the 1872 La Scala staging. The longer overture prepared for Milan was set aside in favour of the prelude.",
+    "roles": [
+      {
+        "name": "Aida",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Amneris",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Radamès",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Amonasro",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Ramfis",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "King of Egypt",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Priestess",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Messenger",
+        "voices": [
+          "Tenor"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Memphis",
+        "summary": "Radamès is chosen to lead Egypt’s army. Aida recoils from her own wish for his victory."
+      },
+      {
+        "act": "II · Palace and triumph",
+        "summary": "Amneris tests Aida. Among the captives Aida recognises her father. The king awards Radamès the hand of Amneris."
+      },
+      {
+        "act": "III · The Nile",
+        "summary": "Amonasro overhears the route of the army. Radamès surrenders to the priests."
+      },
+      {
+        "act": "IV · Trial and tomb",
+        "summary": "Amneris pleads in vain. Radamès finds Aida beside him in the sealed chamber."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/repertoire/opera/aida/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Aida_(Verdi,_Giuseppe)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/verdi/aida/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/verdi/aida/libretto/english/"
+      }
+    ],
+    "art": 10
+  },
+  {
+    "id": "nabucco",
+    "title": "Nabucco",
+    "translation": "Nebuchadnezzar",
+    "composer": "Giuseppe Verdi",
+    "librettist": "Temistocle Solera",
+    "language": "Italian",
+    "period": "Romantic",
+    "composed": "1841–42",
+    "premiere": "9 Mar 1842 · La Scala, Milan",
+    "duration": 155,
+    "setting": "Jerusalem and Babylon, sixth century BCE",
+    "context": "Verdi’s third opera draws on the biblical exile. Political power passes between the Babylonian ruler and the woman raised as his daughter.",
+    "plot": "Nabucco loses his reason after proclaiming himself divine. Abigaille takes his crown and condemns his daughter Fenena with the Hebrew captives.",
+    "edition": "The title Nabucodonosor appears in early sources. The score names four parts, each introduced by a biblical epigraph.",
+    "roles": [
+      {
+        "name": "Nabucco",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Zaccaria",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Abigaille",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Fenena",
+        "voices": [
+          "Mezzo-soprano",
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Ismaele",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "High Priest of Baal",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Abdallo",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Anna",
+        "voices": [
+          "Soprano"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Jerusalem",
+        "summary": "Zaccaria holds Fenena hostage. Ismaele saves her as Nabucco takes the temple."
+      },
+      {
+        "act": "II · The impious one",
+        "summary": "Abigaille discovers the secret of her birth. A thunderbolt strikes Nabucco and she takes the crown."
+      },
+      {
+        "act": "III · Prophecy",
+        "summary": "The captive king signs a death warrant. By the Euphrates the exiles sing Va, pensiero and Zaccaria prophesies Babylon’s fall."
+      },
+      {
+        "act": "IV · The broken idol",
+        "summary": "Nabucco prays and recovers. He stops the execution and frees the Hebrews."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/repertoire/opera/nabukko_1/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Nabucco_(Verdi,_Giuseppe)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/verdi/nabucco/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/verdi/nabucco/libretto/english/"
+      }
+    ],
+    "art": 11
+  },
+  {
+    "id": "onegin",
+    "title": "Евгений Онегин",
+    "translation": "Eugene Onegin",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "librettist": "Pyotr Ilyich Tchaikovsky and Konstantin Shilovsky",
+    "language": "Russian",
+    "period": "Romantic",
+    "composed": "1877–78",
+    "premiere": "29 Mar 1879 · Maly Theatre, Moscow (17 Mar O.S.)",
+    "duration": 220,
+    "setting": "A Russian country estate and St Petersburg, early nineteenth century",
+    "context": "Tchaikovsky selected seven lyrical scenes from Pushkin’s verse novel. Moscow Conservatory students gave the first performance.",
+    "plot": "Tatyana writes to Onegin and is turned down. Years later he discovers his love for her after she has married Prince Gremin.",
+    "edition": "The composer made changes in 1880, 1885 and 1891. The Jurgenson scores document several stages of publication.",
+    "roles": [
+      {
+        "name": "Yevgeny Onegin / Онегин",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Tatyana / Татьяна",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Olga",
+        "voices": [
+          "Contralto",
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Lensky / Ленский",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Prince Gremin / Гремин",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Larina",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Filippyevna",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Triquet",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Zaretsky",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Captain",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · The estate, bedroom and garden",
+        "summary": "Lensky introduces Onegin. Tatyana spends the night writing. Onegin returns to lecture her on self-control."
+      },
+      {
+        "act": "II · Name day and mill",
+        "summary": "Onegin dances with Olga. Lensky challenges him and dies in the duel."
+      },
+      {
+        "act": "III · St Petersburg",
+        "summary": "Gremin speaks of his love for Tatyana. In private she admits she still loves Onegin and chooses to remain faithful."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/repertoire/opera/onegin/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Eugene_Onegin_(Tchaikovsky,_Pyotr_Ilyich)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/tchaikovsky/eugene-onegin/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/tchaikovsky/eugene-onegin/libretto/english/"
+      }
+    ],
+    "art": 12
+  },
+  {
+    "id": "rusalka",
+    "title": "Rusalka",
+    "translation": "The Water Nymph",
+    "composer": "Antonín Dvořák",
+    "librettist": "Jaroslav Kvapil",
+    "language": "Czech",
+    "period": "Late Romantic",
+    "composed": "1900",
+    "premiere": "31 Mar 1901 · National Theatre, Prague",
+    "duration": 200,
+    "setting": "A forest lake and a prince’s castle, fairy-tale time",
+    "context": "Kvapil drew on European tales of water spirits. A recurring lake setting connects the human court to the world of the water goblin.",
+    "plot": "Rusalka trades speech for human form. When the Prince turns away, the bargain leaves her between two worlds.",
+    "edition": "Op. 114, B. 203. Compare the orchestral material with the 1905 Urbánek vocal score. The Prince and Foreign Princess have no personal names.",
+    "roles": [
+      {
+        "name": "Vodník / Water Goblin",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Rusalka",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Prince",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Ježibaba",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Foreign Princess",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Gamekeeper",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Kitchen Boy",
+        "voices": [
+          "Soprano"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · The lake",
+        "summary": "Vodník hears Rusalka’s wish. She sings to the moon and takes Ježibaba’s potion. The Prince discovers her."
+      },
+      {
+        "act": "II · Castle festivities",
+        "summary": "The Foreign Princess draws the Prince away. Vodník laments his daughter’s fate and takes her back."
+      },
+      {
+        "act": "III · The lake",
+        "summary": "Rusalka refuses to kill the Prince to break the spell. When he returns, he begs for the fatal kiss."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/repertoire/opera/rusalka/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Rusalka,_Op.114_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/dvorak/rusalka/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/dvorak/rusalka/libretto/english/"
+      }
+    ],
+    "art": 13
+  },
+  {
+    "id": "faust",
+    "title": "Faust",
+    "translation": "Faust",
+    "composer": "Charles Gounod",
+    "librettist": "Jules Barbier and Michel Carré",
+    "language": "French",
+    "period": "Romantic",
+    "composed": "1856–59",
+    "premiere": "19 Mar 1859 · Théâtre Lyrique, Paris",
+    "duration": 200,
+    "setting": "A German town in the early modern period",
+    "context": "The librettists drew on Goethe and Carré’s play Faust et Marguerite. The Paris Opéra later required a ballet.",
+    "plot": "Méphistophélès offers Faust youth in return for his service after death. Marguerite bears the consequences of their bargain.",
+    "edition": "The 1859 staging used dialogue. Later recitatives and the 1869 Paris Opéra ballet are among the main differences between performing versions.",
+    "roles": [
+      {
+        "name": "Faust",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Marguerite",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Méphistophélès",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Valentin",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Siébel",
+        "voices": [
+          "Mezzo-soprano",
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Marthe",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Wagner",
+        "voices": [
+          "Baritone"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · The study",
+        "summary": "Faust calls on the devil and signs the pact after seeing a vision of Marguerite."
+      },
+      {
+        "act": "II · The fair",
+        "summary": "Valentin entrusts his sister to Siébel. Méphistophélès sings of the golden calf. Marguerite declines Faust’s escort."
+      },
+      {
+        "act": "III · Garden",
+        "summary": "Flowers and jewels compete for Marguerite’s attention. Faust returns after nightfall."
+      },
+      {
+        "act": "IV · Church and street",
+        "summary": "Marguerite seeks refuge in prayer. Valentin confronts Faust, is wounded and curses his sister."
+      },
+      {
+        "act": "V · Mountain and prison",
+        "summary": "Faust abandons the revels to rescue Marguerite. She rejects flight and appeals to heaven."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/repertoire/opera/faust/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Faust_(Gounod,_Charles)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/gounod/faust/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/gounod/faust/libretto/english/"
+      }
+    ],
+    "art": 14
+  },
+  {
+    "id": "carmen",
+    "title": "Carmen",
+    "translation": "Carmen",
+    "composer": "Georges Bizet",
+    "librettist": "Henri Meilhac and Ludovic Halévy",
+    "language": "French",
+    "period": "Romantic",
+    "composed": "1873–74",
+    "premiere": "3 Mar 1875 · Opéra-Comique, Paris",
+    "duration": 200,
+    "setting": "Seville and the surrounding mountains, early nineteenth century",
+    "context": "Mérimée’s novella became an opéra comique with spoken dialogue. The crowd in the arena remains audible during the final confrontation.",
+    "plot": "Don José abandons his regiment for Carmen. When she refuses to resume their relationship, he kills her outside the arena.",
+    "edition": "The Paris version uses dialogue. Ernest Guiraud supplied recitatives after Bizet’s death. Consult the production score before numbering cues.",
+    "roles": [
+      {
+        "name": "Carmen",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Don José",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Micaëla",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Escamillo",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Zuniga",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Moralès",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Frasquita",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Mercédès",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Le Dancaïre",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Le Remendado",
+        "voices": [
+          "Tenor"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Tobacco factory",
+        "summary": "Carmen throws José a flower. He lets her escape after a fight."
+      },
+      {
+        "act": "II · Lillas Pastia’s tavern",
+        "summary": "Escamillo makes his entrance. José defies Zuniga and joins the smugglers."
+      },
+      {
+        "act": "III · Mountain pass",
+        "summary": "Carmen reads the cards. Micaëla arrives with news of José’s mother."
+      },
+      {
+        "act": "IV · Arena",
+        "summary": "The procession enters. Carmen returns José’s ring and refuses to leave with him."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/playbill/2026/11/1/1_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Carmen_(Bizet,_Georges)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/bizet/carmen/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/bizet/carmen/libretto/english/"
+      }
+    ],
+    "art": 15
+  },
+  {
+    "id": "barber",
+    "title": "Il barbiere di Siviglia",
+    "translation": "The Barber of Seville",
+    "composer": "Gioachino Rossini",
+    "librettist": "Cesare Sterbini",
+    "language": "Italian",
+    "period": "Romantic",
+    "composed": "1816",
+    "premiere": "20 Feb 1816 · Teatro Argentina, Rome",
+    "duration": 190,
+    "setting": "Seville, eighteenth century",
+    "context": "The first play in Beaumarchais’s trilogy supplies the plot. Rossini’s Figaro helps the couple later seen as Count and Countess in Mozart’s opera.",
+    "plot": "Almaviva courts Rosina under a false name. Figaro helps him outmanoeuvre her guardian Bartolo before the marriage contract can be signed.",
+    "edition": "First performed as Almaviva, ossia L’inutile precauzione. Rosina was written for a low female voice. Later soprano adaptations transpose music.",
+    "roles": [
+      {
+        "name": "Figaro",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Count Almaviva / Lindoro",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Rosina",
+        "voices": [
+          "Mezzo-soprano",
+          "Contralto"
+        ]
+      },
+      {
+        "name": "Bartolo",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Don Basilio",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Berta",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Fiorello",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Officer",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Street and Bartolo’s house",
+        "summary": "Almaviva serenades Rosina. Basilio recommends slander. A disguised soldier provokes an uproar."
+      },
+      {
+        "act": "II · The lesson and the ladder",
+        "summary": "Almaviva returns as a music teacher. Basilio is bribed to leave. During the storm the lovers escape Bartolo’s control and sign the contract."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/playbill/2020/1/26/2_1300/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Il_Barbiere_di_Siviglia_(Rossini,_Gioacchino)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/rossini/il-barbiere-di-siviglia/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/rossini/il-barbiere-di-siviglia/libretto/english/"
+      }
+    ],
+    "art": 16
+  },
+  {
+    "id": "boheme",
+    "title": "La bohème",
+    "translation": "Bohemian Life",
+    "composer": "Giacomo Puccini",
+    "librettist": "Luigi Illica and Giuseppe Giacosa",
+    "language": "Italian",
+    "period": "Late Romantic",
+    "composed": "1893–96",
+    "premiere": "1 Feb 1896 · Teatro Regio, Turin",
+    "duration": 145,
+    "setting": "Latin Quarter of Paris, around 1830",
+    "context": "Puccini’s collaborators turned Henri Murger’s stories into four pictures of precarious artistic life. Arturo Toscanini conducted the premiere.",
+    "plot": "A lost key brings Mimì and Rodolfo together. Poverty and illness lead them to separate before a final reunion in the attic.",
+    "edition": "The four tableaux were published by Ricordi. A planned additional scene concerning Mimì’s departure was left out of the final opera.",
+    "roles": [
+      {
+        "name": "Mimì",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Rodolfo",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Musetta",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Marcello",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Colline",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Schaunard",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Benoît",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Alcindoro",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Parpignol",
+        "voices": [
+          "Tenor"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · The attic",
+        "summary": "Four friends evade their landlord. Mimì asks for a light and Rodolfo finds her key."
+      },
+      {
+        "act": "II · Café Momus",
+        "summary": "Musetta draws Marcello’s attention and leaves Alcindoro to pay the bill."
+      },
+      {
+        "act": "III · The tollgate",
+        "summary": "Mimì overhears Rodolfo explaining his fear for her health. They postpone their separation until spring."
+      },
+      {
+        "act": "IV · The attic",
+        "summary": "Musetta brings Mimì home. Colline takes his coat to pawn. Rodolfo is the last to understand she has died."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/playbill/2026/7/13/1_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/La_boh%C3%A8me,_S.67_(Puccini,_Giacomo)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/puccini/la-boheme/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/puccini/la-boheme/libretto/english/"
+      }
+    ],
+    "art": 17
+  },
+  {
+    "id": "tosca",
+    "title": "Tosca",
+    "translation": "Tosca",
+    "composer": "Giacomo Puccini",
+    "librettist": "Luigi Illica and Giuseppe Giacosa",
+    "language": "Italian",
+    "period": "Late Romantic",
+    "composed": "1895–99",
+    "premiere": "14 Jan 1900 · Teatro Costanzi, Rome",
+    "duration": 190,
+    "setting": "Rome, June 1800, during the Battle of Marengo",
+    "context": "The opera follows Sardou’s play through three real Roman landmarks. Conflicting reports from the battlefield reverse the balance of power.",
+    "plot": "Scarpia uses Tosca’s jealousy to hunt an escaped prisoner. She bargains for Cavaradossi’s life, unaware that the promised escape is a deception.",
+    "edition": "Ricordi’s 1900 publication follows the three Roman locations. The police chief’s orders about the execution are crucial to the final act.",
+    "roles": [
+      {
+        "name": "Floria Tosca",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Mario Cavaradossi",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Baron Scarpia",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Cesare Angelotti",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Sacristan",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Spoletta",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Sciarrone",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Jailer",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Sant’Andrea della Valle",
+        "summary": "Angelotti hides in the church. Scarpia sends Tosca after the painter as the Te Deum begins."
+      },
+      {
+        "act": "II · Palazzo Farnese",
+        "summary": "Tosca reveals the hiding place under pressure. Scarpia signs a safe conduct and Tosca kills him."
+      },
+      {
+        "act": "III · Castel Sant’Angelo",
+        "summary": "Cavaradossi writes a farewell. The execution is real. Pursued by the police, Tosca leaps from the rampart."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/playbill/2026/7/29/2_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Tosca_(Puccini,_Giacomo)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/puccini/tosca/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/puccini/tosca/libretto/english/"
+      }
+    ],
+    "art": 18
+  },
+  {
+    "id": "dutchman",
+    "title": "Der fliegende Holländer",
+    "translation": "The Flying Dutchman",
+    "composer": "Richard Wagner",
+    "librettist": "Richard Wagner",
+    "language": "German",
+    "period": "Romantic",
+    "composed": "1840–41",
+    "premiere": "2 Jan 1843 · Court Theatre, Dresden",
+    "duration": 150,
+    "setting": "The Norwegian coast, in a seafaring legend",
+    "context": "Wagner encountered a version of the wandering sailor’s story in Heinrich Heine. The women’s spinning chorus answers the sailors’ music.",
+    "plot": "A cursed captain comes ashore every seven years. Senta believes she can end his wandering by remaining faithful.",
+    "edition": "The early conception placed the action in Scotland. The Dresden version uses Norway. The 1860 changes affect the overture and close. Performances may run continuously.",
+    "roles": [
+      {
+        "name": "Dutchman",
+        "voices": [
+          "Bass-baritone"
+        ]
+      },
+      {
+        "name": "Senta",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Daland",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Erik",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Mary",
+        "voices": [
+          "Contralto",
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Steersman",
+        "voices": [
+          "Tenor"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · A sheltered bay",
+        "summary": "The Dutchman tells of his curse. Daland agrees to bring him home to meet his daughter."
+      },
+      {
+        "act": "II · The spinning room",
+        "summary": "Senta sings the ballad and brushes aside Erik’s warning. She pledges herself to the stranger."
+      },
+      {
+        "act": "III · The harbour",
+        "summary": "The silent crew answers the sailors. The Dutchman hears Erik recall Senta’s promise and departs. Senta leaps into the sea."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/playbill/2026/6/18/3_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Der%20fliegende%20Holl%C3%A4nder,%20WWV%2063%20(Wagner,%20Richard)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/wagner/der-fliegende-holl%C3%A4nder/libretto/"
+      },
+      {
+        "name": "Parallel reading guide · English",
+        "url": "https://operaforme.com/en/hollander"
+      },
+      {
+        "name": "Versions · San Francisco Opera",
+        "url": "https://www.sfopera.com/contentassets/66ed9b3ba4a5478291a6024b9d0ce5f5/wagner-operas-and-revisions.pdf#page=1"
+      }
+    ],
+    "art": 19
+  },
+  {
+    "id": "lohengrin",
+    "title": "Lohengrin",
+    "translation": "Lohengrin",
+    "composer": "Richard Wagner",
+    "librettist": "Richard Wagner",
+    "language": "German",
+    "period": "Romantic",
+    "composed": "1846–48",
+    "premiere": "28 Aug 1850 · Court Theatre, Weimar",
+    "duration": 270,
+    "setting": "Antwerp on the Scheldt, Brabant, tenth century",
+    "context": "Franz Liszt conducted the premiere while Wagner was in exile. King Heinrich’s assembly in Antwerp frames the story of the swan knight.",
+    "plot": "A knight defends Elsa on condition that she never ask his name. Ortrud turns that prohibition into a source of doubt.",
+    "edition": "WWV 75. In Act III editions may include a second stanza of the Grail narration. Check the cut before rehearsing the transition to the farewell.",
+    "roles": [
+      {
+        "name": "Lohengrin",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Elsa",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Ortrud",
+        "voices": [
+          "Mezzo-soprano",
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Telramund",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "King Heinrich",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Herald",
+        "voices": [
+          "Baritone"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · The Scheldt",
+        "summary": "Telramund accuses Elsa of killing her brother. A stranger arrives by swan and defeats the accuser."
+      },
+      {
+        "act": "II · Before the cathedral",
+        "summary": "Ortrud gains Elsa’s sympathy. She and Telramund interrupt the bridal procession."
+      },
+      {
+        "act": "III · Bridal chamber and riverbank",
+        "summary": "Elsa asks the forbidden question. Lohengrin reveals his identity and restores her brother Gottfried before leaving."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/playbill/2026/8/1/2_1800/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Lohengrin,%20WWV%2075%20(Wagner,%20Richard)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/wagner/lohengrin/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/wagner/lohengrin/libretto/english/"
+      },
+      {
+        "name": "Versions · San Francisco Opera",
+        "url": "https://www.sfopera.com/contentassets/66ed9b3ba4a5478291a6024b9d0ce5f5/wagner-operas-and-revisions.pdf#page=1"
+      }
+    ],
+    "art": 20
+  },
+  {
+    "id": "rheingold",
+    "title": "Das Rheingold",
+    "translation": "The Rhinegold",
+    "composer": "Richard Wagner",
+    "librettist": "Richard Wagner",
+    "language": "German",
+    "period": "Romantic",
+    "composed": "1853–54",
+    "premiere": "22 Sep 1869 · National Theatre, Munich",
+    "duration": 165,
+    "setting": "Mythic Rhine, mountain heights and Nibelheim",
+    "context": "The preliminary evening of Der Ring des Nibelungen unfolds without an interval between its four scenes. The drama starts beneath the river.",
+    "plot": "Alberich renounces love for power. Wotan takes his ring to pay the giants, passing its curse into a new family.",
+    "edition": "WWV 86A. The Munich premiere preceded the first complete Bayreuth cycle of 1876. The vocal score appeared in 1861.",
+    "roles": [
+      {
+        "name": "Wotan",
+        "voices": [
+          "Bass-baritone"
+        ]
+      },
+      {
+        "name": "Alberich",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Loge",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Fricka",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Freia",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Donner",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Froh",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Fasolt",
+        "voices": [
+          "Bass-baritone",
+          "Bass"
+        ]
+      },
+      {
+        "name": "Fafner",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Mime",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Erda",
+        "voices": [
+          "Contralto"
+        ]
+      },
+      {
+        "name": "Woglinde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Wellgunde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Flosshilde",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "1 · Rhine bed",
+        "summary": "The Rhinemaidens reveal the secret of the gold. Alberich takes it."
+      },
+      {
+        "act": "2 · Mountain heights",
+        "summary": "The giants claim Freia as payment for Valhalla. Loge proposes a substitute."
+      },
+      {
+        "act": "3 · Nibelheim",
+        "summary": "Mime describes the Tarnhelm. Loge tricks Alberich into taking a shape small enough to capture."
+      },
+      {
+        "act": "4 · Valhalla",
+        "summary": "Alberich curses the stolen ring. Erda warns Wotan. Fafner kills Fasolt before the gods cross the rainbow bridge."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/playbill/2026/7/23/2_2000/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Das_Rheingold,_WWV_86A_(Wagner,_Richard)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/wagner/das-rheingold/libretto/"
+      },
+      {
+        "name": "Parallel reading guide · English",
+        "url": "https://operaforme.com/en/rheingold"
+      },
+      {
+        "name": "Versions · San Francisco Opera",
+        "url": "https://www.sfopera.com/contentassets/66ed9b3ba4a5478291a6024b9d0ce5f5/wagner-operas-and-revisions.pdf#page=1"
+      }
+    ],
+    "art": 21
+  },
+  {
+    "id": "walkure",
+    "title": "Die Walküre",
+    "translation": "The Valkyrie",
+    "composer": "Richard Wagner",
+    "librettist": "Richard Wagner",
+    "language": "German",
+    "period": "Romantic",
+    "composed": "1854–56",
+    "premiere": "26 Jun 1870 · National Theatre, Munich",
+    "duration": 330,
+    "setting": "Mythic forest, mountain pass and Valkyrie rock",
+    "context": "The first day of the Ring brings Wotan’s earthly descendants into the story. Fricka demands that he uphold the marriages he has sworn to protect.",
+    "plot": "Brünnhilde tries to save Siegmund against Wotan’s order. The punishment strips her of immortality and separates father and daughter.",
+    "edition": "WWV 86B. The 1865 vocal score predates the Munich staging. The first complete Ring cycle followed at Bayreuth in 1876.",
+    "roles": [
+      {
+        "name": "Wotan",
+        "voices": [
+          "Bass-baritone"
+        ]
+      },
+      {
+        "name": "Brünnhilde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Siegmund",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Sieglinde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Hunding",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Fricka",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Gerhilde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Ortlinde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Waltraute",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Schwertleite",
+        "voices": [
+          "Contralto"
+        ]
+      },
+      {
+        "name": "Helmwige",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Siegrune",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Grimgerde",
+        "voices": [
+          "Contralto"
+        ]
+      },
+      {
+        "name": "Rossweisse",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Hunding’s hut",
+        "summary": "An exhausted stranger seeks shelter. Sieglinde recognises her brother as he takes the sword from the ash tree."
+      },
+      {
+        "act": "II · The mountain",
+        "summary": "Fricka extracts a promise from Wotan. Brünnhilde changes sides. Wotan breaks Siegmund’s sword and Hunding kills him."
+      },
+      {
+        "act": "III · The rock",
+        "summary": "The Valkyries gather. Sieglinde escapes with the fragments. Wotan puts Brünnhilde to sleep behind a wall of fire."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://site.mariinsky.ru/en/playbill/playbill/2026/7/24/2_1700/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Die%20Walk%C3%BCre,%20WWV%2086B%20(Wagner,%20Richard)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/wagner/die-walkure/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/wagner/die-walkure/libretto/english/"
+      },
+      {
+        "name": "Versions · San Francisco Opera",
+        "url": "https://www.sfopera.com/contentassets/66ed9b3ba4a5478291a6024b9d0ce5f5/wagner-operas-and-revisions.pdf#page=1"
+      }
+    ],
+    "art": 22
+  },
+  {
+    "id": "fidelio",
+    "title": "Fidelio",
+    "translation": "Fidelio, or Conjugal Love",
+    "composer": "Ludwig van Beethoven",
+    "librettist": "Joseph Sonnleithner, Stephan von Breuning and Georg Friedrich Treitschke after Jean-Nicolas Bouilly",
+    "language": "German",
+    "period": "Classical",
+    "composed": "1804–05 · revised 1806 and 1814",
+    "premiere": "20 Nov 1805 · Theater an der Wien, Vienna",
+    "duration": 150,
+    "setting": "A state prison near Seville, late eighteenth century",
+    "context": "Beethoven’s only opera belongs to the rescue-opera tradition. Domestic comedy gives way to political imprisonment and liberation.",
+    "plot": "Disguised as Fidelio, Leonore works for the jailer Rocco to locate her imprisoned husband before the governor can kill him.",
+    "edition": "The three-act 1805 version and the 1806 revision are associated with Leonore. The two-act 1814 Fidelio has its own overture and revised dialogue.",
+    "roles": [
+      {
+        "name": "Leonore / Fidelio",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Florestan",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Rocco",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Don Pizarro",
+        "voices": [
+          "Bass-baritone"
+        ]
+      },
+      {
+        "name": "Marzelline",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Jaquino",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Don Fernando",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "First Prisoner",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Second Prisoner",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · The prison yard",
+        "summary": "Marzelline hopes to marry Fidelio. Pizarro learns of an inspection. Rocco permits the prisoners a few minutes of daylight."
+      },
+      {
+        "act": "II · Dungeon and courtyard",
+        "summary": "Leonore recognises Florestan while digging his grave. She reveals herself, a trumpet announces the minister and the prisoners are freed."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/operas_in_concert/fidelio/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Fidelio,_Op.72_(Beethoven,_Ludwig_van)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/beethoven/fidelio/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/beethoven/fidelio/libretto/english/"
+      }
+    ],
+    "art": 23
+  },
+  {
+    "id": "siegfried",
+    "title": "Siegfried",
+    "translation": "Siegfried",
+    "composer": "Richard Wagner",
+    "librettist": "Richard Wagner",
+    "language": "German",
+    "period": "Romantic",
+    "composed": "1856–71, with an extended interruption",
+    "premiere": "16 Aug 1876 · Festspielhaus, Bayreuth",
+    "duration": 310,
+    "setting": "A forest forge, Fafner’s cave and the fire-bound rock",
+    "context": "The second day of the Ring follows the child born after Siegmund’s death. Wagner paused work during Act II to pursue other operas.",
+    "plot": "Siegfried reforges his father’s sword and follows a forest bird to a sleeping woman. Only at the rock does he discover fear.",
+    "edition": "WWV 86C. Schott published a vocal score in 1871 and a full score in 1876. Wotan appears under the name of the Wanderer.",
+    "roles": [
+      {
+        "name": "Siegfried",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Mime",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Wanderer / Wotan",
+        "voices": [
+          "Bass-baritone",
+          "Bass"
+        ]
+      },
+      {
+        "name": "Alberich",
+        "voices": [
+          "Baritone",
+          "Bass"
+        ]
+      },
+      {
+        "name": "Fafner",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Erda",
+        "voices": [
+          "Contralto"
+        ]
+      },
+      {
+        "name": "Brünnhilde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Forest Bird",
+        "voices": [
+          "Soprano"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Forge",
+        "summary": "The Wanderer defeats Mime in a contest of riddles. Siegfried melts down the sword fragments and makes Nothung whole."
+      },
+      {
+        "act": "II · The cave",
+        "summary": "Siegfried kills Fafner. Dragon’s blood lets him understand the bird and Mime’s intentions. He follows the bird’s guidance."
+      },
+      {
+        "act": "III · The rock",
+        "summary": "The Wanderer consults Erda. Siegfried breaks the spear, crosses the fire and awakens Brünnhilde."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/repertoire/opera/siegfried_2023/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Siegfried,_WWV_86C_(Wagner,_Richard)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://opera-guide.ch/en/operas/siegfried/libretto/de/"
+      },
+      {
+        "name": "Parallel reading guide · English",
+        "url": "https://operaforme.com/en/siegfried"
+      },
+      {
+        "name": "Versions · San Francisco Opera",
+        "url": "https://www.sfopera.com/contentassets/66ed9b3ba4a5478291a6024b9d0ce5f5/wagner-operas-and-revisions.pdf#page=1"
+      }
+    ],
+    "art": 24
+  },
+  {
+    "id": "gotterdammerung",
+    "title": "Götterdämmerung",
+    "translation": "Twilight of the Gods",
+    "composer": "Richard Wagner",
+    "librettist": "Richard Wagner",
+    "language": "German",
+    "period": "Romantic",
+    "composed": "1869–74 · earlier drama drafted in 1848",
+    "premiere": "17 Aug 1876 · Festspielhaus, Bayreuth",
+    "duration": 330,
+    "setting": "The Rhine, the Gibichung court and Brünnhilde’s rock",
+    "context": "The Ring’s final day grew from the earliest plan for a drama about Siegfried’s death. The Norns look backward before the action moves to the Rhine.",
+    "plot": "Hagen uses a potion and a marriage pact to turn Siegfried and Brünnhilde against each other. The ring returns to the river.",
+    "edition": "WWV 86D. The drama developed from Siegfrieds Tod. The completed score has a prologue and three acts, including the orchestral funeral march.",
+    "roles": [
+      {
+        "name": "Hagen",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Siegfried",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Brünnhilde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Gunther",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Gutrune",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Alberich",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Waltraute",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "First Norn",
+        "voices": [
+          "Contralto"
+        ]
+      },
+      {
+        "name": "Second Norn",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Third Norn",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Woglinde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Wellgunde",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Flosshilde",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "Prologue · The rock",
+        "summary": "The Norns’ rope breaks. Siegfried gives Brünnhilde the ring and sails down the Rhine."
+      },
+      {
+        "act": "I · Hall and rock",
+        "summary": "Siegfried drinks the potion. Disguised as Gunther he takes the ring from Brünnhilde."
+      },
+      {
+        "act": "II · Double wedding",
+        "summary": "Hagen summons the vassals. Brünnhilde sees the ring and tells Hagen where Siegfried is vulnerable."
+      },
+      {
+        "act": "III · Hunt and pyre",
+        "summary": "Hagen kills Siegfried. Brünnhilde orders the pyre lit. The Rhinemaidens recover the ring as Valhalla burns."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/playbill/2026/7/26/2_1700/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Gotterdammerung_(Wagner,_Richard)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/wagner/g%C3%B6tterdammerung/libretto/"
+      },
+      {
+        "name": "Parallel reading guide · English",
+        "url": "https://operaforme.com/en/gotterdammerung"
+      },
+      {
+        "name": "Versions · San Francisco Opera",
+        "url": "https://www.sfopera.com/contentassets/66ed9b3ba4a5478291a6024b9d0ce5f5/wagner-operas-and-revisions.pdf#page=1"
+      }
+    ],
+    "art": 25
+  },
+  {
+    "id": "cesare",
+    "title": "Giulio Cesare in Egitto",
+    "translation": "Julius Caesar in Egypt",
+    "composer": "George Frideric Handel",
+    "librettist": "Nicola Francesco Haym after Giacomo Francesco Bussani",
+    "language": "Italian",
+    "period": "Baroque",
+    "composed": "1723–24",
+    "premiere": "20 Feb 1724 · King’s Theatre, London",
+    "duration": 195,
+    "setting": "Egypt during Caesar’s campaign, 48 BCE",
+    "context": "Handel composed the title part for the alto castrato Senesino. Modern productions often cast countertenors or mezzo-sopranos in the castrato roles.",
+    "plot": "Cleopatra competes with her brother Tolomeo for Egypt. Caesar’s arrival gives her a new ally and Cornelia a chance to avenge Pompey.",
+    "edition": "HWV 17. Handel adjusted the work for later revivals. Check the voice and key of Sesto’s arias against the chosen score.",
+    "roles": [
+      {
+        "name": "Giulio Cesare",
+        "voices": [
+          "Countertenor",
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Cleopatra",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Tolomeo",
+        "voices": [
+          "Countertenor"
+        ]
+      },
+      {
+        "name": "Cornelia",
+        "voices": [
+          "Contralto"
+        ]
+      },
+      {
+        "name": "Sesto",
+        "voices": [
+          "Soprano",
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Achilla",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Curio",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Nireno",
+        "voices": [
+          "Countertenor"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Alexandria",
+        "summary": "Tolomeo sends Caesar Pompey’s head. Cornelia and Sesto demand justice. Cleopatra approaches Caesar as Lidia."
+      },
+      {
+        "act": "II · Palace and garden",
+        "summary": "Cleopatra stages a vision of Parnassus. An attack interrupts the lovers. Caesar escapes into the harbour."
+      },
+      {
+        "act": "III · Shore and palace",
+        "summary": "Caesar returns. Sesto kills Tolomeo and Cleopatra is crowned."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Opera North",
+        "url": "https://www.operanorth.co.uk/whats-on/giulio-cesare/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Giulio_Cesare_in_Egitto_(Handel,_George_Frideric)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/handel/giulio-cesare/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/handel/giulio-cesare/libretto/english/"
+      }
+    ],
+    "art": 26
+  },
+  {
+    "id": "dido",
+    "title": "Dido and Aeneas",
+    "translation": "Dido and Aeneas",
+    "composer": "Henry Purcell",
+    "librettist": "Nahum Tate",
+    "language": "English",
+    "period": "Baroque",
+    "composed": "Late 1680s · exact date uncertain",
+    "premiere": "Chelsea, London · documented school production around 1689",
+    "duration": 50,
+    "setting": "Legendary Carthage, after the fall of Troy",
+    "context": "Tate adapted Virgil’s Aeneid for the English stage. The precise date and circumstances of the earliest performance are disputed.",
+    "plot": "A spirit impersonating Mercury orders Aeneas to sail. Even when he offers to stay, Dido sends him away.",
+    "edition": "Z. 626. The prologue’s music is lost. The publisher link describes the Britten–Holst edition and its estimated duration. Voice assignments vary by edition.",
+    "roles": [
+      {
+        "name": "Dido",
+        "voices": [
+          "Mezzo-soprano",
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Aeneas",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Belinda",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Second Woman",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Sorceress",
+        "voices": [
+          "Mezzo-soprano",
+          "Contralto"
+        ]
+      },
+      {
+        "name": "First Witch",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Second Witch",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Spirit",
+        "voices": [
+          "Countertenor"
+        ]
+      },
+      {
+        "name": "First Sailor",
+        "voices": [
+          "Tenor"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Palace",
+        "summary": "Belinda encourages the queen to admit her feelings for Aeneas."
+      },
+      {
+        "act": "II · Cave and grove",
+        "summary": "The Sorceress arranges a storm. A false messenger reaches Aeneas during the hunt."
+      },
+      {
+        "act": "III · Harbour and palace",
+        "summary": "The sailors prepare to depart. Dido rejects Aeneas’s change of heart and sings her lament to Belinda."
+      }
+    ],
+    "links": [
+      {
+        "name": "Britten–Holst edition · Boosey & Hawkes",
+        "url": "https://www.boosey.com/pages/opera/moreDetails?musicID=4547"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Dido_and_Aeneas,_Z.626_(Purcell,_Henry)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://opera-guide.ch/en/operas/dido%2Band%2Baeneas/libretto/en/"
+      },
+      {
+        "name": "Dating the Chelsea performance · Oxford",
+        "url": "https://academic.oup.com/em/article-abstract/37/3/417/346467"
+      }
+    ],
+    "art": 27
+  },
+  {
+    "id": "orfeo",
+    "title": "L’Orfeo",
+    "translation": "Orpheus",
+    "composer": "Claudio Monteverdi",
+    "librettist": "Alessandro Striggio the Younger",
+    "language": "Italian",
+    "period": "Baroque",
+    "composed": "1607",
+    "premiere": "24 Feb 1607 · Ducal Palace, Mantua",
+    "duration": 130,
+    "setting": "Mythical Thrace and the underworld",
+    "context": "The Mantuan court staged this favola in musica for the Accademia degli Invaghiti. Monteverdi assigns distinct instrumental colours to the two worlds.",
+    "plot": "Orfeo descends to reclaim Euridice. The condition that he cannot look back proves impossible to obey.",
+    "edition": "SV 318. The 1607 libretto and the 1609 printed score offer different endings. The printed score brings Apollo to Orfeo. A second print followed in 1615.",
+    "roles": [
+      {
+        "name": "Orfeo",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Euridice",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "La Musica",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Messaggera",
+        "voices": [
+          "Soprano",
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Speranza",
+        "voices": [
+          "Soprano",
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Caronte",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Plutone",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Proserpina",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Apollo",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Eco",
+        "voices": [
+          "Tenor"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "Prologue · La Musica",
+        "summary": "Music introduces her own power over the listener."
+      },
+      {
+        "act": "I · Thrace",
+        "summary": "Shepherds celebrate the wedding of Orfeo and Euridice."
+      },
+      {
+        "act": "II · The messenger",
+        "summary": "Orfeo hears that Euridice has died from a snakebite. He resolves to follow her."
+      },
+      {
+        "act": "III · The crossing",
+        "summary": "Speranza leaves Orfeo. He sings Possente spirto to Caronte and crosses while the ferryman sleeps."
+      },
+      {
+        "act": "IV · Pluto’s court",
+        "summary": "Proserpina persuades Plutone to free Euridice. Orfeo looks back and loses her."
+      },
+      {
+        "act": "V · Thrace",
+        "summary": "An echo answers Orfeo. In the printed score Apollo takes him to heaven."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Opéra de Lausanne",
+        "url": "https://www.opera-lausanne.ch/en/show/lorfeo/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/L'Orfeo,_SV_318_(Monteverdi,_Claudio)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/monteverdi/l%27-orfeo/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/monteverdi/l%27-orfeo/libretto/english/"
+      }
+    ],
+    "art": 28
+  },
+  {
+    "id": "otello",
+    "title": "Otello",
+    "translation": "Othello",
+    "composer": "Giuseppe Verdi",
+    "librettist": "Arrigo Boito",
+    "language": "Italian",
+    "period": "Late Romantic",
+    "composed": "1880s · completed 1886",
+    "premiere": "5 Feb 1887 · La Scala, Milan",
+    "duration": 220,
+    "setting": "Cyprus under Venetian rule, late fifteenth century",
+    "context": "Boito removed the Venetian opening of Shakespeare’s tragedy. The action starts with the storm at Cyprus, bringing the chorus straight into the crisis.",
+    "plot": "Iago turns Cassio’s disgrace and a lost handkerchief into false evidence against Desdemona. Otello recognises the deception too late.",
+    "edition": "The 1887 Italian opera has four acts. Verdi added ballet music for the French-language Paris production of 1894.",
+    "roles": [
+      {
+        "name": "Otello",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Desdemona",
+        "voices": [
+          "Soprano"
+        ]
+      },
+      {
+        "name": "Iago / Jago",
+        "voices": [
+          "Baritone"
+        ]
+      },
+      {
+        "name": "Emilia",
+        "voices": [
+          "Mezzo-soprano"
+        ]
+      },
+      {
+        "name": "Cassio",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Roderigo",
+        "voices": [
+          "Tenor"
+        ]
+      },
+      {
+        "name": "Lodovico",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Montano",
+        "voices": [
+          "Bass"
+        ]
+      },
+      {
+        "name": "Herald",
+        "voices": [
+          "Bass"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "act": "I · Harbour",
+        "summary": "Otello survives the storm. Iago engineers a fight that costs Cassio his rank. Otello and Desdemona recall their courtship."
+      },
+      {
+        "act": "II · Garden",
+        "summary": "Iago plants suspicion and obtains Desdemona’s handkerchief from Emilia. Otello swears vengeance."
+      },
+      {
+        "act": "III · The embassy",
+        "summary": "Iago stages a misleading conversation. Otello humiliates Desdemona before the Venetian envoys."
+      },
+      {
+        "act": "IV · Bedroom",
+        "summary": "Desdemona sings the Willow Song and prays. Otello kills her. Emilia exposes Iago, and Otello dies beside his wife."
+      }
+    ],
+    "links": [
+      {
+        "name": "Production · Mariinsky Theatre",
+        "url": "https://www.mariinsky.ru/en/playbill/playbill/2015/4/13/2_1900/"
+      },
+      {
+        "name": "Scores & editions · IMSLP",
+        "url": "https://imslp.org/wiki/Otello_(Verdi,_Giuseppe)"
+      },
+      {
+        "name": "Original libretto",
+        "url": "https://www.opera-arias.com/verdi/otello/libretto/"
+      },
+      {
+        "name": "English translation",
+        "url": "https://www.opera-arias.com/verdi/otello/libretto/english/"
+      }
+    ],
+    "art": 29
+  }
+]

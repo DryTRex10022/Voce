@@ -1,0 +1,14 @@
+interface:
+  display_name: design taste frontend
+  short_description: Design and critique distinctive websites, applications and dashboards
+    using brief-specific visual direction, composition, plain language and responsive
+    browser review. ChatGPT guidance-only adaptation of Taste Skill 2.6.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

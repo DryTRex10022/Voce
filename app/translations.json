@@ -1,0 +1,7607 @@
+{
+  "More": ["Ещё", "Mehr"],
+  "Deadline": [
+    "Срок подачи",
+    "Frist"
+  ],
+  "Search library": [
+    "Поиск по библиотеке",
+    "Bibliothek durchsuchen"
+  ],
+  "Recently opened": [
+    "Недавно открытые",
+    "Zuletzt geöffnet"
+  ],
+  "Playback speed": [
+    "Скорость воспроизведения",
+    "Wiedergabegeschwindigkeit"
+  ],
+  "Repeat": [
+    "Повтор",
+    "Wiederholen"
+  ],
+  "A–B loop": [
+    "Цикл A–B",
+    "A–B-Schleife"
+  ],
+  "Set A": [
+    "Установить A",
+    "A setzen"
+  ],
+  "Set B": [
+    "Установить B",
+    "B setzen"
+  ],
+  "Stop loop": [
+    "Остановить цикл",
+    "Schleife beenden"
+  ],
+  "Loop A–B": [
+    "Повторять A–B",
+    "A–B wiederholen"
+  ],
+  "Timestamp note": [
+    "Заметка с отметкой времени",
+    "Zeitmarkennotiz"
+  ],
+  "Add timestamp note": [
+    "Добавить заметку ко времени",
+    "Zeitmarkennotiz hinzufügen"
+  ],
+  "Recording tags": [
+    "Метки записи",
+    "Aufnahmetags"
+  ],
+  "Separate tags with commas": [
+    "Разделяйте метки запятыми",
+    "Tags durch Kommas trennen"
+  ],
+  "Linked lesson": [
+    "Связанный урок",
+    "Verknüpfte Stunde"
+  ],
+  "No linked lesson": [
+    "Нет связанного урока",
+    "Keine verknüpfte Stunde"
+  ],
+  "Unavailable lesson": [
+    "Урок недоступен",
+    "Stunde nicht verfügbar"
+  ],
+  "Use up to 15 tags of 48 characters each.": [
+    "До 15 меток по 48 символов.",
+    "Bis zu 15 Tags mit je 48 Zeichen."
+  ],
+  "Enter a title and a valid HTTPS recording link.": [
+    "Введите название и действующую HTTPS-ссылку на запись.",
+    "Titel und gültigen HTTPS-Link zur Aufnahme eingeben."
+  ],
+  "Could not save this link. Check that it is not already attached.": [
+    "Не удалось сохранить ссылку. Проверьте, не прикреплена ли она уже.",
+    "Link konnte nicht gespeichert werden. Prüfe, ob er bereits vorhanden ist."
+  ],
+  "Recording link": [
+    "Ссылка на запись",
+    "Link zur Aufnahme"
+  ],
+  "Recording year": [
+    "Год записи",
+    "Aufnahmejahr"
+  ],
+  "Discard unsaved changes?": [
+    "Отменить несохранённые изменения?",
+    "Ungespeicherte Änderungen verwerfen?"
+  ],
+  "Comparison notes": [
+    "Заметки к сравнению",
+    "Vergleichsnotizen"
+  ],
+  "Up to 100 comparisons can be saved.": [
+    "Можно сохранить до 100 сравнений.",
+    "Bis zu 100 Vergleiche können gespeichert werden."
+  ],
+  "Open A/B player": [
+    "Открыть плеер A/B",
+    "A/B-Player öffnen"
+  ],
+  "Save notes": [
+    "Сохранить заметки",
+    "Notizen speichern"
+  ],
+  "Favourite": [
+    "Избранное",
+    "Favorit"
+  ],
+  "Recording actions": [
+    "Действия с записью",
+    "Aufnahmeoptionen"
+  ],
+  "Tags & lesson": [
+    "Метки и урок",
+    "Tags und Unterricht"
+  ],
+  "Download": [
+    "Скачать",
+    "Herunterladen"
+  ],
+  "Recording collection": [
+    "Коллекция записей",
+    "Aufnahmesammlung"
+  ],
+  "My recordings": [
+    "Мои записи",
+    "Meine Aufnahmen"
+  ],
+  "References": [
+    "Источники",
+    "Referenzen"
+  ],
+  "Add recording link": [
+    "Добавить ссылку на запись",
+    "Aufnahmelink hinzufügen"
+  ],
+  "Favourites": [
+    "Избранное",
+    "Favoriten"
+  ],
+  "No favourite recordings yet.": [
+    "Пока нет избранных записей.",
+    "Noch keine Favoriten."
+  ],
+  "No recordings yet.": [
+    "Записей пока нет.",
+    "Noch keine Aufnahmen."
+  ],
+  "Remove this recording link?": [
+    "Удалить ссылку на запись?",
+    "Aufnahmelink entfernen?"
+  ],
+  "No reference recordings yet.": [
+    "Пока нет эталонных записей.",
+    "Noch keine Referenzaufnahmen."
+  ],
+  "Save a recording you want to study again.": [
+    "Сохраните запись для повторного изучения.",
+    "Speichere eine Aufnahme zum erneuten Anhören."
+  ],
+  "Total practice time": [
+    "Общее время занятий",
+    "Gesamte Übungszeit"
+  ],
+  "Last practised": [
+    "Последнее занятие",
+    "Zuletzt geübt"
+  ],
+  "Average session": [
+    "Средняя длительность",
+    "Durchschnittliche Dauer"
+  ],
+  "First practice": [
+    "Первое занятие",
+    "Erste Übung"
+  ],
+  "Schedule practice": [
+    "Запланировать занятие",
+    "Übung planen"
+  ],
+  "Next steps": [
+    "Дальнейшие шаги",
+    "Nächste Schritte"
+  ],
+  "Linked recordings": [
+    "Связанные записи",
+    "Verknüpfte Aufnahmen"
+  ],
+  "No practice sessions yet.": [
+    "Занятий пока нет.",
+    "Noch keine Übungseinheiten."
+  ],
+  "Write a note before saving.": [
+    "Сначала напишите заметку.",
+    "Vor dem Speichern eine Notiz schreiben."
+  ],
+  "Check the title, reference values and notebook limits.": [
+    "Проверьте название, ссылки и ограничения блокнота.",
+    "Titel, Verweise und Notizbuchgrenzen prüfen."
+  ],
+  "Study notebook": [
+    "Рабочая тетрадь",
+    "Studienheft"
+  ],
+  "This notebook has 40 notes.": [
+    "В тетради 40 заметок.",
+    "Dieses Heft enthält 40 Notizen."
+  ],
+  "New note": [
+    "Новая заметка",
+    "Neue Notiz"
+  ],
+  "Search notes": [
+    "Поиск по заметкам",
+    "Notizen durchsuchen"
+  ],
+  "Note category": [
+    "Категория заметки",
+    "Notizkategorie"
+  ],
+  "Edit note": [
+    "Редактировать заметку",
+    "Notiz bearbeiten"
+  ],
+  "Note": [
+    "Заметка",
+    "Notiz"
+  ],
+  "Note formatting": [
+    "Форматирование заметки",
+    "Notizformatierung"
+  ],
+  "Bold": [
+    "Полужирный",
+    "Fett"
+  ],
+  "Italic": [
+    "Курсив",
+    "Kursiv"
+  ],
+  "Contextual references": [
+    "Связанные материалы",
+    "Kontextverweise"
+  ],
+  "Score page": [
+    "Страница партитуры",
+    "Partiturseite"
+  ],
+  "Measure": [
+    "Такт",
+    "Takt"
+  ],
+  "Lyric line": [
+    "Строка текста",
+    "Textzeile"
+  ],
+  "Recording": [
+    "Запись",
+    "Aufnahme"
+  ],
+  "Recording timestamp (seconds)": [
+    "Время записи (секунды)",
+    "Zeitmarke (Sekunden)"
+  ],
+  "Save note": [
+    "Сохранить заметку",
+    "Notiz speichern"
+  ],
+  "Pinned": [
+    "Закреплено",
+    "Angeheftet"
+  ],
+  "Pin note": [
+    "Закрепить заметку",
+    "Notiz anheften"
+  ],
+  "Delete note": [
+    "Удалить заметку",
+    "Notiz löschen"
+  ],
+  "Delete this note?": [
+    "Удалить эту заметку?",
+    "Diese Notiz löschen?"
+  ],
+  "Created": [
+    "Создано",
+    "Erstellt"
+  ],
+  "Edited": [
+    "Изменено",
+    "Bearbeitet"
+  ],
+  "Existing text analysis": [
+    "Сохранённый анализ текста",
+    "Vorhandene Textanalyse"
+  ],
+  "Edit text & IPA": [
+    "Изменить текст и МФА",
+    "Text und IPA bearbeiten"
+  ],
+  "Current role": [
+    "Текущая партия",
+    "Aktuelle Rolle"
+  ],
+  "Recent recording": [
+    "Последняя запись",
+    "Letzte Aufnahme"
+  ],
+  "Upcoming": [
+    "Скоро",
+    "Demnächst"
+  ],
+  "Artists": [
+    "Артисты",
+    "Künstler"
+  ],
+  "Composers": [
+    "Композиторы",
+    "Komponisten"
+  ],
+  "Arias": [
+    "Арии",
+    "Arien"
+  ],
+  "Statistics": [
+    "Статистика",
+    "Statistik"
+  ],
+  "Lyric Diction": [
+    "Вокальная дикция",
+    "Gesangsdiktion"
+  ],
+  "Music History": [
+    "История музыки",
+    "Musikgeschichte"
+  ],
+  "Musicality": [
+    "Музыкальность",
+    "Musikalität"
+  ],
+  "Home": [
+    "Главная",
+    "Startseite"
+  ],
+  "Opera Library": [
+    "Оперная библиотека",
+    "Opernbibliothek"
+  ],
+  "Explore opera": [
+    "Открыть оперу",
+    "Oper öffnen"
+  ],
+  "Teacher notes": [
+    "Заметки педагога",
+    "Lehrernotizen"
+  ],
+  "Role preparation": [
+    "Подготовка партии",
+    "Rollenstudium"
+  ],
+  "Practice sessions": [
+    "Занятия",
+    "Übungseinheiten"
+  ],
+  "Vocal journal": [
+    "Дневник голоса",
+    "Gesangstagebuch"
+  ],
+  "Browse": [
+    "Обзор",
+    "Stöbern"
+  ],
+  "Catalogue": [
+    "Каталог",
+    "Katalog"
+  ],
+  "My pieces": [
+    "Мои произведения",
+    "Meine Stücke"
+  ],
+  "My roles": [
+    "Мои партии",
+    "Meine Rollen"
+  ],
+  "Programs": [
+    "Программы",
+    "Programme"
+  ],
+  "Collections": [
+    "Коллекции",
+    "Sammlungen"
+  ],
+  "Libretto": [
+    "Либретто",
+    "Libretto"
+  ],
+  "Three acts": [
+    "Три действия",
+    "Drei Akte"
+  ],
+  "Title, composer, character or libretto": [
+    "Название, композитор, персонаж или либретто",
+    "Titel, Komponist, Figur oder Libretto"
+  ],
+  "Art songs": [
+    "Камерная музыка",
+    "Kunstlieder"
+  ],
+  "Song cycles": [
+    "Вокальные циклы",
+    "Liederzyklen"
+  ],
+  "Mozart on stage": [
+    "Моцарт на сцене",
+    "Mozart auf der Bühne"
+  ],
+  "Italian drama": [
+    "Итальянская драма",
+    "Italienisches Drama"
+  ],
+  "Analysis": [
+    "Анализ",
+    "Analyse"
+  ],
+  "Personal Artist Studio": [
+    "Личная студия артиста",
+    "Persönliches Künstlerstudio"
+  ],
+  "Shape your repertoire, rehearse with intent and see your progress.": [
+    "Собирай репертуар, репетируй осознанно и следи за прогрессом.",
+    "Repertoire aufbauen, gezielt proben und Fortschritte sehen."
+  ],
+  "Your studio": [
+    "Твоя студия",
+    "Dein Studio"
+  ],
+  "Featured piece": [
+    "Из репертуара",
+    "Aus dem Repertoire"
+  ],
+  "Open piece": [
+    "Открыть произведение",
+    "Stück öffnen"
+  ],
+  "Customize overview": [
+    "Настроить обзор",
+    "Übersicht anpassen"
+  ],
+  "Save layout": [
+    "Сохранить расположение",
+    "Anordnung speichern"
+  ],
+  "Reset layout": [
+    "Сбросить расположение",
+    "Anordnung zurücksetzen"
+  ],
+  "Rehearsal size": [
+    "Крупный текст",
+    "Großansicht"
+  ],
+  "Standard size": [
+    "Обычный размер",
+    "Standardgröße"
+  ],
+  "Automatic study with OpenRouter": [
+    "Автоматическая подготовка с OpenRouter",
+    "Automatische Vorbereitung mit OpenRouter"
+  ],
+  "Automatic study is off. Enable it in AI Settings.": [
+    "Автоподготовка выключена. Включите её в настройках ИИ.",
+    "Automatische Vorbereitung in den KI-Einstellungen aktivieren."
+  ],
+  "Allow VOCE to send work details, sung text and relevant approved excerpts to OpenRouter.": [
+    "Разрешаю VOCE отправлять в OpenRouter сведения о произведении, вокальный текст и нужные одобренные фрагменты.",
+    "VOCE darf Werkdaten, Gesangstext und relevante freigegebene Auszüge an OpenRouter senden."
+  ],
+  "Enable OpenRouter in AI Settings to generate drafts.": [
+    "Для черновиков включите OpenRouter в настройках ИИ.",
+    "Für Entwürfe OpenRouter in den KI-Einstellungen aktivieren."
+  ],
+  "AI Settings": [
+    "Настройки ИИ",
+    "KI-Einstellungen"
+  ],
+  "Generate Missing Data": [
+    "Заполнить пропуски",
+    "Fehlende Daten ergänzen"
+  ],
+  "Test Connection": [
+    "Проверить подключение",
+    "Verbindung prüfen"
+  ],
+  "Automatically study new pieces": [
+    "Автоматически обрабатывать новые произведения",
+    "Neue Werke automatisch bearbeiten"
+  ],
+  "Pronunciation profiles": [
+    "Профили произношения",
+    "Ausspracheprofile"
+  ],
+  "IPA Reference Library": [
+    "Библиотека МФА",
+    "IPA-Bibliothek"
+  ],
+  "New profile": [
+    "Новый профиль",
+    "Neues Profil"
+  ],
+  "Reference language": [
+    "Язык материалов",
+    "Referenzsprache"
+  ],
+  "Requests per day": [
+    "Запросов в день",
+    "Anfragen pro Tag"
+  ],
+  "Retries per step": [
+    "Повторов на этап",
+    "Wiederholungen je Schritt"
+  ],
+  "Select All": [
+    "Выбрать всё",
+    "Alle auswählen"
+  ],
+  "Process Selected": [
+    "Обработать выбранные",
+    "Auswahl bearbeiten"
+  ],
+  "Retry Failed": [
+    "Повторить неудачные",
+    "Fehlgeschlagene wiederholen"
+  ],
+  "Text & Diction": [
+    "Текст и дикция",
+    "Text und Diktion"
+  ],
+  "Generate All": [
+    "Создать всё",
+    "Alles erstellen"
+  ],
+  "Find Original Text": [
+    "Найти оригинал",
+    "Originaltext suchen"
+  ],
+  "Generate IPA": [
+    "Создать МФА",
+    "IPA erstellen"
+  ],
+  "Generate Word-by-Word Translation": [
+    "Создать подстрочник",
+    "Wort-für-Wort-Übersetzung erstellen"
+  ],
+  "Generate Poetic Translation": [
+    "Создать поэтический перевод",
+    "Poetische Übersetzung erstellen"
+  ],
+  "Generate Historical Context": [
+    "Создать историческую справку",
+    "Historischen Kontext erstellen"
+  ],
+  "Regenerate Selected Line": [
+    "Повторить для строки",
+    "Zeile neu erstellen"
+  ],
+  "Regenerate Selected Section": [
+    "Повторить для раздела",
+    "Abschnitt neu erstellen"
+  ],
+  "Pronunciation profile": [
+    "Профиль произношения",
+    "Ausspracheprofil"
+  ],
+  "General lyric diction": [
+    "Общая вокальная дикция",
+    "Allgemeine Gesangsdiktion"
+  ],
+  "Allow automatic study": [
+    "Разрешить автоподготовку",
+    "Automatische Vorbereitung erlauben"
+  ],
+  "Edit & approve": [
+    "Правка и утверждение",
+    "Bearbeiten und freigeben"
+  ],
+  "View Sources": [
+    "Источники",
+    "Quellen anzeigen"
+  ],
+  "Memorize": [
+    "Выучить",
+    "Auswendig lernen"
+  ],
+  "Reading View": [
+    "Чтение",
+    "Leseansicht"
+  ],
+  "Study View": [
+    "Разбор",
+    "Lernansicht"
+  ],
+  "Word by Word": [
+    "Подстрочник",
+    "Wort für Wort"
+  ],
+  "Poetic Translation": [
+    "Поэтический перевод",
+    "Poetische Übersetzung"
+  ],
+  "Review uncertain words": [
+    "Повторить спорные слова",
+    "Unsichere Wörter üben"
+  ],
+  "End review": [
+    "Завершить повторение",
+    "Übung beenden"
+  ],
+  "Save reviewed draft": [
+    "Сохранить проверенный черновик",
+    "Geprüften Entwurf speichern"
+  ],
+  "Approve": [
+    "Утвердить",
+    "Freigeben"
+  ],
+  "Confirm sung text": [
+    "Подтвердить вокальный текст",
+    "Gesangstext bestätigen"
+  ],
+  "Extract text from my score": [
+    "Извлечь текст из нот",
+    "Text aus Noten extrahieren"
+  ],
+  "Read a document locally": [
+    "Прочитать файл на устройстве",
+    "Dokument lokal lesen"
+  ],
+  "Inspect version": [
+    "Проверить версию",
+    "Fassung prüfen"
+  ],
+  "Add or verify sung text": [
+    "Добавить или проверить текст",
+    "Gesangstext hinzufügen oder prüfen"
+  ],
+  "Play all": [
+    "Воспроизвести всё",
+    "Alles abspielen"
+  ],
+  "Hear word": [
+    "Прослушать слово",
+    "Wort anhören"
+  ],
+  "Add reference recording": [
+    "Добавить образец записи",
+    "Referenzaufnahme hinzufügen"
+  ],
+  "Opportunity watch": [
+    "Поиск возможностей",
+    "Ausschreibungen"
+  ],
+  "Check publisher details before applying.": [
+    "Проверьте условия у организатора перед подачей заявки.",
+    "Vor der Bewerbung die Bedingungen beim Veranstalter prüfen."
+  ],
+  "Live feeds and physical device checks pending": [
+    "Нужна проверка лент и устройств",
+    "Feeds und Geräte noch zu prüfen"
+  ],
+  "News sources, course tracking and linked resources. Live feed availability varies.": [
+    "Источники новостей, курсы и материалы. Доступность лент меняется.",
+    "Nachrichten, Kurse und Ressourcen. Verfügbarkeit der Feeds variiert."
+  ],
+  "Open Text & Diction for IPA, translations and source review. Verify OpenRouter in AI Settings.": ["В разделе Text & Diction доступны МФА, переводы и проверка источников. Проверьте OpenRouter в настройках.", "Text & Diction bietet IPA, Übersetzungen und Quellenprüfung. OpenRouter in den Einstellungen prüfen."],
+  "OpenRouter can prepare diction and translation drafts. Covers use studio artwork or your photos.": ["OpenRouter помогает с транскрипцией и переводом. Обложки используют иллюстрации студии или ваши фото.", "OpenRouter erstellt Entwürfe für Aussprache und Übersetzung. Die Cover nutzen Studiobilder oder eigene Fotos."],
+  "IPA review": ["Повторение МФА", "IPA üben"],
+  "Enter a title and composer.": [
+    "Укажите название и композитора.",
+    "Titel und Komponist eingeben."
+  ],
+  "Cover": [
+    "Обложка",
+    "Cover"
+  ],
+  "Open menu": [
+    "Открыть меню",
+    "Menü öffnen"
+  ],
+  "Search studio": [
+    "Поиск по студии",
+    "Studio durchsuchen"
+  ],
+  "Settings": [
+    "Настройки",
+    "Einstellungen"
+  ],
+  "Close navigation": [
+    "Закрыть навигацию",
+    "Navigation schließen"
+  ],
+  "Voce home": [
+    "Главная VOCE",
+    "VOCE Startseite"
+  ],
+  "Close menu": [
+    "Закрыть меню",
+    "Menü schließen"
+  ],
+  "⌘ K": [
+    "⌘ K",
+    "⌘ K"
+  ],
+  "Practice tools": [
+    "Инструменты",
+    "Werkzeuge"
+  ],
+  "My studio": [
+    "Моя студия",
+    "Mein Studio"
+  ],
+  "Resume practice": [
+    "Продолжить",
+    "Weiterüben"
+  ],
+  "Start practice": [
+    "Начать занятие",
+    "Üben starten"
+  ],
+  "Log session": [
+    "Внести занятие",
+    "Eintragen"
+  ],
+  "Retry": [
+    "Повторить",
+    "Erneut versuchen"
+  ],
+  "Practice": [
+    "Занятие",
+    "Übung"
+  ],
+  "in progress": [
+    "идёт",
+    "läuft"
+  ],
+  "paused": [
+    "на паузе",
+    "pausiert"
+  ],
+  "Studio tools": [
+    "Инструменты студии",
+    "Studiowerkzeuge"
+  ],
+  "Close dialog": [
+    "Закрыть окно",
+    "Fenster schließen"
+  ],
+  "Delete": [
+    "Удалить",
+    "Löschen"
+  ],
+  "Cancel": [
+    "Отмена",
+    "Abbrechen"
+  ],
+  "Search sessions or notes": [
+    "Поиск по занятиям и заметкам",
+    "Einheiten oder Notizen suchen"
+  ],
+  "Session type": [
+    "Тип занятия",
+    "Art der Einheit"
+  ],
+  "Next practice": [
+    "На следующее занятие",
+    "Nächste Einheit"
+  ],
+  "Sessions": [
+    "Занятия",
+    "Einheiten"
+  ],
+  "total ·": [
+    "всего ·",
+    "gesamt ·"
+  ],
+  "No matching sessions": [
+    "Занятий не найдено",
+    "Keine Einheiten gefunden"
+  ],
+  "Clear filters": [
+    "Сбросить фильтры",
+    "Filter löschen"
+  ],
+  "Your first session": [
+    "Первое занятие",
+    "Erste Einheit"
+  ],
+  "Log a lesson or practice session to start tracking your range, technique and teacher feedback.": [
+    "Запишите урок или занятие, чтобы отслеживать диапазон, технику и рекомендации педагога.",
+    "Erfasse eine Übung oder Stunde, um Tonumfang, Technik und Feedback zu verfolgen."
+  ],
+  "Log a session": [
+    "Внести занятие",
+    "Einheit erfassen"
+  ],
+  "Title, composer or language": [
+    "Название, композитор или язык",
+    "Titel, Komponist oder Sprache"
+  ],
+  "Study stage": [
+    "Этап подготовки",
+    "Stand"
+  ],
+  "Add pieces": [
+    "Добавить в список",
+    "Hinzufügen"
+  ],
+  "Add piece": [
+    "Добавить",
+    "Stück hinzufügen"
+  ],
+  "My collection": [
+    "Моя коллекция",
+    "Meine Sammlung"
+  ],
+  "New list": [
+    "Новый список",
+    "Neue Liste"
+  ],
+  "View list cover": [
+    "Обложка списка",
+    "Listencover ansehen"
+  ],
+  "Edit list": [
+    "Изменить список",
+    "Liste bearbeiten"
+  ],
+  "piece": [
+    "произведение",
+    "Stück"
+  ],
+  "pieces": [
+    "произведений",
+    "Stücke"
+  ],
+  "Choose your programme": [
+    "Составьте программу",
+    "Programm zusammenstellen"
+  ],
+  "Choose pieces": [
+    "Выбрать произведения",
+    "Stücke wählen"
+  ],
+  "IPA": [
+    "IPA",
+    "IPA"
+  ],
+  "No matching pieces": [
+    "Ничего не найдено",
+    "Keine Stücke gefunden"
+  ],
+  "Technique": [
+    "Техника",
+    "Technik"
+  ],
+  "Technique period": [
+    "Период оценки",
+    "Zeitraum"
+  ],
+  "Average self-ratings out of 5 compared with the previous": [
+    "Средняя оценка из 5 в сравнении с предыдущим периодом за",
+    "Selbsteinschätzung von 5 im Vergleich zum vorigen Zeitraum von"
+  ],
+  ". Unrated skills are excluded.": [
+    ". Навыки без оценок не учитываются.",
+    ". Nur bewertete Bereiche zählen."
+  ],
+  "Log a rating": [
+    "Добавить оценку",
+    "Bewertung erfassen"
+  ],
+  "Choose a rated skill to see the trend.": [
+    "Выберите навык с оценками, чтобы увидеть динамику.",
+    "Wähle einen bewerteten Bereich für den Verlauf."
+  ],
+  "Range history": [
+    "История диапазона",
+    "Tonumfang im Verlauf"
+  ],
+  "Edit": [
+    "Изменить",
+    "Bearbeiten"
+  ],
+  "Starting range": [
+    "Исходный диапазон",
+    "Ausgangsumfang"
+  ],
+  "st": [
+    "пт",
+    "HT"
+  ],
+  "Log range check": [
+    "Записать диапазон",
+    "Tonumfang erfassen"
+  ],
+  "Complete": [
+    "Готово",
+    "Erledigt"
+  ],
+  "Overdue": [
+    "Просрочено",
+    "Überfällig"
+  ],
+  "Due": [
+    "Срок",
+    "Fällig"
+  ],
+  "Previous week": [
+    "Предыдущая неделя",
+    "Vorige Woche"
+  ],
+  "Next week": [
+    "Следующая неделя",
+    "Nächste Woche"
+  ],
+  "Today": [
+    "Сегодня",
+    "Heute"
+  ],
+  "min": [
+    "мин",
+    "Min."
+  ],
+  "Today’s plan": [
+    "План на сегодня",
+    "Tagesplan"
+  ],
+  "Edit plan": [
+    "Изменить план",
+    "Plan ändern"
+  ],
+  "planned ·": [
+    "по плану ·",
+    "geplant ·"
+  ],
+  "logged": [
+    "по факту",
+    "erfasst"
+  ],
+  "No sessions logged for this day.": [
+    "За этот день нет занятий.",
+    "Keine Einträge an diesem Tag."
+  ],
+  "Log your practice on the day.": [
+    "Внесите занятие в день его проведения.",
+    "Am Übungstag eintragen."
+  ],
+  "Edit weekly template": [
+    "Изменить шаблон недели",
+    "Wochenvorlage ändern"
+  ],
+  "Goals": [
+    "Цели",
+    "Ziele"
+  ],
+  "New goal": [
+    "Новая цель",
+    "Neues Ziel"
+  ],
+  "Your next milestone": [
+    "Следующая цель",
+    "Nächstes Ziel"
+  ],
+  "Set a date for a technical goal, audition or performance.": [
+    "Назначьте дату для работы над техникой, прослушивания или выступления.",
+    "Lege einen Termin für Technik, Vorsingen oder Auftritt fest."
+  ],
+  "Add a goal": [
+    "Добавить цель",
+    "Ziel hinzufügen"
+  ],
+  "Piece deadlines": [
+    "Сроки подготовки",
+    "Fristen für Stücke"
+  ],
+  "Vocal freshness": [
+    "Состояние голоса",
+    "Stimmgefühl"
+  ],
+  "30 days": [
+    "30 дней",
+    "30 Tage"
+  ],
+  "Rate how your voice feels before and after a session to see how often you finish feeling fresher, the same or more tired.": [
+    "Отмечайте состояние голоса до и после занятия, чтобы отслеживать изменения.",
+    "Bewerte dein Stimmgefühl vor und nach dem Üben, um Veränderungen zu erkennen."
+  ],
+  "to": [
+    "до",
+    "bis"
+  ],
+  "Review period": [
+    "Период отчёта",
+    "Zeitraum"
+  ],
+  "Print / PDF": [
+    "Печать / PDF",
+    "Drucken / PDF"
+  ],
+  "Close": [
+    "Закрыть",
+    "Schließen"
+  ],
+  "Lesson review": [
+    "Обзор занятий",
+    "Unterrichtsrückblick"
+  ],
+  "No sessions in this period. Choose a longer period or log your practice.": [
+    "В этот период занятий нет. Выберите другой период или внесите занятие.",
+    "Keine Einträge. Wähle einen längeren Zeitraum oder erfasse eine Einheit."
+  ],
+  "session": [
+    "занятие",
+    "Einheit"
+  ],
+  "sessions": [
+    "занятий",
+    "Einheiten"
+  ],
+  "recordings": [
+    "записей",
+    "Aufnahmen"
+  ],
+  "Self-rating": [
+    "Самооценка",
+    "Selbsteinschätzung"
+  ],
+  "Entries": [
+    "Записи",
+    "Einträge"
+  ],
+  "Mean / 5": [
+    "Среднее / 5",
+    "Mittel / 5"
+  ],
+  "Previous": [
+    "Ранее",
+    "Zuvor"
+  ],
+  "Repertoire": [
+    "Репертуар",
+    "Repertoire"
+  ],
+  "Session notes": [
+    "Заметки к занятиям",
+    "Notizen"
+  ],
+  "Next time": [
+    "В следующий раз",
+    "Nächstes Mal"
+  ],
+  "Lowest note": [
+    "Нижняя нота",
+    "Tiefster Ton"
+  ],
+  "Highest note": [
+    "Верхняя нота",
+    "Höchster Ton"
+  ],
+  "Edit session": [
+    "Изменить занятие",
+    "Einheit bearbeiten"
+  ],
+  "Practice complete": [
+    "Занятие завершено",
+    "Übung beendet"
+  ],
+  "Practice log": [
+    "Дневник",
+    "Übetagebuch"
+  ],
+  "Date": [
+    "Дата",
+    "Datum"
+  ],
+  "Duration (min)": [
+    "Время (мин)",
+    "Dauer (Min.)"
+  ],
+  "Focus": [
+    "Задача",
+    "Schwerpunkt"
+  ],
+  "1 · Difficult – 5 · Effortless": [
+    "1 · Трудно – 5 · Легко",
+    "1 · Schwierig – 5 · Mühelos"
+  ],
+  "Voice before practice": [
+    "Голос до занятия",
+    "Stimme vor dem Üben"
+  ],
+  "Voice after practice": [
+    "Голос после занятия",
+    "Stimme nach dem Üben"
+  ],
+  "Notes & teacher feedback": [
+    "Заметки и отзывы педагога",
+    "Notizen und Feedback"
+  ],
+  "What changed? Which phrase felt easier?": [
+    "Что изменилось? Какая фраза стала легче?",
+    "Was hat sich verändert? Welche Phrase war leichter?"
+  ],
+  "One thing to try next time…": [
+    "Что попробовать в следующий раз…",
+    "Beim nächsten Mal ausprobieren…"
+  ],
+  "Recordings": [
+    "Записи",
+    "Aufnahmen"
+  ],
+  "Add take": [
+    "Добавить дубль",
+    "Aufnehmen"
+  ],
+  "Save changes": [
+    "Сохранить",
+    "Speichern"
+  ],
+  "Save session": [
+    "Сохранить занятие",
+    "Einheit speichern"
+  ],
+  "Edit piece": [
+    "Изменить произведение",
+    "Stück bearbeiten"
+  ],
+  "Piece title": [
+    "Название",
+    "Titel"
+  ],
+  "Composer": [
+    "Композитор",
+    "Komponist"
+  ],
+  "Language": [
+    "Язык",
+    "Sprache"
+  ],
+  "Type": [
+    "Жанр",
+    "Gattung"
+  ],
+  "Piece type": [
+    "Жанр произведения",
+    "Gattung"
+  ],
+  "Stage": [
+    "Этап",
+    "Stand"
+  ],
+  "Target date": [
+    "Срок подготовки",
+    "Zieldatum"
+  ],
+  "Text & IPA ·": [
+    "Текст и IPA ·",
+    "Text & IPA ·"
+  ],
+  "Add transcription or PDF": [
+    "Добавить транскрипцию или PDF",
+    "Transkription oder PDF hinzufügen"
+  ],
+  "Study notes": [
+    "Заметки",
+    "Notizen"
+  ],
+  "Role, translation, diction, bars to revisit…": [
+    "Роль, перевод, дикция, сложные такты…",
+    "Rolle, Übersetzung, Aussprache, Takte…"
+  ],
+  "Save piece": [
+    "Сохранить",
+    "Speichern"
+  ],
+  "View piece cover": [
+    "Открыть обложку",
+    "Cover öffnen"
+  ],
+  "Target ·": [
+    "Срок ·",
+    "Ziel ·"
+  ],
+  "New take": [
+    "Новый дубль",
+    "Neue Aufnahme"
+  ],
+  "Compare takes": [
+    "Сравнить дубли",
+    "Vergleichen"
+  ],
+  "Keep a first take to compare with later rehearsals.": [
+    "Сохраните первый дубль для сравнения с будущими репетициями.",
+    "Speichere eine erste Aufnahme für spätere Vergleiche."
+  ],
+  "Sessions linked to this piece will appear here.": [
+    "Здесь появятся занятия по этому произведению.",
+    "Verknüpfte Einheiten erscheinen hier."
+  ],
+  "Edit goal": [
+    "Изменить цель",
+    "Ziel ändern"
+  ],
+  "Planner": [
+    "Календарь",
+    "Kalender"
+  ],
+  "Goal": [
+    "Цель",
+    "Ziel"
+  ],
+  "Sing through Der Atlas from memory": [
+    "Спеть Der Atlas наизусть",
+    "Der Atlas auswendig singen"
+  ],
+  "Due date": [
+    "Срок",
+    "Fällig am"
+  ],
+  "Status": [
+    "Статус",
+    "Status"
+  ],
+  "Goal status": [
+    "Статус цели",
+    "Zielstatus"
+  ],
+  "How will you know you’ve reached it?": [
+    "Как понять, что цель достигнута?",
+    "Woran erkennst du, dass du es erreicht hast?"
+  ],
+  "Save goal": [
+    "Сохранить цель",
+    "Ziel speichern"
+  ],
+  "Practice plan": [
+    "План занятия",
+    "Übeplan"
+  ],
+  "Rest day": [
+    "День отдыха",
+    "Ruhetag"
+  ],
+  "Set rest day": [
+    "Сделать выходным",
+    "Ruhetag festlegen"
+  ],
+  "Exercise or piece": [
+    "Упражнение или произведение",
+    "Übung oder Stück"
+  ],
+  "Minutes": [
+    "Минуты",
+    "Minuten"
+  ],
+  "Add exercise": [
+    "Добавить упражнение",
+    "Übung hinzufügen"
+  ],
+  "Save plan": [
+    "Сохранить план",
+    "Plan speichern"
+  ],
+  "The recording and its notes will be permanently deleted.": [
+    "Запись и заметки к ней будут удалены безвозвратно.",
+    "Die Aufnahme und ihre Notizen werden endgültig gelöscht."
+  ],
+  "This removes the piece, score, IPA and cover from your collection and all lists. Your past sessions and recordings will be kept.": [
+    "Произведение, ноты, IPA и обложка будут удалены из коллекции и списков. Занятия и записи сохранятся.",
+    "Stück, Noten, IPA und Cover werden aus Sammlung und Listen entfernt. Einheiten und Aufnahmen bleiben erhalten."
+  ],
+  "This will remove the session from your log and progress. Your audio will be kept.": [
+    "Занятие исчезнет из дневника и статистики. Аудио сохранится.",
+    "Die Einheit wird aus Tagebuch und Statistik entfernt. Aufnahmen bleiben erhalten."
+  ],
+  "Only this list will be removed. Your pieces and scores will stay in your collection.": [
+    "Удалится только список. Произведения и ноты сохранятся.",
+    "Nur die Liste wird entfernt. Stücke und Noten bleiben erhalten."
+  ],
+  "This goal will be removed from your planner.": [
+    "Цель будет удалена из календаря.",
+    "Das Ziel wird aus dem Kalender entfernt."
+  ],
+  "Vocal range": [
+    "Диапазон голоса",
+    "Stimmumfang"
+  ],
+  "This edits the notes in your most recent session with a recorded range.": [
+    "Вы меняете ноты последнего занятия с указанным диапазоном.",
+    "Dies ändert die Töne der letzten Einheit mit erfasstem Umfang."
+  ],
+  "Set your starting range. Future sessions with notes will update the overview.": [
+    "Задайте начальный диапазон. Новые замеры будут видны в обзоре.",
+    "Lege deinen Ausgangsumfang fest. Neue Messungen erscheinen in der Übersicht."
+  ],
+  "Log a new range check": [
+    "Новый замер",
+    "Neu messen"
+  ],
+  "Save range": [
+    "Сохранить диапазон",
+    "Umfang speichern"
+  ],
+  "Interface language": [
+    "Язык интерфейса",
+    "Menüsprache"
+  ],
+  "Translation language": [
+    "Язык перевода",
+    "Zielsprache"
+  ],
+  "Appearance": [
+    "Оформление",
+    "Erscheinungsbild"
+  ],
+  "Reduce motion": [
+    "Уменьшить движение",
+    "Bewegung reduzieren"
+  ],
+  "Translation language is saved for future tools. Your texts stay in their original language.": [
+    "Язык перевода сохранится для будущих функций. Ваши тексты останутся на исходном языке.",
+    "Die Zielsprache wird für künftige Funktionen gespeichert. Deine Texte bleiben im Original."
+  ],
+  "Profile": [
+    "Профиль",
+    "Profil"
+  ],
+  "Display name": [
+    "Имя",
+    "Anzeigename"
+  ],
+  "Voice type": [
+    "Тип голоса",
+    "Stimmfach"
+  ],
+  "Tuning · A4 (Hz)": [
+    "Строй · A4 (Гц)",
+    "Stimmung · A4 (Hz)"
+  ],
+  "Time zone": [
+    "Часовой пояс",
+    "Zeitzone"
+  ],
+  "Europe / Brussels": [
+    "Европа / Брюссель",
+    "Europa / Brüssel"
+  ],
+  "Weekly practice plan": [
+    "План на неделю",
+    "Wochenplan"
+  ],
+  "Minutes per day. Use 0 for rest days. This template fills dates without a custom plan.": [
+    "Минуты в день. Укажите 0 для выходного. Шаблон действует в дни без индивидуального плана.",
+    "Minuten pro Tag. 0 bedeutet Ruhetag. Die Vorlage gilt für Tage ohne eigenen Plan."
+  ],
+  "Export": [
+    "Экспорт",
+    "Export"
+  ],
+  "Sessions CSV": [
+    "Занятия CSV",
+    "Einheiten CSV"
+  ],
+  "Studio data JSON": [
+    "Данные студии JSON",
+    "Studiodaten JSON"
+  ],
+  "Includes notes and recording details. Download audio, covers and PDFs separately.": [
+    "Включает заметки и сведения о записях. Аудио, обложки и PDF скачиваются отдельно.",
+    "Enthält Notizen und Aufnahmedaten. Audio, Cover und PDFs separat herunterladen."
+  ],
+  "Save settings": [
+    "Сохранить",
+    "Speichern"
+  ],
+  "Reference piano": [
+    "Фортепиано",
+    "Klavier"
+  ],
+  "Tap a key to hear the note": [
+    "Нажмите клавишу, чтобы услышать ноту",
+    "Tippe auf eine Taste"
+  ],
+  "A4 =": [
+    "A4 =",
+    "A4 ="
+  ],
+  "Hz · Your range is highlighted in gold. Swipe along the keys to explore all six octaves.": [
+    "Гц · Диапазон выделен золотым. Прокручивайте клавиатуру для доступа ко всем шести октавам.",
+    "Hz · Der Tonumfang ist golden markiert. Wische für alle sechs Oktaven."
+  ],
+  "Metronome": [
+    "Метроном",
+    "Metronom"
+  ],
+  "Slower": [
+    "Медленнее",
+    "Langsamer"
+  ],
+  "BPM": [
+    "уд/мин",
+    "BPM"
+  ],
+  "Faster": [
+    "Быстрее",
+    "Schneller"
+  ],
+  "Tempo": [
+    "Темп",
+    "Tempo"
+  ],
+  "Beats per bar": [
+    "Долей в такте",
+    "Schläge pro Takt"
+  ],
+  "Tap tempo": [
+    "Задать темп",
+    "Tempo tippen"
+  ],
+  "Stop": [
+    "Стоп",
+    "Stopp"
+  ],
+  "Start": [
+    "Старт",
+    "Start"
+  ],
+  "Pitch monitor": [
+    "Интонация",
+    "Intonation"
+  ],
+  "Listening for a sustained note…": [
+    "Ожидание устойчивой ноты…",
+    "Warte auf einen gehaltenen Ton…"
+  ],
+  "In tune": [
+    "Точно",
+    "Stimmig"
+  ],
+  "Sing a single note at a time without accompaniment. Four steady readings add a note to the estimated range. Check the result before saving. Audio stays on this device.": [
+    "Пойте одну ноту без сопровождения. После четырёх устойчивых измерений нота войдёт в оценку диапазона. Проверьте результат перед сохранением. Аудио остаётся на устройстве.",
+    "Singe einen Ton ohne Begleitung. Vier stabile Messungen ergänzen den geschätzten Umfang. Prüfe das Ergebnis vor dem Speichern. Audio bleibt lokal."
+  ],
+  "Enable microphone": [
+    "Включить микрофон",
+    "Mikrofon aktivieren"
+  ],
+  "Stop listening": [
+    "Остановить",
+    "Anhalten"
+  ],
+  "Reset": [
+    "Сбросить",
+    "Zurücksetzen"
+  ],
+  "Use in session": [
+    "В занятие",
+    "Übernehmen"
+  ],
+  "Log range": [
+    "Записать диапазон",
+    "Umfang erfassen"
+  ],
+  "Practice session": [
+    "Занятие",
+    "Übungseinheit"
+  ],
+  "In progress": [
+    "В работе",
+    "In Arbeit"
+  ],
+  "Paused": [
+    "На паузе",
+    "Pausiert"
+  ],
+  "Pause": [
+    "Пауза",
+    "Pause"
+  ],
+  "Resume": [
+    "Продолжить",
+    "Fortsetzen"
+  ],
+  "Finish & log": [
+    "Завершить",
+    "Abschließen"
+  ],
+  "Record": [
+    "Запись",
+    "Aufnahme"
+  ],
+  "Pitch": [
+    "Высота",
+    "Tonhöhe"
+  ],
+  "Piano": [
+    "Фортепиано",
+    "Klavier"
+  ],
+  "Discard timer?": [
+    "Сбросить таймер?",
+    "Timer verwerfen?"
+  ],
+  "Discard": [
+    "Сбросить",
+    "Verwerfen"
+  ],
+  "Keep": [
+    "Оставить",
+    "Behalten"
+  ],
+  "Discard timer": [
+    "Сбросить таймер",
+    "Timer verwerfen"
+  ],
+  "Minimize": [
+    "Свернуть",
+    "Minimieren"
+  ],
+  "Filter recordings by piece": [
+    "Фильтр по произведению",
+    "Nach Stück filtern"
+  ],
+  "Compare": [
+    "Сравнить",
+    "Vergleichen"
+  ],
+  "Add recording": [
+    "Добавить запись",
+    "Neue Aufnahme"
+  ],
+  "Listening library": [
+    "Фонотека",
+    "Audiothek"
+  ],
+  "Add another take to compare recordings side by side.": [
+    "Добавьте ещё один дубль для сравнения.",
+    "Füge eine weitere Aufnahme zum Vergleich hinzu."
+  ],
+  "Listen to your progress": [
+    "Послушайте свой прогресс",
+    "Fortschritt hören"
+  ],
+  "Record a phrase or upload a take. Save two versions to compare them side by side.": [
+    "Запишите фразу или загрузите дубль. Сохраните две версии для сравнения.",
+    "Nimm eine Phrase auf oder lade sie hoch. Speichere zwei Versionen zum Vergleich."
+  ],
+  "Record or upload": [
+    "Записать или загрузить",
+    "Aufnehmen oder hochladen"
+  ],
+  "Edit recording": [
+    "Изменить запись",
+    "Aufnahme bearbeiten"
+  ],
+  "Upload audio": [
+    "Загрузить аудио",
+    "Audio hochladen"
+  ],
+  "MP3, M4A, WAV or WebM · Up to 50 MB": [
+    "MP3, M4A, WAV или WebM · до 50 МБ",
+    "MP3, M4A, WAV oder WebM · bis 50 MB"
+  ],
+  "Stop recording": [
+    "Остановить запись",
+    "Aufnahme stoppen"
+  ],
+  "Opening microphone…": [
+    "Включение микрофона…",
+    "Mikrofon wird aktiviert…"
+  ],
+  "Preparing preview…": [
+    "Подготовка записи…",
+    "Vorschau wird erstellt…"
+  ],
+  "Discard & retry": [
+    "Удалить и повторить",
+    "Neu versuchen"
+  ],
+  "Recording title": [
+    "Название записи",
+    "Aufnahmetitel"
+  ],
+  "Piece": [
+    "Произведение",
+    "Stück"
+  ],
+  "Linked session": [
+    "Занятие",
+    "Verknüpfte Einheit"
+  ],
+  "Current session": [
+    "Текущее занятие",
+    "Aktuelle Einheit"
+  ],
+  "Unlinked session": [
+    "Без занятия",
+    "Ohne Einheit"
+  ],
+  "Listening notes": [
+    "Заметки к записи",
+    "Hörnotizen"
+  ],
+  "At 0:27, listen to the vowel on the high note…": [
+    "На 0:27 обратите внимание на гласную на верхней ноте…",
+    "Bei 0:27 auf den Vokal im hohen Ton achten…"
+  ],
+  "Saving…": [
+    "Сохранение…",
+    "Speichern…"
+  ],
+  "Save recording": [
+    "Сохранить запись",
+    "Aufnahme speichern"
+  ],
+  "A / B listening": [
+    "Сравнение A / B",
+    "A / B Vergleich"
+  ],
+  "B": [
+    "B",
+    "B"
+  ],
+  "A": [
+    "A",
+    "A"
+  ],
+  "Take B": [
+    "Дубль B",
+    "Aufnahme B"
+  ],
+  "Take A": [
+    "Дубль A",
+    "Aufnahme A"
+  ],
+  "Play": [
+    "Слушать",
+    "Abspielen"
+  ],
+  "Notes": [
+    "Заметки",
+    "Notizen"
+  ],
+  "Loop": [
+    "Повтор",
+    "Schleife"
+  ],
+  "Switch to": [
+    "Перейти к",
+    "Wechsel zu"
+  ],
+  "Switch to hear the other recording at the same timestamp. Use each player’s timeline to compare different cuts.": [
+    "Переключайтесь между записями на той же секунде. Для сравнения разных фрагментов используйте шкалы времени.",
+    "Wechsle zur anderen Aufnahme am selben Zeitpunkt. Nutze die Zeitleisten für verschiedene Ausschnitte."
+  ],
+  "Practice activity": [
+    "Время занятий",
+    "Übezeit"
+  ],
+  "Activity period": [
+    "Период",
+    "Zeitraum"
+  ],
+  "day": [
+    "день",
+    "Tag"
+  ],
+  "days": [
+    "дней",
+    "Tage"
+  ],
+  "Activity source": [
+    "Источник",
+    "Datenquelle"
+  ],
+  "semitones": [
+    "полутонов",
+    "Halbtöne"
+  ],
+  "Edit range": [
+    "Изменить диапазон",
+    "Umfang ändern"
+  ],
+  "Tap a key to play": [
+    "Нажмите клавишу для звука",
+    "Taste zum Spielen antippen"
+  ],
+  "View all": [
+    "Все",
+    "Alle"
+  ],
+  "Choose your next piece": [
+    "Выберите следующее произведение",
+    "Nächstes Stück wählen"
+  ],
+  "Edit today’s plan": [
+    "Изменить план на сегодня",
+    "Tagesplan ändern"
+  ],
+  "of": [
+    "из",
+    "von"
+  ],
+  "complete": [
+    "готово",
+    "erledigt"
+  ],
+  "Log completed plan": [
+    "Внести выполненный план",
+    "Plan eintragen"
+  ],
+  "Recent sessions": [
+    "Последние занятия",
+    "Letzte Einheiten"
+  ],
+  "Your first practice log will appear here.": [
+    "Здесь появится ваше первое занятие.",
+    "Deine erste Einheit erscheint hier."
+  ],
+  "Next goals": [
+    "Ближайшие цели",
+    "Nächste Ziele"
+  ],
+  "Piece cover": [
+    "Обложка произведения",
+    "Stückcover"
+  ],
+  "List cover": [
+    "Обложка списка",
+    "Listencover"
+  ],
+  "Cover preview": [
+    "Предпросмотр",
+    "Vorschau"
+  ],
+  "Auto design": [
+    "Автодизайн",
+    "Automatisch"
+  ],
+  "Try another": [
+    "Другой вариант",
+    "Anderes Motiv"
+  ],
+  "Replace photo": [
+    "Заменить фото",
+    "Foto ersetzen"
+  ],
+  "Upload photo": [
+    "Загрузить фото",
+    "Foto hochladen"
+  ],
+  "Crop position": [
+    "Кадрирование",
+    "Ausschnitt"
+  ],
+  "Your title and artwork are composed here in Voce.": [
+    "VOCE объединяет название и картину в обложку.",
+    "VOCE kombiniert Titel und Gemälde zu einem Cover."
+  ],
+  "Artwork only. Choose Auto design to add lettering.": [
+    "Только картина. Для надписи выберите автодизайн.",
+    "Nur Gemälde. Wähle Automatisch für den Schriftzug."
+  ],
+  "Square crop · JPEG, PNG or WebP up to 20 MB": [
+    "Квадрат · JPEG, PNG или WebP до 20 МБ",
+    "Quadrat · JPEG, PNG oder WebP bis 20 MB"
+  ],
+  "Choose artwork": [
+    "Выбрать картину",
+    "Motiv wählen"
+  ],
+  "Use painting without lettering": [
+    "Без надписи",
+    "Ohne Schrift"
+  ],
+  "Add title and lettering": [
+    "Добавить надпись",
+    "Schrift hinzufügen"
+  ],
+  "Download cover": [
+    "Скачать обложку",
+    "Cover herunterladen"
+  ],
+  "Original text": [
+    "Оригинальный текст",
+    "Originaltext"
+  ],
+  "One line of the poem or libretto per line…": [
+    "Каждый стих или реплику начинайте с новой строки…",
+    "Jeden Vers in eine eigene Zeile schreiben…"
+  ],
+  "IPA transcription": [
+    "Транскрипция IPA",
+    "IPA-Transkription"
+  ],
+  "Paste or type the corresponding IPA lines…": [
+    "Вставьте или введите строки IPA…",
+    "Passende IPA-Zeilen eingeben oder einfügen…"
+  ],
+  "Keep line breaks aligned to see each phrase with its pronunciation.": [
+    "Совместите переносы строк, чтобы видеть произношение каждой фразы.",
+    "Gleiche Zeilenumbrüche verbinden Text und Aussprache."
+  ],
+  "Replace IPA PDF": [
+    "Заменить PDF с IPA",
+    "IPA-PDF ersetzen"
+  ],
+  "Upload IPA PDF": [
+    "Загрузить PDF с IPA",
+    "IPA-PDF hochladen"
+  ],
+  "Remove IPA PDF": [
+    "Убрать PDF с IPA",
+    "IPA-PDF entfernen"
+  ],
+  "Up to 30 MB": [
+    "До 30 МБ",
+    "Bis 30 MB"
+  ],
+  "IPA Google Drive link": [
+    "Ссылка на IPA в Google Диске",
+    "IPA-Link zu Google Drive"
+  ],
+  "Use a link from drive.google.com or docs.google.com.": [
+    "Используйте ссылку drive.google.com или docs.google.com.",
+    "Link von drive.google.com oder docs.google.com verwenden."
+  ],
+  "Text & IPA": [
+    "Текст и IPA",
+    "Text & IPA"
+  ],
+  "Save IPA": [
+    "Сохранить IPA",
+    "IPA speichern"
+  ],
+  "Open IPA PDF": [
+    "Открыть PDF с IPA",
+    "IPA-PDF öffnen"
+  ],
+  "Download IPA PDF": [
+    "Скачать PDF с IPA",
+    "IPA-PDF herunterladen"
+  ],
+  "IPA on Drive": [
+    "IPA на Диске",
+    "IPA auf Drive"
+  ],
+  "Copy IPA": [
+    "Копировать IPA",
+    "IPA kopieren"
+  ],
+  "Edit IPA": [
+    "Изменить IPA",
+    "IPA bearbeiten"
+  ],
+  "Add IPA": [
+    "Добавить IPA",
+    "IPA hinzufügen"
+  ],
+  "Open text & IPA": [
+    "Открыть текст и IPA",
+    "Text & IPA öffnen"
+  ],
+  "Pair the text with its transcription or attach an IPA document.": [
+    "Добавьте транскрипцию текста или прикрепите файл IPA.",
+    "Ergänze die Transkription oder lade ein IPA-Dokument hoch."
+  ],
+  "List name": [
+    "Название списка",
+    "Listenname"
+  ],
+  "Spring concert · Antwerp": [
+    "Весенний концерт · Антверпен",
+    "Frühlingskonzert · Antwerpen"
+  ],
+  "Event type": [
+    "Тип события",
+    "Veranstaltung"
+  ],
+  "Date (optional)": [
+    "Дата (по желанию)",
+    "Datum (optional)"
+  ],
+  "Performance order": [
+    "Порядок исполнения",
+    "Reihenfolge"
+  ],
+  "selected": [
+    "выбрано",
+    "gewählt"
+  ],
+  "Choose pieces below in the order you plan to sing them.": [
+    "Выберите произведения в порядке исполнения.",
+    "Wähle die Stücke in der Reihenfolge des Auftritts."
+  ],
+  "New piece": [
+    "Новое произведение",
+    "Neues Stück"
+  ],
+  "Find pieces": [
+    "Найти произведения",
+    "Stücke suchen"
+  ],
+  "Title or composer": [
+    "Название или композитор",
+    "Titel oder Komponist"
+  ],
+  "No matching pieces.": [
+    "Ничего не найдено.",
+    "Keine Treffer."
+  ],
+  "All pieces added.": [
+    "Все произведения добавлены.",
+    "Alle Stücke hinzugefügt."
+  ],
+  "Add your first piece above.": [
+    "Добавьте первое произведение выше.",
+    "Füge oben dein erstes Stück hinzu."
+  ],
+  "Programme notes": [
+    "Заметки к программе",
+    "Programmnotizen"
+  ],
+  "Round requirements, keys, cuts or accompanist notes": [
+    "Требования тура, тональности, купюры или заметки концертмейстера",
+    "Vorgaben, Tonarten, Striche oder Hinweise zur Begleitung"
+  ],
+  "Save list": [
+    "Сохранить список",
+    "Liste speichern"
+  ],
+  "Sheet music": [
+    "Ноты",
+    "Noten"
+  ],
+  "Replace PDF": [
+    "Заменить PDF",
+    "PDF ersetzen"
+  ],
+  "Upload PDF": [
+    "Загрузить PDF",
+    "PDF hochladen"
+  ],
+  "Remove PDF": [
+    "Убрать PDF",
+    "PDF entfernen"
+  ],
+  "Google Drive link": [
+    "Ссылка на Google Диск",
+    "Google-Drive-Link"
+  ],
+  "Download PDF": [
+    "Скачать PDF",
+    "PDF herunterladen"
+  ],
+  "Open Google Drive": [
+    "Открыть Google Диск",
+    "Google Drive öffnen"
+  ],
+  "Manage": [
+    "Изменить",
+    "Verwalten"
+  ],
+  "Add score": [
+    "Добавить ноты",
+    "Noten hinzufügen"
+  ],
+  "Upload a PDF or paste a Google Drive link.": [
+    "Загрузите PDF или вставьте ссылку на Google Диск.",
+    "PDF hochladen oder Google-Drive-Link einfügen."
+  ],
+  "Repertoire lists": [
+    "Списки репертуара",
+    "Repertoirelisten"
+  ],
+  "Create a concert or competition list with this piece.": [
+    "Создайте конкурсную или концертную программу с этим произведением.",
+    "Erstelle eine Konzert- oder Wettbewerbsliste mit diesem Stück."
+  ],
+  "Overview": [
+    "Обзор",
+    "Übersicht"
+  ],
+  "Studio": [
+    "Студия",
+    "Studio"
+  ],
+  "Vocal Studio": [
+    "Вокальная студия",
+    "Gesangsstudio"
+  ],
+  "Progress": [
+    "Прогресс",
+    "Fortschritt"
+  ],
+  "Calendar": [
+    "Календарь",
+    "Kalender"
+  ],
+  "System": [
+    "Система",
+    "System"
+  ],
+  "Search": [
+    "Поиск",
+    "Suche"
+  ],
+  "Lists": [
+    "Списки",
+    "Listen"
+  ],
+  "Results": [
+    "Результаты",
+    "Treffer"
+  ],
+  "No matches": [
+    "Ничего не найдено",
+    "Keine Treffer"
+  ],
+  "Good morning": [
+    "Доброе утро",
+    "Guten Morgen"
+  ],
+  "Good afternoon": [
+    "Добрый день",
+    "Guten Tag"
+  ],
+  "Good evening": [
+    "Добрый вечер",
+    "Guten Abend"
+  ],
+  "Expand sidebar": [
+    "Развернуть меню",
+    "Seitenleiste öffnen"
+  ],
+  "Collapse sidebar": [
+    "Свернуть меню",
+    "Seitenleiste einklappen"
+  ],
+  "Private · Only you": [
+    "Доступ только у вас",
+    "Privat · Nur du"
+  ],
+  "Title, composer, text or notes": [
+    "Название, композитор, текст или заметки",
+    "Titel, Komponist, Text oder Notizen"
+  ],
+  "Search pieces, lists, sessions, recordings, goals and saved plans.": [
+    "Поиск по произведениям, спискам, занятиям, записям, целям и планам.",
+    "Suche in Stücken, Listen, Einheiten, Aufnahmen, Zielen und Plänen."
+  ],
+  "Development checklist": [
+    "План разработки",
+    "Entwicklungsplan"
+  ],
+  "Planned modules": [
+    "В планах",
+    "In Planung"
+  ],
+  "Professional": [
+    "Профессия",
+    "Beruf"
+  ],
+  "Knowledge": [
+    "Знания",
+    "Wissen"
+  ],
+  "Personal archive": [
+    "Личный архив",
+    "Persönliches Archiv"
+  ],
+  "Opera Lab": [
+    "Оперная лаборатория",
+    "Opernlabor"
+  ],
+  "Career": [
+    "Карьера",
+    "Karriere"
+  ],
+  "Academy": [
+    "Академия",
+    "Akademie"
+  ],
+  "Opera World": [
+    "Мир оперы",
+    "Opernwelt"
+  ],
+  "Achievements": [
+    "Достижения",
+    "Erfolge"
+  ],
+  "Artist Yearbook": [
+    "Творческий ежегодник",
+    "Jahrbuch"
+  ],
+  "Foundation": [
+    "Основа студии",
+    "Grundlagen"
+  ],
+  "Partial": [
+    "Частично",
+    "Teilweise"
+  ],
+  "Repertoire 2.0": [
+    "Репертуар 2.0",
+    "Repertoire 2.0"
+  ],
+  "Diction & memorization": [
+    "Дикция и запоминание",
+    "Diktion und Auswendiglernen"
+  ],
+  "Characters & productions": [
+    "Персонажи и постановки",
+    "Figuren und Produktionen"
+  ],
+  "Career & calendar": [
+    "Карьера и календарь",
+    "Karriere und Kalender"
+  ],
+  "Academy & Opera World": [
+    "Академия и мир оперы",
+    "Akademie und Opernwelt"
+  ],
+  "Achievements & Artist Yearbook": [
+    "Достижения и ежегодник",
+    "Erfolge und Jahrbuch"
+  ],
+  "Final review": [
+    "Итоговая проверка",
+    "Abschlussprüfung"
+  ],
+  "AI services are not connected. Covers use the studio artwork or your photos.": [
+    "ИИ не подключён. Для обложек используются картины студии или ваши фото.",
+    "Keine KI verbunden. Cover verwenden Studiomotive oder eigene Fotos."
+  ],
+  "Navigation, private storage, search and language settings.": [
+    "Навигация, личное хранилище, поиск и языки.",
+    "Navigation, privater Speicher, Suche und Sprache."
+  ],
+  "Lists, covers and scores are available. Durations, detailed filters and programme exports are planned.": [
+    "Есть списки, обложки и ноты. В планах длительность, фильтры и экспорт программ.",
+    "Listen, Cover und Noten verfügbar. Dauer, Filter und Programmexport geplant."
+  ],
+  "Text, IPA and PDFs are available. Translation, pronunciation and recall practice are planned.": [
+    "Есть текст, IPA и PDF. В планах переводы, произношение и запоминание.",
+    "Text, IPA und PDFs verfügbar. Übersetzung, Aussprache und Lernübungen geplant."
+  ],
+  "Verified operas, roles, editions, libretti and sources.": [
+    "Проверенные данные об операх, ролях, изданиях, либретто и источниках.",
+    "Geprüfte Opern, Rollen, Ausgaben, Libretti und Quellen."
+  ],
+  "Scenes, acting questions, beats, relationships and staging notes.": [
+    "Сцены, вопросы, такты действия, отношения и мизансцены.",
+    "Szenen, Fragen, Aktionen, Beziehungen und Regienotizen."
+  ],
+  "Practice log, progress and recordings are available. Voice biography and stage routines are planned.": [
+    "Есть дневник, статистика и записи. В планах история голоса и подготовка к сцене.",
+    "Tagebuch, Fortschritt und Aufnahmen verfügbar. Stimmbiografie und Bühnenroutine geplant."
+  ],
+  "Weekly plans and goals are available. Applications, CVs, events and reminders are planned.": [
+    "Есть недельные планы и цели. В планах заявки, резюме, события и напоминания.",
+    "Wochenpläne und Ziele verfügbar. Bewerbungen, Lebensläufe, Termine und Erinnerungen geplant."
+  ],
+  "Courses, resources and news from authorized sources.": [
+    "Курсы, материалы и новости из разрешённых источников.",
+    "Kurse, Materialien und Nachrichten aus autorisierten Quellen."
+  ],
+  "Personal milestones and a printable annual archive.": [
+    "Личные достижения и ежегодник для печати.",
+    "Persönliche Meilensteine und Jahresarchiv zum Drucken."
+  ],
+  "Backup and restore, accessibility and device testing.": [
+    "Копирование и восстановление, доступность и тесты на устройствах.",
+    "Sicherung, Wiederherstellung, Barrierefreiheit und Gerätetests."
+  ],
+  "Opening your studio…": [
+    "Открываем студию…",
+    "Studio wird geöffnet…"
+  ],
+  "Settings saved": [
+    "Настройки сохранены",
+    "Einstellungen gespeichert"
+  ],
+  "Obsidian": [
+    "Обсидиан",
+    "Obsidian"
+  ],
+  "Charcoal": [
+    "Графит",
+    "Anthrazit"
+  ],
+  "Mon": [
+    "Пн",
+    "Mo"
+  ],
+  "Tue": [
+    "Вт",
+    "Di"
+  ],
+  "Wed": [
+    "Ср",
+    "Mi"
+  ],
+  "Thu": [
+    "Чт",
+    "Do"
+  ],
+  "Fri": [
+    "Пт",
+    "Fr"
+  ],
+  "Sat": [
+    "Сб",
+    "Sa"
+  ],
+  "Sun": [
+    "Вс",
+    "So"
+  ],
+  "This week": [
+    "Эта неделя",
+    "Diese Woche"
+  ],
+  "Last week": [
+    "Прошлая неделя",
+    "Letzte Woche"
+  ],
+  "12 weeks": [
+    "12 недель",
+    "12 Wochen"
+  ],
+  "7 days": [
+    "7 дней",
+    "7 Tage"
+  ],
+  "90 days": [
+    "90 дней",
+    "90 Tage"
+  ],
+  "365 days": [
+    "365 дней",
+    "365 Tage"
+  ],
+  "Planned": [
+    "План",
+    "Geplant"
+  ],
+  "Logged": [
+    "Факт",
+    "Erfasst"
+  ],
+  "All stages": [
+    "Все этапы",
+    "Alle Stände"
+  ],
+  "All types": [
+    "Все типы",
+    "Alle Arten"
+  ],
+  "To learn": [
+    "Выучить",
+    "Geplant"
+  ],
+  "In study": [
+    "В работе",
+    "In Arbeit"
+  ],
+  "Memorising": [
+    "Наизусть",
+    "Auswendiglernen"
+  ],
+  "Polishing": [
+    "Шлифовка",
+    "Feinschliff"
+  ],
+  "Performance ready": [
+    "Готово к сцене",
+    "Bühnenreif"
+  ],
+  "Archived": [
+    "Архив",
+    "Archiviert"
+  ],
+  "Not logged": [
+    "Не указано",
+    "Nicht erfasst"
+  ],
+  "Not rated": [
+    "Без оценки",
+    "Unbewertet"
+  ],
+  "Very tired": [
+    "Очень усталый",
+    "Sehr müde"
+  ],
+  "Tired": [
+    "Усталый",
+    "Müde"
+  ],
+  "Neutral": [
+    "Нейтрально",
+    "Neutral"
+  ],
+  "Fresh": [
+    "Свежий",
+    "Frisch"
+  ],
+  "Very fresh": [
+    "Очень свежий",
+    "Sehr frisch"
+  ],
+  "Fresher": [
+    "Свежее",
+    "Frischer"
+  ],
+  "No change": [
+    "Без изменений",
+    "Unverändert"
+  ],
+  "More tired": [
+    "Усталее",
+    "Müder"
+  ],
+  "Vocal practice": [
+    "Вокал",
+    "Gesang"
+  ],
+  "Breath support": [
+    "Опора",
+    "Atemstütze"
+  ],
+  "Legato": [
+    "Легато",
+    "Legato"
+  ],
+  "Passaggio": [
+    "Переход",
+    "Passaggio"
+  ],
+  "Resonance": [
+    "Резонанс",
+    "Resonanz"
+  ],
+  "Diction": [
+    "Дикция",
+    "Diktion"
+  ],
+  "Vocal ease": [
+    "Свобода",
+    "Leichtigkeit"
+  ],
+  "Lesson": [
+    "Урок",
+    "Unterricht"
+  ],
+  "Coaching": [
+    "Коучинг",
+    "Coaching"
+  ],
+  "Rehearsal": [
+    "Репетиция",
+    "Probe"
+  ],
+  "Performance": [
+    "Выступление",
+    "Auftritt"
+  ],
+  "Audition": [
+    "Прослушивание",
+    "Vorsingen"
+  ],
+  "Concert": [
+    "Концерт",
+    "Konzert"
+  ],
+  "Competition": [
+    "Конкурс",
+    "Wettbewerb"
+  ],
+  "Recital": [
+    "Сольный концерт",
+    "Liederabend"
+  ],
+  "Other": [
+    "Другое",
+    "Sonstiges"
+  ],
+  "Aria": [
+    "Ария",
+    "Arie"
+  ],
+  "Art song": [
+    "Романс",
+    "Kunstlied"
+  ],
+  "Oratorio": [
+    "Оратория",
+    "Oratorium"
+  ],
+  "Role": [
+    "Роль",
+    "Rolle"
+  ],
+  "Ensemble": [
+    "Ансамбль",
+    "Ensemble"
+  ],
+  "Vocalise": [
+    "Вокализ",
+    "Vokalise"
+  ],
+  "Text": [
+    "Текст",
+    "Text"
+  ],
+  "Both": [
+    "Вместе",
+    "Beides"
+  ],
+  "Open PDF": [
+    "Открыть PDF",
+    "PDF öffnen"
+  ],
+  "No piece": [
+    "Без произведения",
+    "Ohne Stück"
+  ],
+  "No session": [
+    "Без занятия",
+    "Ohne Einheit"
+  ],
+  "All repertoire": [
+    "Весь репертуар",
+    "Gesamtes Repertoire"
+  ],
+  "Practice · 30 days": [
+    "Занятия · 30 дней",
+    "Übezeit · 30 Tage"
+  ],
+  "Sessions · 30 days": [
+    "Занятий · 30 дней",
+    "Einheiten · 30 Tage"
+  ],
+  "Active days · 30 days": [
+    "Дней · 30 дней",
+    "Aktive Tage · 30 Tage"
+  ],
+  "Weekly plan": [
+    "Недельный план",
+    "Wochenplan"
+  ],
+  "SOVT warm-up": [
+    "Разминка SOVT",
+    "SOVT-Einsingen"
+  ],
+  "Breath & legato": [
+    "Дыхание и легато",
+    "Atmung und Legato"
+  ],
+  "Passaggio work": [
+    "Работа над переходом",
+    "Passaggio"
+  ],
+  "Repertoire study": [
+    "Репертуар",
+    "Repertoirearbeit"
+  ],
+  "days.one": [
+    "день",
+    "Tag"
+  ],
+  "days.few": [
+    "дня",
+    "Tage"
+  ],
+  "days.many": [
+    "дней",
+    "Tage"
+  ],
+  "pieces.one": [
+    "произведение",
+    "Stück"
+  ],
+  "pieces.few": [
+    "произведения",
+    "Stücke"
+  ],
+  "pieces.many": [
+    "произведений",
+    "Stücke"
+  ],
+  "sessions.one": [
+    "занятие",
+    "Einheit"
+  ],
+  "sessions.few": [
+    "занятия",
+    "Einheiten"
+  ],
+  "sessions.many": [
+    "занятий",
+    "Einheiten"
+  ],
+  "semitones.one": [
+    "полутон",
+    "Halbton"
+  ],
+  "semitones.few": [
+    "полутона",
+    "Halbtöne"
+  ],
+  "semitones.many": [
+    "полутонов",
+    "Halbtöne"
+  ],
+  "semitone": [
+    "полутон",
+    "Halbton"
+  ],
+  "recording": [
+    "запись",
+    "Aufnahme"
+  ],
+  "list": [
+    "список",
+    "Liste"
+  ],
+  "goal": [
+    "цель",
+    "Ziel"
+  ],
+  "Deleted": [
+    "Удалено",
+    "Gelöscht"
+  ],
+  "Session updated": [
+    "Занятие обновлено",
+    "Einheit aktualisiert"
+  ],
+  "Piece saved": [
+    "Произведение сохранено",
+    "Stück gespeichert"
+  ],
+  "Text & IPA saved": [
+    "Текст и IPA сохранены",
+    "Text und IPA gespeichert"
+  ],
+  "IPA copied": [
+    "IPA скопирована",
+    "IPA kopiert"
+  ],
+  "Plan saved": [
+    "План сохранён",
+    "Plan gespeichert"
+  ],
+  "Range saved": [
+    "Диапазон сохранён",
+    "Umfang gespeichert"
+  ],
+  "Goal saved": [
+    "Цель сохранена",
+    "Ziel gespeichert"
+  ],
+  "Couldn’t sync your studio. Check your connection and try again.": [
+    "Не удалось загрузить студию. Проверьте подключение и повторите попытку.",
+    "Studio konnte nicht geladen werden. Verbindung prüfen und erneut versuchen."
+  ],
+  "Exercise / other": [
+    "Упражнение или другое",
+    "Übung oder Sonstiges"
+  ],
+  "Piece updated": [
+    "Произведение обновлено",
+    "Stück aktualisiert"
+  ],
+  "Added to repertoire": [
+    "Добавлено в репертуар",
+    "Zum Repertoire hinzugefügt"
+  ],
+  "Plan updated": [
+    "План обновлён",
+    "Plan aktualisiert"
+  ],
+  "List saved": [
+    "Список сохранён",
+    "Liste gespeichert"
+  ],
+  "Recording saved": [
+    "Запись сохранена",
+    "Aufnahme gespeichert"
+  ],
+  "Enter a list name.": [
+    "Укажите название списка.",
+    "Gib einen Listennamen ein."
+  ],
+  "Choose both notes, with the lower one first.": [
+    "Укажите обе ноты, начиная с нижней.",
+    "Beide Töne wählen, den tieferen zuerst."
+  ],
+  "Choose the lower note first.": [
+    "Сначала выберите нижнюю ноту.",
+    "Den tieferen Ton zuerst wählen."
+  ],
+  "Add a focus for this session.": [
+    "Укажите задачу занятия.",
+    "Gib einen Schwerpunkt ein."
+  ],
+  "Use a Google Drive or Google Docs link.": [
+    "Используйте ссылку на Google Диск или Google Документы.",
+    "Verwende einen Link zu Google Drive oder Google Docs."
+  ],
+  "Check your starting range.": [
+    "Проверьте исходный диапазон.",
+    "Prüfe deinen Ausgangsumfang."
+  ],
+  "Choose durations that fit in a day.": [
+    "Общая длительность превышает сутки.",
+    "Gesamtdauer auf einen Tag begrenzen."
+  ],
+  "Select a PDF up to 30 MB.": [
+    "Выберите PDF до 30 МБ.",
+    "PDF bis 30 MB auswählen."
+  ],
+  "Select an IPA PDF up to 30 MB.": [
+    "Выберите PDF с IPA до 30 МБ.",
+    "IPA-PDF bis 30 MB auswählen."
+  ],
+  "Choose a JPEG, PNG or WebP image up to 20 MB.": [
+    "Выберите JPEG, PNG или WebP до 20 МБ.",
+    "Wähle JPEG, PNG oder WebP bis 20 MB."
+  ],
+  "Stop recording before saving.": [
+    "Сначала остановите запись.",
+    "Aufnahme vor dem Speichern stoppen."
+  ],
+  "Record or choose a sound file first.": [
+    "Сначала запишите или выберите аудио.",
+    "Zuerst aufnehmen oder eine Audiodatei wählen."
+  ],
+  "Couldn’t play the audio. Download it to listen on your device.": [
+    "Звук недоступен. Скачайте запись для прослушивания.",
+    "Wiedergabe nicht möglich. Lade die Aufnahme herunter."
+  ],
+  "Sound is unavailable in this browser.": [
+    "Звук недоступен в этом браузере.",
+    "Ton ist in diesem Browser nicht verfügbar."
+  ],
+  "Range added to this practice session": [
+    "Диапазон добавлен к занятию",
+    "Umfang zur Einheit hinzugefügt"
+  ],
+  "Waiting for your studio to connect. Try again shortly.": [
+    "Подключаемся к студии. Повторите попытку чуть позже.",
+    "Studio verbindet sich. Bitte gleich erneut versuchen."
+  ],
+  "Could not save your changes. Try again.": [
+    "Не удалось сохранить изменения. Повторите попытку.",
+    "Speichern fehlgeschlagen. Bitte erneut versuchen."
+  ],
+  "Couldn’t save. Check your connection and try again.": [
+    "Не удалось сохранить. Проверьте подключение и повторите попытку.",
+    "Speichern fehlgeschlagen. Verbindung prüfen und erneut versuchen."
+  ],
+  "Session logged": [
+    "Занятие сохранено",
+    "Einheit erfasst"
+  ],
+  "Plan complete. Log your session to count the time.": [
+    "План выполнен. Внесите занятие, чтобы учесть время.",
+    "Plan erledigt. Trage die Einheit für die Zeitstatistik ein."
+  ],
+  "on": [
+    "вкл.",
+    "an"
+  ],
+  "off": [
+    "выкл.",
+    "aus"
+  ],
+  "This item changed on another device. Refresh Voce before editing it again.": [
+    "Запись изменена на другом устройстве. Обновите страницу.",
+    "Eintrag auf einem anderen Gerät geändert. VOCE neu laden."
+  ],
+  "Title": [
+    "Название",
+    "Titel"
+  ],
+  "Category": [
+    "Категория",
+    "Kategorie"
+  ],
+  "Genre": [
+    "Жанр",
+    "Gattung"
+  ],
+  "Opera": [
+    "Опера",
+    "Oper"
+  ],
+  "Lied & Art Song": [
+    "Камерная песня",
+    "Lied & Kunstlied"
+  ],
+  "Oratorio & Sacred Music": [
+    "Оратория и духовная музыка",
+    "Oratorium & Kirchenmusik"
+  ],
+  "Unknown": [
+    "Не указано",
+    "Unbekannt"
+  ],
+  "Work, role & musical details": [
+    "Произведение, роль и музыка",
+    "Werk, Rolle und Musik"
+  ],
+  "Work or opera": [
+    "Цикл или опера",
+    "Werk oder Oper"
+  ],
+  "Character": [
+    "Персонаж",
+    "Figur"
+  ],
+  "Composition date": [
+    "Дата создания",
+    "Entstehungszeit"
+  ],
+  "Historical period": [
+    "Эпоха",
+    "Epoche"
+  ],
+  "Duration": [
+    "Длительность",
+    "Dauer"
+  ],
+  "Duration (min:sec)": [
+    "Время (мин:сек)",
+    "Dauer (Min:Sek)"
+  ],
+  "Seconds": [
+    "Секунды",
+    "Sekunden"
+  ],
+  "Key": [
+    "Тональность",
+    "Tonart"
+  ],
+  "Tessitura": [
+    "Тесситура",
+    "Tessitur"
+  ],
+  "Memorized": [
+    "Выучено наизусть",
+    "Auswendig"
+  ],
+  "Performed": [
+    "Исполнено",
+    "Aufgeführt"
+  ],
+  "Preparation & feedback": [
+    "Подготовка и отзывы",
+    "Vorbereitung und Feedback"
+  ],
+  "Preparation": [
+    "Подготовка",
+    "Vorbereitung"
+  ],
+  "Music": [
+    "Музыка",
+    "Musik"
+  ],
+  "Memorization": [
+    "Запоминание",
+    "Auswendiglernen"
+  ],
+  "Vocal preparation": [
+    "Вокальная подготовка",
+    "Stimmarbeit"
+  ],
+  "Interpretation": [
+    "Интерпретация",
+    "Interpretation"
+  ],
+  "Teacher feedback": [
+    "Отзывы педагога",
+    "Feedback der Lehrkraft"
+  ],
+  "Study history": [
+    "История работы",
+    "Studienverlauf"
+  ],
+  "Dates, milestones and changes…": [
+    "Даты, этапы и изменения…",
+    "Daten, Meilensteine und Änderungen…"
+  ],
+  "Score & listening links": [
+    "Ссылки на ноты и записи",
+    "Noten und Hörbeispiele"
+  ],
+  "External score": [
+    "Ноты по ссылке",
+    "Externe Noten"
+  ],
+  "Check this link": [
+    "Проверьте ссылку",
+    "Link prüfen"
+  ],
+  "Enter a duration like 3:25 or leave it blank.": [
+    "Укажите время в формате 3:25 или оставьте поле пустым.",
+    "Dauer wie 3:25 eingeben oder leer lassen."
+  ],
+  "Exam": [
+    "Экзамен",
+    "Prüfung"
+  ],
+  "Project": [
+    "Проект",
+    "Projekt"
+  ],
+  "Description": [
+    "Описание",
+    "Beschreibung"
+  ],
+  "Drag to reorder": [
+    "Перетащите для смены порядка",
+    "Zum Sortieren ziehen"
+  ],
+  "untimed": [
+    "без времени",
+    "ohne Dauer"
+  ],
+  "Known duration": [
+    "Известная длительность",
+    "Erfasste Dauer"
+  ],
+  "Total duration": [
+    "Общая длительность",
+    "Gesamtdauer"
+  ],
+  "Programme breakdown": [
+    "Состав программы",
+    "Programmverteilung"
+  ],
+  "All": [
+    "Все",
+    "Alle"
+  ],
+  "Filters": [
+    "Фильтры",
+    "Filter"
+  ],
+  "Sort by": [
+    "Сортировка",
+    "Sortieren nach"
+  ],
+  "Reverse order": [
+    "Обратный порядок",
+    "Umgekehrte Reihenfolge"
+  ],
+  "Default order": [
+    "По порядку",
+    "Reihenfolge"
+  ],
+  "Under 3 min": [
+    "До 3 мин",
+    "Unter 3 Min."
+  ],
+  "3 to 5 min": [
+    "От 3 до 5 мин",
+    "3 bis 5 Min."
+  ],
+  "Over 5 min": [
+    "Более 5 мин",
+    "Über 5 Min."
+  ],
+  "Medieval": [
+    "Средневековье",
+    "Mittelalter"
+  ],
+  "Renaissance": [
+    "Возрождение",
+    "Renaissance"
+  ],
+  "Baroque": [
+    "Барокко",
+    "Barock"
+  ],
+  "Classical": [
+    "Классицизм",
+    "Klassik"
+  ],
+  "Romantic": [
+    "Романтизм",
+    "Romantik"
+  ],
+  "20th century": [
+    "XX век",
+    "20. Jahrhundert"
+  ],
+  "Contemporary": [
+    "Современная музыка",
+    "Zeitgenössisch"
+  ],
+  "Recitative": [
+    "Речитатив",
+    "Rezitativ"
+  ],
+  "Opera scene": [
+    "Оперная сцена",
+    "Opernszene"
+  ],
+  "Romance": [
+    "Романс",
+    "Romanze"
+  ],
+  "Song cycle": [
+    "Вокальный цикл",
+    "Liederzyklus"
+  ],
+  "Mass": [
+    "Месса",
+    "Messe"
+  ],
+  "Cantata": [
+    "Кантата",
+    "Kantate"
+  ],
+  "Motet": [
+    "Мотет",
+    "Motette"
+  ],
+  "Sacred song": [
+    "Духовная песня",
+    "Geistliches Lied"
+  ],
+  "Print": [
+    "Печать",
+    "Drucken"
+  ],
+  "Pieces": [
+    "Произведений",
+    "Stücke"
+  ],
+  "Timing": [
+    "Хронометраж",
+    "Zeitangaben"
+  ],
+  "Entire programme": [
+    "Вся программа",
+    "Ganzes Programm"
+  ],
+  "Entire library": [
+    "Вся коллекция",
+    "Gesamte Sammlung"
+  ],
+  "Document language": [
+    "Язык документа",
+    "Dokumentsprache"
+  ],
+  "Exports include all pieces in saved order, regardless of filters.": [
+    "В экспорт входят все произведения в сохранённом порядке без учёта фильтров.",
+    "Alle Stücke werden in gespeicherter Reihenfolge ohne Filter exportiert."
+  ],
+  "Include study notes, feedback and links in CSV": [
+    "Добавить в CSV заметки, отзывы и ссылки",
+    "Notizen, Feedback und Links in CSV aufnehmen"
+  ],
+  "Preparing…": [
+    "Подготовка…",
+    "Vorbereitung…"
+  ],
+  "Export failed. Try again or use Print.": [
+    "Ошибка экспорта. Повторите попытку или выберите печать.",
+    "Export fehlgeschlagen. Erneut versuchen oder drucken."
+  ],
+  "Add audio or video": [
+    "Аудио или видео",
+    "Audio oder Video"
+  ],
+  "Upload audio or video": [
+    "Загрузить аудио или видео",
+    "Audio oder Video hochladen"
+  ],
+  "Video": [
+    "Видео",
+    "Video"
+  ],
+  "Audio, MP4, MOV or WebM · Up to 50 MB": [
+    "Аудио, MP4, MOV или WebM · до 50 МБ",
+    "Audio, MP4, MOV oder WebM · bis 50 MB"
+  ],
+  "Choose audio, MP4, MOV or WebM.": [
+    "Выберите аудио, MP4, MOV или WebM.",
+    "Audio, MP4, MOV oder WebM wählen."
+  ],
+  "Choose a recording up to 50 MB.": [
+    "Выберите запись до 50 МБ.",
+    "Aufnahme bis 50 MB wählen."
+  ],
+  "Record or select a file first.": [
+    "Сначала сделайте запись или выберите файл.",
+    "Zuerst aufnehmen oder Datei wählen."
+  ],
+  "Catalogue, preparation, recordings, programme timing and exports are available. AI artwork still requires a provider.": [
+    "Готовы каталог, подготовка, записи, хронометраж и экспорт. Для обложек с ИИ нужен отдельный сервис.",
+    "Katalog, Vorbereitung, Aufnahmen, Dauer und Export verfügbar. KI-Cover benötigen einen Anbieter."
+  ],
+  "Add text & IPA": [
+    "Добавить текст и МФА",
+    "Text und IPA hinzufügen"
+  ],
+  "Add the original text to listen and practise. Use one line per phrase.": [
+    "Добавьте оригинал для прослушивания и практики. Каждая фраза с новой строки.",
+    "Zum Hören und Üben den Originaltext eingeben. Pro Phrase eine Zeile verwenden."
+  ],
+  "All scenes": [
+    "Все сцены",
+    "Alle Szenen"
+  ],
+  "Analysis & interpretation": [
+    "Анализ и интерпретация",
+    "Analyse und Interpretation"
+  ],
+  "Choose a voice": [
+    "Выбрать голос",
+    "Stimme auswählen"
+  ],
+  "Choose at least two lines to reorder.": [
+    "Выберите хотя бы две строки.",
+    "Mindestens zwei Zeilen auswählen."
+  ],
+  "Clear this piece’s review history, difficult marks and schedule?": [
+    "Удалить историю повторений, пометки трудных мест и график повторений этого произведения?",
+    "Verlauf, Markierungen und Wiederholungsplan für dieses Stück löschen?"
+  ],
+  "Continue the scene from memory.": [
+    "Продолжите сцену по памяти.",
+    "Die Szene auswendig fortsetzen."
+  ],
+  "Device voice": [
+    "Голос устройства",
+    "Gerätestimme"
+  ],
+  "Difficult": [
+    "Трудные места",
+    "Schwierig"
+  ],
+  "Difficulty": [
+    "Сложность",
+    "Schwierigkeit"
+  ],
+  "Discard unsaved text changes?": [
+    "Отменить несохранённые изменения текста?",
+    "Ungespeicherte Textänderungen verwerfen?"
+  ],
+  "Due for review": [
+    "К повторению",
+    "Zur Wiederholung"
+  ],
+  "Edit text": [
+    "Изменить текст",
+    "Text bearbeiten"
+  ],
+  "Enter a scene name on its first line. Add partner cues on the lines you answer. Keep other lines blank.": [
+    "Впишите название сцены в её первой строке. Реплики партнёра впишите напротив своих ответов. Остальные строки оставьте пустыми.",
+    "Szenennamen in die erste Zeile schreiben. Stichwörter in die Zeilen der eigenen Antworten eintragen. Andere Zeilen frei lassen."
+  ],
+  "Exercise": [
+    "Упражнение",
+    "Übung"
+  ],
+  "Export analysis": [
+    "Экспорт анализа",
+    "Analyse exportieren"
+  ],
+  "Export failed. Try again.": [
+    "Не удалось экспортировать. Попробуйте ещё раз.",
+    "Export fehlgeschlagen. Erneut versuchen."
+  ],
+  "Hide more": [
+    "Скрыть больше",
+    "Mehr ausblenden"
+  ],
+  "Includes every layer in the selected language and your analysis notes. Three columns combine both translations.": [
+    "Включает все слои выбранного языка и заметки по анализу. В трёх столбцах оба перевода объединены.",
+    "Alle Ebenen der gewählten Sprache und die Analyse werden exportiert. Bei drei Spalten stehen beide Übersetzungen zusammen."
+  ],
+  "Line counts differ. Leave a blank line for each missing phrase.": [
+    "Число строк отличается. Оставляйте пустую строку для каждой пропущенной фразы.",
+    "Die Zeilenzahl weicht ab. Für jede fehlende Phrase eine Zeile frei lassen."
+  ],
+  "Listen, repeat and check the phrase.": [
+    "Прослушайте, повторите и проверьте фразу.",
+    "Phrase anhören, nachsprechen und prüfen."
+  ],
+  "Loop phrase": [
+    "Повторять фразу",
+    "Phrase in Schleife"
+  ],
+  "My pronunciation": [
+    "Моё произношение",
+    "Meine Aussprache"
+  ],
+  "Next phrase": [
+    "Следующая фраза",
+    "Nächste Phrase"
+  ],
+  "Next review": [
+    "Следующее повторение",
+    "Nächste Wiederholung"
+  ],
+  "No local voice found. Install a device voice or use a recording.": [
+    "Локальный голос не найден. Установите голос на устройство или используйте запись.",
+    "Keine lokale Stimme verfügbar. Eine Stimme installieren oder eine Aufnahme verwenden."
+  ],
+  "No phrases in this set. Choose all phrases to continue.": [
+    "Здесь нет фраз. Выберите все фразы, чтобы продолжить.",
+    "Auswahl leer. Zum Fortfahren alle Phrasen auswählen."
+  ],
+  "Open diction studio": [
+    "Открыть студию дикции",
+    "Aussprache üben"
+  ],
+  "Phrase": [
+    "Фраза",
+    "Phrase"
+  ],
+  "Phrase highlight": [
+    "Подсветка фразы",
+    "Phrasenmarkierung"
+  ],
+  "Play from here": [
+    "Слушать отсюда",
+    "Ab hier abspielen"
+  ],
+  "Play phrase": [
+    "Слушать фразу",
+    "Phrase abspielen"
+  ],
+  "Playback failed. Try another local voice.": [
+    "Не удалось воспроизвести. Выберите другой голос.",
+    "Wiedergabe fehlgeschlagen. Andere lokale Stimme wählen."
+  ],
+  "Practice set": [
+    "Набор фраз",
+    "Übungsauswahl"
+  ],
+  "Practise": [
+    "Практика",
+    "Üben"
+  ],
+  "Previous phrase": [
+    "Предыдущая фраза",
+    "Vorherige Phrase"
+  ],
+  "Previous versions": [
+    "Предыдущие версии",
+    "Frühere Versionen"
+  ],
+  "Printable HTML": [
+    "HTML для печати",
+    "Druckbares HTML"
+  ],
+  "Rate your recall to save this review and schedule the next one.": [
+    "Оцените свой ответ, чтобы сохранить результат и назначить следующее повторение.",
+    "Antwort bewerten, um die Übung zu speichern und die nächste Wiederholung zu planen."
+  ],
+  "Rated exercises will appear here.": [
+    "Здесь появятся упражнения с оценками.",
+    "Hier erscheinen bewertete Übungen."
+  ],
+  "Recite the phrase, then hide more.": [
+    "Произнесите фразу, затем скройте ещё часть текста.",
+    "Phrase aufsagen, dann mehr ausblenden."
+  ],
+  "Remove version": [
+    "Удалить версию",
+    "Version entfernen"
+  ],
+  "Reset review history": [
+    "Очистить историю повторений",
+    "Verlauf zurücksetzen"
+  ],
+  "Respond to your partner.": [
+    "Ответьте партнёру.",
+    "Auf das Stichwort antworten."
+  ],
+  "Restart": [
+    "Начать заново",
+    "Neu starten"
+  ],
+  "Restore": [
+    "Восстановить",
+    "Wiederherstellen"
+  ],
+  "Restored to draft": [
+    "Восстановлено в черновике",
+    "Im Entwurf wiederhergestellt"
+  ],
+  "Restoring changes the draft only. Save to keep it.": [
+    "Версия восстановится в черновике. Сохраните изменения, чтобы применить их.",
+    "Die Wiederherstellung ändert nur den Entwurf. Zum Übernehmen speichern."
+  ],
+  "Reveal answer": [
+    "Показать ответ",
+    "Antwort zeigen"
+  ],
+  "Review history": [
+    "История повторений",
+    "Lernverlauf"
+  ],
+  "Save text": [
+    "Сохранить текст",
+    "Text speichern"
+  ],
+  "Scene": [
+    "Сцена",
+    "Szene"
+  ],
+  "Scenes & partner cues": [
+    "Сцены и реплики партнёра",
+    "Szenen und Stichwörter"
+  ],
+  "Sets the preferred translation in the diction studio.": [
+    "Язык перевода по умолчанию в студии дикции.",
+    "Bevorzugte Übersetzung für die Ausspracheübungen."
+  ],
+  "Sing the original from the translation.": [
+    "Спойте оригинал по переводу.",
+    "Original anhand der Übersetzung singen."
+  ],
+  "Speed": [
+    "Скорость",
+    "Tempo"
+  ],
+  "Supply the missing words.": [
+    "Вставьте пропущенные слова.",
+    "Fehlende Wörter ergänzen."
+  ],
+  "Tap a word to hear it. Device speech follows the original text. Use your own recording for sung diction.": [
+    "Нажмите на слово для прослушивания оригинала. Для вокальной дикции используйте свою запись.",
+    "Ein Wort antippen, um es zu hören. Die Stimme liest den Originaltext. Für Gesangsdiktion eine eigene Aufnahme verwenden."
+  ],
+  "Tap the lines in their original order.": [
+    "Выберите строки в исходном порядке.",
+    "Zeilen in der ursprünglichen Reihenfolge antippen."
+  ],
+  "Translations": [
+    "Переводы",
+    "Übersetzungen"
+  ],
+  "Type your answer or recite aloud…": [
+    "Введите ответ или произнесите вслух…",
+    "Antwort eingeben oder laut aufsagen…"
+  ],
+  "Use the initials to recall the phrase.": [
+    "Вспомните фразу по первым буквам.",
+    "Phrase anhand der Anfangsbuchstaben aufsagen."
+  ],
+  "Your answer": [
+    "Ваш ответ",
+    "Deine Antwort"
+  ],
+  "Word by word": [
+    "Дословно",
+    "Wort für Wort"
+  ],
+  "Literary translation": [
+    "Литературный перевод",
+    "Literarische Übersetzung"
+  ],
+  "Grammar": [
+    "Грамматика",
+    "Grammatik"
+  ],
+  "Pronunciation notes": [
+    "Заметки о произношении",
+    "Aussprachehinweise"
+  ],
+  "Word & phrase stress": [
+    "Словесное и фразовое ударение",
+    "Wort- und Satzakzente"
+  ],
+  "Historical & poetic context": [
+    "Исторический и поэтический контекст",
+    "Historischer und poetischer Kontext"
+  ],
+  "Scene names": [
+    "Названия сцен",
+    "Szenennamen"
+  ],
+  "Partner cues": [
+    "Реплики партнёра",
+    "Stichwörter"
+  ],
+  "Missing words": [
+    "Пропущенные слова",
+    "Lückentext"
+  ],
+  "Fade text": [
+    "Скрытие текста",
+    "Text ausblenden"
+  ],
+  "First letters": [
+    "Первые буквы",
+    "Anfangsbuchstaben"
+  ],
+  "Reorder lines": [
+    "Порядок строк",
+    "Zeilen ordnen"
+  ],
+  "From translation": [
+    "По переводу",
+    "Aus der Übersetzung"
+  ],
+  "Repeat phrase": [
+    "Повторение фразы",
+    "Phrase wiederholen"
+  ],
+  "Scene recall": [
+    "Сцена по памяти",
+    "Szene auswendig"
+  ],
+  "Gentle": [
+    "Легко",
+    "Einfach"
+  ],
+  "Standard": [
+    "Средне",
+    "Mittel"
+  ],
+  "Advanced": [
+    "Сложно",
+    "Fortgeschritten"
+  ],
+  "All phrases": [
+    "Все фразы",
+    "Alle Phrasen"
+  ],
+  "Add a translation to practise recall.": [
+    "Добавьте перевод для этого упражнения.",
+    "Für diese Übung eine Übersetzung hinzufügen."
+  ],
+  "Add partner cues in the text editor.": [
+    "Добавьте реплики партнёра в редакторе.",
+    "Stichwörter im Texteditor ergänzen."
+  ],
+  "No phrases in this scene.": [
+    "В этой сцене нет фраз.",
+    "Keine Phrasen in dieser Szene."
+  ],
+  "Hear cue": [
+    "Слушать реплику",
+    "Stichwort hören"
+  ],
+  "Hear phrase": [
+    "Слушать фразу",
+    "Phrase hören"
+  ],
+  "Text matches": [
+    "Текст совпадает",
+    "Text stimmt überein"
+  ],
+  "Compare with the original": [
+    "Сравните с оригиналом",
+    "Mit dem Original vergleichen"
+  ],
+  "Three columns": [
+    "Три столбца",
+    "Drei Spalten"
+  ],
+  "Four columns": [
+    "Четыре столбца",
+    "Vier Spalten"
+  ],
+  "Again": [
+    "Ещё раз",
+    "Nochmal"
+  ],
+  "Hard": [
+    "Трудно",
+    "Schwer"
+  ],
+  "Good": [
+    "Хорошо",
+    "Gut"
+  ],
+  "Recall": [
+    "Наизусть",
+    "Lernen"
+  ],
+  "Listen": [
+    "Слушать",
+    "Hören"
+  ],
+  "History": [
+    "История",
+    "Verlauf"
+  ],
+  "Local guide": [
+    "Локальный голос",
+    "Lokale Stimme"
+  ],
+  "Preparing audio…": [
+    "Подготовка звука…",
+    "Audio wird vorbereitet…"
+  ],
+  "Draft IPA locally": [
+    "Создать черновик МФА",
+    "IPA lokal entwerfen"
+  ],
+  "Spoken IPA from eSpeak NG. Check stress, vowels and consonants for singing.": [
+    "Речевая транскрипция eSpeak NG. Проверьте ударения, гласные и согласные для пения.",
+    "Gesprochene IPA von eSpeak NG. Betonung, Vokale und Konsonanten für den Gesang prüfen."
+  ],
+  "Preparing draft…": [
+    "Создание черновика…",
+    "Entwurf wird erstellt…"
+  ],
+  "Could not transcribe. Try a shorter passage or retry.": [
+    "Не удалось создать транскрипцию. Сократите текст или повторите попытку.",
+    "Transkription fehlgeschlagen. Kürzeren Text wählen oder erneut versuchen."
+  ],
+  "IPA draft": [
+    "Черновик МФА",
+    "IPA-Entwurf"
+  ],
+  "Discard draft": [
+    "Удалить черновик",
+    "Entwurf verwerfen"
+  ],
+  "Replace the IPA in this editor with the draft?": [
+    "Заменить МФА в редакторе черновиком?",
+    "IPA im Editor durch den Entwurf ersetzen?"
+  ],
+  "Use draft": [
+    "Применить черновик",
+    "Entwurf übernehmen"
+  ],
+  "Regenerate draft": [
+    "Обновить черновик",
+    "Entwurf neu erstellen"
+  ],
+  "Parallel texts, local speech and recall practice are available. AI transcription and translation need a provider.": [
+    "Доступны параллельные тексты, локальная озвучка и упражнения для запоминания. Для ИИ-транскрипции и перевода нужен провайдер.",
+    "Paralleltexte, lokale Sprachausgabe und Lernübungen sind verfügbar. KI-Transkription und Übersetzung benötigen einen Anbieter."
+  ],
+  "Act or scene": [
+    "Акт или сцена",
+    "Akt oder Szene"
+  ],
+  "Acts & scenes": [
+    "Акты и сцены",
+    "Akte und Szenen"
+  ],
+  "Add opera": [
+    "Добавить оперу",
+    "Oper hinzufügen"
+  ],
+  "Add role": [
+    "Добавить роль",
+    "Rolle hinzufügen"
+  ],
+  "Add scene": [
+    "Добавить сцену",
+    "Szene hinzufügen"
+  ],
+  "Add source": [
+    "Добавить источник",
+    "Quelle hinzufügen"
+  ],
+  "All voices": [
+    "Все голоса",
+    "Alle Stimmlagen"
+  ],
+  "All composers": [
+    "Все композиторы",
+    "Alle Komponisten"
+  ],
+  "All periods": [
+    "Все эпохи",
+    "Alle Epochen"
+  ],
+  "All languages": [
+    "Все языки",
+    "Alle Sprachen"
+  ],
+  "Browse operas": [
+    "Перейти к операм",
+    "Opern durchstöbern"
+  ],
+  "Check the edition and local rights before downloading. Translations are reading aids.": [
+    "Перед скачиванием проверьте издание и местные авторские права. Переводы даны для понимания текста.",
+    "Bitte vor dem Download Ausgabe und örtliches Urheberrecht prüfen. Übersetzungen dienen als Lesehilfe."
+  ],
+  "Choose a different list name.": [
+    "Выберите другое название списка.",
+    "Bitte einen anderen Listennamen wählen."
+  ],
+  "Copy link": [
+    "Скопировать ссылку",
+    "Link kopieren"
+  ],
+  "Could not copy link": [
+    "Не удалось скопировать ссылку",
+    "Link konnte nicht kopiert werden"
+  ],
+  "Create list": [
+    "Создать список",
+    "Liste erstellen"
+  ],
+  "Delete list": [
+    "Удалить список",
+    "Liste löschen"
+  ],
+  "Delete opera": [
+    "Удалить оперу",
+    "Oper löschen"
+  ],
+  "Delete this personal opera and its notes? Linked pieces will be kept.": [
+    "Удалить эту оперу и заметки к ней? Связанные произведения сохранятся.",
+    "Diesen persönlichen Eintrag mit Notizen löschen? Verknüpfte Stücke bleiben erhalten."
+  ],
+  "Delete this study list? Your repertoire will stay unchanged.": [
+    "Удалить этот список для изучения? Репертуар останется без изменений.",
+    "Diese Studienliste löschen? Dein Repertoire bleibt erhalten."
+  ],
+  "Done": [
+    "Готово",
+    "Fertig"
+  ],
+  "Edit entry": [
+    "Изменить запись",
+    "Eintrag bearbeiten"
+  ],
+  "Encyclopedia": [
+    "Энциклопедия",
+    "Lexikon"
+  ],
+  "Enter a title, composer and language.": [
+    "Введите название, композитора и язык.",
+    "Bitte Titel, Komponist und Sprache angeben."
+  ],
+  "Entire opera": [
+    "Опера целиком",
+    "Ganze Oper"
+  ],
+  "Entry removed": [
+    "Запись удалена",
+    "Eintrag entfernt"
+  ],
+  "Example from the first source. Timings vary.": [
+    "Пример из первого источника. Длительность зависит от постановки.",
+    "Beispiel aus der ersten Quelle. Die Dauer kann variieren."
+  ],
+  "Give each source a name and a valid HTTPS link.": [
+    "Укажите название и действующую HTTPS-ссылку для каждого источника.",
+    "Für jede Quelle einen Namen und einen gültigen HTTPS-Link angeben."
+  ],
+  "Historical context": [
+    "Исторический контекст",
+    "Historischer Kontext"
+  ],
+  "Keep your interpretation separate from the reference text.": [
+    "Здесь можно записать свою интерпретацию отдельно от справочного текста.",
+    "Hier ist Platz für deine eigene Interpretation, getrennt vom Lexikontext."
+  ],
+  "Librettist": [
+    "Либреттист",
+    "Librettist"
+  ],
+  "Link piece": [
+    "Связать с произведением",
+    "Stück verknüpfen"
+  ],
+  "Linked repertoire": [
+    "Связанные произведения",
+    "Verknüpfte Stücke"
+  ],
+  "Matched by title": [
+    "Совпадение по названию",
+    "Nach Titel zugeordnet"
+  ],
+  "New study list": [
+    "Новый список для изучения",
+    "Neue Studienliste"
+  ],
+  "Opera, composer or character": [
+    "Опера, композитор или персонаж",
+    "Oper, Komponist oder Figur"
+  ],
+  "Operas": [
+    "Оперы",
+    "Opern"
+  ],
+  "Period": [
+    "Эпоха",
+    "Epoche"
+  ],
+  "Personal entry": [
+    "Личная запись",
+    "Eigener Eintrag"
+  ],
+  "Personal notes": [
+    "Личные заметки",
+    "Meine Notizen"
+  ],
+  "Personal source": [
+    "Личный источник",
+    "Eigene Quelle"
+  ],
+  "Plot": [
+    "Сюжет",
+    "Handlung"
+  ],
+  "Premiere": [
+    "Премьера",
+    "Uraufführung"
+  ],
+  "Private link copied": [
+    "Приватная ссылка скопирована",
+    "Privater Link kopiert"
+  ],
+  "Remove from list": [
+    "Убрать из списка",
+    "Aus Liste entfernen"
+  ],
+  "Remove role": [
+    "Удалить роль",
+    "Rolle entfernen"
+  ],
+  "Remove scene": [
+    "Удалить сцену",
+    "Szene entfernen"
+  ],
+  "Remove source": [
+    "Удалить источник",
+    "Quelle entfernen"
+  ],
+  "Rename list": [
+    "Переименовать список",
+    "Liste umbenennen"
+  ],
+  "Role changed": [
+    "Роль изменена",
+    "Rolle geändert"
+  ],
+  "Roles": [
+    "Роли",
+    "Rollen"
+  ],
+  "Save": [
+    "Сохранить",
+    "Speichern"
+  ],
+  "Saved": [
+    "Сохранено",
+    "Gespeichert"
+  ],
+  "Scores, libretti & sources": [
+    "Партитуры, либретто и источники",
+    "Partituren, Libretti und Quellen"
+  ],
+  "Search operas": [
+    "Поиск опер",
+    "Opern suchen"
+  ],
+  "Select a piece": [
+    "Выберите произведение",
+    "Stück wählen"
+  ],
+  "Selected roles": [
+    "Основные роли",
+    "Ausgewählte Rollen"
+  ],
+  "Setting": [
+    "Место и время действия",
+    "Ort und Zeit"
+  ],
+  "Source link": [
+    "Ссылка на источник",
+    "Quellenlink"
+  ],
+  "Source name": [
+    "Название источника",
+    "Quellenname"
+  ],
+  "Sources": [
+    "Источники",
+    "Quellen"
+  ],
+  "Study lists": [
+    "Для изучения",
+    "Studienlisten"
+  ],
+  "Summary": [
+    "Краткое содержание",
+    "Zusammenfassung"
+  ],
+  "This is a personal entry. Add a reference to document your research.": [
+    "Это личная запись. Добавьте ссылку на источник ваших сведений.",
+    "Dies ist ein persönlicher Eintrag. Ergänze eine Quelle für deine Recherche."
+  ],
+  "Unlink": [
+    "Отвязать",
+    "Verknüpfung lösen"
+  ],
+  "Use distinct role names without #.": [
+    "Используйте разные названия ролей без знака #.",
+    "Eindeutige Rollennamen ohne # verwenden."
+  ],
+  "Use the bookmark beside any opera or role to add it here.": [
+    "Нажмите на закладку рядом с оперой или ролью, чтобы добавить её сюда.",
+    "Mit dem Lesezeichen neben einer Oper oder Rolle kannst du sie hier hinzufügen."
+  ],
+  "Versions & editions": [
+    "Редакции и издания",
+    "Fassungen und Ausgaben"
+  ],
+  "Voice types can vary by edition and casting.": [
+    "Типы голосов могут отличаться в зависимости от редакции и состава исполнителей.",
+    "Je nach Fassung und Besetzung können die Stimmlagen variieren."
+  ],
+  "Save to study list": [
+    "В список для изучения",
+    "Auf Studienliste setzen"
+  ],
+  "Manage study lists": [
+    "Изменить списки для изучения",
+    "Studienlisten verwalten"
+  ],
+  "Story": [
+    "Сюжет",
+    "Handlung"
+  ],
+  "My study": [
+    "Мои материалы",
+    "Mein Studium"
+  ],
+  "Notes & sources": [
+    "Заметки и источники",
+    "Notizen und Quellen"
+  ],
+  "Translated title": [
+    "Название в переводе",
+    "Übersetzter Titel"
+  ],
+  "Russian": [
+    "Русский",
+    "Russisch"
+  ],
+  "Italian": [
+    "Итальянский",
+    "Italienisch"
+  ],
+  "French": [
+    "Французский",
+    "Französisch"
+  ],
+  "German": [
+    "Немецкий",
+    "Deutsch"
+  ],
+  "English": [
+    "Английский",
+    "Englisch"
+  ],
+  "Czech": [
+    "Чешский",
+    "Tschechisch"
+  ],
+  "Bass": [
+    "Бас",
+    "Bass"
+  ],
+  "Bass-baritone": [
+    "Бас-баритон",
+    "Bassbariton"
+  ],
+  "Baritone": [
+    "Баритон",
+    "Bariton"
+  ],
+  "Mezzo-soprano": [
+    "Меццо-сопрано",
+    "Mezzosopran"
+  ],
+  "Soprano": [
+    "Сопрано",
+    "Sopran"
+  ],
+  "Tenor": [
+    "Тенор",
+    "Tenor"
+  ],
+  "Contralto": [
+    "Контральто",
+    "Alt"
+  ],
+  "Countertenor": [
+    "Контратенор",
+    "Countertenor"
+  ],
+  "Spoken": [
+    "Разговорная роль",
+    "Sprechrolle"
+  ],
+  "Late Romantic": [
+    "Поздний романтизм",
+    "Spätromantik"
+  ],
+  "Modern": [
+    "Модернизм",
+    "Moderne"
+  ],
+  "Production · Mariinsky Theatre": [
+    "Постановка · Мариинский театр",
+    "Inszenierung · Mariinski-Theater"
+  ],
+  "Scores & editions · IMSLP": [
+    "Партитуры и издания · IMSLP",
+    "Partituren und Ausgaben · IMSLP"
+  ],
+  "Libretto · Russian transliteration": [
+    "Либретто · транслитерация русского текста",
+    "Libretto · Russisch in Umschrift"
+  ],
+  "Parallel reading guide · English": [
+    "Параллельный текст · английский",
+    "Paralleltext · Englisch"
+  ],
+  "Stage history · Mikhailovsky Theatre": [
+    "Сценическая история · Михайловский театр",
+    "Bühnengeschichte · Michailowski-Theater"
+  ],
+  "1869 libretto · La Scala": [
+    "Либретто 1869 года · Ла Скала",
+    "Libretto von 1869 · La Scala"
+  ],
+  "Original libretto": [
+    "Оригинальное либретто",
+    "Originallibretto"
+  ],
+  "English translation": [
+    "Перевод на английский",
+    "Englische Übersetzung"
+  ],
+  "Libretto · Italian version": [
+    "Либретто · итальянская версия",
+    "Libretto · Italienische Fassung"
+  ],
+  "1867 French libretto · Corago": [
+    "Французское либретто 1867 года · Corago",
+    "Französisches Libretto von 1867 · Corago"
+  ],
+  "English translation · Library record": [
+    "Английский перевод · библиотечная запись",
+    "Englische Übersetzung · Bibliotheksnachweis"
+  ],
+  "1857 libretto · Italian": [
+    "Либретто 1857 года · итальянский",
+    "Libretto von 1857 · Italienisch"
+  ],
+  "Score catalogue · Wise Music": [
+    "Каталог партитур · Wise Music",
+    "Partiturkatalog · Wise Music"
+  ],
+  "Versions · San Francisco Opera": [
+    "Редакции · Опера Сан-Франциско",
+    "Fassungen · San Francisco Opera"
+  ],
+  "Production · Opera North": [
+    "Постановка · Opera North",
+    "Inszenierung · Opera North"
+  ],
+  "Britten–Holst edition · Boosey & Hawkes": [
+    "Редакция Бриттена и Холст · Boosey & Hawkes",
+    "Ausgabe von Britten und Holst · Boosey & Hawkes"
+  ],
+  "Dating the Chelsea performance · Oxford": [
+    "Датировка спектакля в Челси · Оксфорд",
+    "Datierung der Aufführung in Chelsea · Oxford"
+  ],
+  "Production · Opéra de Lausanne": [
+    "Постановка · Лозаннская опера",
+    "Inszenierung · Opéra de Lausanne"
+  ],
+  "Sourced works, scenes, roles and study lists are available. AI expansion needs a provider.": [
+    "Доступны оперы с источниками, сцены, роли и списки для изучения. Для расширения с помощью ИИ нужен провайдер.",
+    "Opern mit Quellen, Szenen, Rollen und Studienlisten sind verfügbar. Die KI-Erweiterung benötigt einen Anbieter."
+  ],
+  "Character studies": [
+    "Работа над ролями",
+    "Rollenstudien"
+  ],
+  "Characters": [
+    "Персонажи",
+    "Figuren"
+  ],
+  "Study role": [
+    "Изучить роль",
+    "Rolle bearbeiten"
+  ],
+  "New character": [
+    "Новый персонаж",
+    "Neue Figur"
+  ],
+  "Character studies, scenes, maps and productions are available. AI images and analysis need a provider.": [
+    "Доступны персонажи, сцены, схемы и постановки. Для генерации изображений и анализа нужен провайдер ИИ.",
+    "Rollenstudien, Szenen, Beziehungsbilder und Inszenierungen sind verfügbar. KI-Bilder und Analysen benötigen einen Anbieter."
+  ],
+  "Who am I?": [
+    "Кто я?",
+    "Wer bin ich?"
+  ],
+  "What are my circumstances?": [
+    "Каковы мои предлагаемые обстоятельства?",
+    "In welchen Umständen befinde ich mich?"
+  ],
+  "What are my relationships?": [
+    "Каковы мои отношения с другими?",
+    "Welche Beziehungen habe ich?"
+  ],
+  "What do I want?": [
+    "Чего я хочу?",
+    "Was will ich?"
+  ],
+  "What is my obstacle?": [
+    "Что мне мешает?",
+    "Was steht mir im Weg?"
+  ],
+  "What do I do to get what I want?": [
+    "Что я делаю, чтобы получить желаемое?",
+    "Was tue ich, um mein Ziel zu erreichen?"
+  ],
+  "Beg": [
+    "Умолять",
+    "Anflehen"
+  ],
+  "Dominate": [
+    "Подчинять",
+    "Dominieren"
+  ],
+  "Ridicule": [
+    "Высмеивать",
+    "Verspotten"
+  ],
+  "Worship": [
+    "Боготворить",
+    "Anbeten"
+  ],
+  "Lecture": [
+    "Поучать",
+    "Belehren"
+  ],
+  "Amuse": [
+    "Развлекать",
+    "Amüsieren"
+  ],
+  "Shame": [
+    "Стыдить",
+    "Beschämen"
+  ],
+  "Hypnotize": [
+    "Гипнотизировать",
+    "Hypnotisieren"
+  ],
+  "Negotiate": [
+    "Договариваться",
+    "Verhandeln"
+  ],
+  "Soothe": [
+    "Успокаивать",
+    "Beruhigen"
+  ],
+  "Objectives": [
+    "Задачи",
+    "Ziele"
+  ],
+  "Life objective": [
+    "Жизненная цель",
+    "Lebensziel"
+  ],
+  "Super objective": [
+    "Сверхзадача",
+    "Übergeordnetes Ziel"
+  ],
+  "Identity": [
+    "Личность",
+    "Identität"
+  ],
+  "Age": [
+    "Возраст",
+    "Alter"
+  ],
+  "Social status": [
+    "Социальное положение",
+    "Sozialer Status"
+  ],
+  "Background": [
+    "Происхождение",
+    "Herkunft"
+  ],
+  "Biography": [
+    "Биография",
+    "Biografie"
+  ],
+  "Evidence & interpretation": [
+    "Факты и трактовка",
+    "Belege und Deutung"
+  ],
+  "Evidence from the work": [
+    "Свидетельства из произведения",
+    "Belege aus dem Werk"
+  ],
+  "Inference": [
+    "Выводы",
+    "Schlussfolgerung"
+  ],
+  "My interpretation": [
+    "Моя трактовка",
+    "Meine Deutung"
+  ],
+  "Psychology": [
+    "Психология",
+    "Psychologie"
+  ],
+  "Motivation": [
+    "Мотивация",
+    "Motivation"
+  ],
+  "Fears": [
+    "Страхи",
+    "Ängste"
+  ],
+  "Desires": [
+    "Желания",
+    "Wünsche"
+  ],
+  "Beliefs": [
+    "Убеждения",
+    "Überzeugungen"
+  ],
+  "Psychological conflicts": [
+    "Психологические конфликты",
+    "Psychische Konflikte"
+  ],
+  "Internal contradictions": [
+    "Внутренние противоречия",
+    "Innere Widersprüche"
+  ],
+  "Emotional needs": [
+    "Эмоциональные потребности",
+    "Emotionale Bedürfnisse"
+  ],
+  "Character development": [
+    "Развитие персонажа",
+    "Entwicklung der Figur"
+  ],
+  "Dramaturgy": [
+    "Драматургия",
+    "Dramaturgie"
+  ],
+  "Dramatic function": [
+    "Драматургическая функция",
+    "Dramaturgische Funktion"
+  ],
+  "Conflict": [
+    "Конфликт",
+    "Konflikt"
+  ],
+  "Stakes": [
+    "Что на кону",
+    "Was steht auf dem Spiel?"
+  ],
+  "Obstacles": [
+    "Препятствия",
+    "Hindernisse"
+  ],
+  "Character arc": [
+    "Арка персонажа",
+    "Entwicklungsbogen"
+  ],
+  "Relationships": [
+    "Отношения",
+    "Beziehungen"
+  ],
+  "Subtext": [
+    "Подтекст",
+    "Subtext"
+  ],
+  "Intertextuality": [
+    "Интертекстуальность",
+    "Intertextualität"
+  ],
+  "Historical & cultural references": [
+    "Исторические и культурные отсылки",
+    "Historische und kulturelle Bezüge"
+  ],
+  "Philosophical & literary references": [
+    "Философские и литературные отсылки",
+    "Philosophische und literarische Bezüge"
+  ],
+  "Acting methods": [
+    "Актёрские техники",
+    "Schauspielmethoden"
+  ],
+  "Laban movement": [
+    "Анализ движения по Лабану",
+    "Bewegungsanalyse nach Laban"
+  ],
+  "Weight, time, space & flow": [
+    "Вес, время, пространство и поток",
+    "Kraft, Zeit, Raum und Fluss"
+  ],
+  "Michael Chekhov technique": [
+    "Техника Михаила Чехова",
+    "Michael-Tschechow-Technik"
+  ],
+  "Psychological gesture": [
+    "Психологический жест",
+    "Psychologische Geste"
+  ],
+  "Imaginary body": [
+    "Воображаемое тело",
+    "Imaginärer Körper"
+  ],
+  "Atmosphere": [
+    "Атмосфера",
+    "Atmosphäre"
+  ],
+  "Commedia dell’arte archetype": [
+    "Маска комедии дель арте",
+    "Figurentyp der Commedia dell’arte"
+  ],
+  "Musical characterization": [
+    "Музыкальная характеристика",
+    "Musikalische Charakterisierung"
+  ],
+  "Vocal writing": [
+    "Вокальная партия",
+    "Vokalpartie"
+  ],
+  "Musical motifs": [
+    "Музыкальные мотивы",
+    "Musikalische Motive"
+  ],
+  "Harmony": [
+    "Гармония",
+    "Harmonik"
+  ],
+  "Rhythm": [
+    "Ритм",
+    "Rhythmus"
+  ],
+  "Orchestration": [
+    "Оркестровка",
+    "Orchestrierung"
+  ],
+  "Music and dramatic action": [
+    "Музыка и драматическое действие",
+    "Musik und dramatische Handlung"
+  ],
+  "Costume references": [
+    "Референсы костюма",
+    "Kostümvorlagen"
+  ],
+  "Visual symbolism": [
+    "Визуальная символика",
+    "Bildsymbolik"
+  ],
+  "Artistic references": [
+    "Художественные отсылки",
+    "Künstlerische Bezüge"
+  ],
+  "Colors & textures": [
+    "Цвета и фактуры",
+    "Farben und Texturen"
+  ],
+  "Aesthetic concept": [
+    "Эстетическая концепция",
+    "Ästhetisches Konzept"
+  ],
+  "Given circumstances": [
+    "Предлагаемые обстоятельства",
+    "Gegebene Umstände"
+  ],
+  "Act & scene": [
+    "Акт и сцена",
+    "Akt und Szene"
+  ],
+  "Location": [
+    "Место действия",
+    "Schauplatz"
+  ],
+  "Story date & time": [
+    "Дата и время действия",
+    "Handlungszeit"
+  ],
+  "Characters present": [
+    "Персонажи на сцене",
+    "Anwesende Figuren"
+  ],
+  "Preceding events": [
+    "Предшествующие события",
+    "Vorausgehende Ereignisse"
+  ],
+  "Scene objective": [
+    "Задача в сцене",
+    "Szenenziel"
+  ],
+  "Acting verbs": [
+    "Глаголы действия",
+    "Handlungsverben"
+  ],
+  "Emotional trajectory": [
+    "Эмоциональная линия",
+    "Emotionaler Verlauf"
+  ],
+  "Musical cues": [
+    "Музыкальные сигналы",
+    "Musikalische Einsätze"
+  ],
+  "Rehearsal notes": [
+    "Репетиционные заметки",
+    "Probennotizen"
+  ],
+  "Director’s notes": [
+    "Заметки режиссёра",
+    "Regienotizen"
+  ],
+  "Conductor’s notes": [
+    "Заметки дирижёра",
+    "Dirigiernotizen"
+  ],
+  "Stage blocking": [
+    "Мизансцены",
+    "Szenische Abläufe"
+  ],
+  "Production team": [
+    "Постановочная группа",
+    "Produktionsteam"
+  ],
+  "Director": [
+    "Режиссёр",
+    "Regie"
+  ],
+  "Conductor": [
+    "Дирижёр",
+    "Musikalische Leitung"
+  ],
+  "Venue": [
+    "Площадка",
+    "Spielstätte"
+  ],
+  "Production concept": [
+    "Концепция постановки",
+    "Inszenierungskonzept"
+  ],
+  "Dates": [
+    "Даты",
+    "Termine"
+  ],
+  "Rehearsal dates": [
+    "Даты репетиций",
+    "Probentermine"
+  ],
+  "Performance dates": [
+    "Даты спектаклей",
+    "Vorstellungstermine"
+  ],
+  "Staging": [
+    "Постановка",
+    "Inszenierung"
+  ],
+  "Director’s feedback": [
+    "Замечания режиссёра",
+    "Regiefeedback"
+  ],
+  "Personal observations": [
+    "Личные наблюдения",
+    "Eigene Beobachtungen"
+  ],
+  "Acting verb": [
+    "Глагол действия",
+    "Handlungsverb"
+  ],
+  "Target character": [
+    "На кого направлено действие",
+    "Zielfigur"
+  ],
+  "Libretto text": [
+    "Текст либретто",
+    "Librettotext"
+  ],
+  "Score page & measures": [
+    "Страница партитуры и такты",
+    "Partiturseite und Takte"
+  ],
+  "Immediate objective": [
+    "Ближайшая задача",
+    "Unmittelbares Ziel"
+  ],
+  "Obstacle": [
+    "Препятствие",
+    "Hindernis"
+  ],
+  "Tactic": [
+    "Тактика",
+    "Taktik"
+  ],
+  "Physical action": [
+    "Физическое действие",
+    "Körperliche Handlung"
+  ],
+  "Rehearsal journal": [
+    "Дневник репетиций",
+    "Probentagebuch"
+  ],
+  "Six Questions": [
+    "Шесть вопросов",
+    "Sechs Fragen"
+  ],
+  "Original study": [
+    "Исходный разбор",
+    "Grundstudie"
+  ],
+  "Relationship": [
+    "Отношение",
+    "Beziehung"
+  ],
+  "Moodboard": [
+    "Мудборд",
+    "Moodboard"
+  ],
+  "Beat": [
+    "Событийный отрезок",
+    "Spieleinheit"
+  ],
+  "Scenes": [
+    "Сцены",
+    "Szenen"
+  ],
+  "Map": [
+    "Связи",
+    "Beziehungen"
+  ],
+  "Productions": [
+    "Постановки",
+    "Produktionen"
+  ],
+  "Alliance": [
+    "Союз",
+    "Bündnis"
+  ],
+  "Affection": [
+    "Привязанность",
+    "Zuneigung"
+  ],
+  "Authority": [
+    "Власть",
+    "Autorität"
+  ],
+  "Family": [
+    "Семья",
+    "Familie"
+  ],
+  "Search characters": [
+    "Поиск персонажей",
+    "Figuren suchen"
+  ],
+  "Character, production or scene": [
+    "Персонаж, постановка или сцена",
+    "Figur, Produktion oder Szene"
+  ],
+  "Archive": [
+    "Архив",
+    "Archiv"
+  ],
+  "From your repertoire": [
+    "Из вашего репертуара",
+    "Aus deinem Repertoire"
+  ],
+  "Choose a role from an opera or start a character study here.": [
+    "Выберите роль в опере или начните разбор здесь.",
+    "Wähle eine Rolle aus einer Oper oder beginne hier eine Rollenstudie."
+  ],
+  "Move down": [
+    "Переместить вниз",
+    "Nach unten"
+  ],
+  "Move up": [
+    "Переместить вверх",
+    "Nach oben"
+  ],
+  "Remove": [
+    "Убрать",
+    "Entfernen"
+  ],
+  "Remove this item from the draft?": [
+    "Убрать этот элемент из черновика?",
+    "Diesen Eintrag aus dem Entwurf entfernen?"
+  ],
+  "Scene template": [
+    "Шаблон сцены",
+    "Szenenvorlage"
+  ],
+  "Character template": [
+    "Шаблон персонажа",
+    "Figurenvorlage"
+  ],
+  "Studio template": [
+    "Общий шаблон",
+    "Studiovorlage"
+  ],
+  "Edit questions": [
+    "Изменить вопросы",
+    "Fragen bearbeiten"
+  ],
+  "Question": [
+    "Вопрос",
+    "Frage"
+  ],
+  "Use inherited questions": [
+    "Взять вопросы из общего шаблона",
+    "Übergeordnete Fragen übernehmen"
+  ],
+  "Reset questions": [
+    "Сбросить вопросы",
+    "Fragen zurücksetzen"
+  ],
+  "Apply these questions to all studies without custom prompts?": [
+    "Применить эти вопросы ко всем разборам без своих вопросов?",
+    "Diese Fragen für alle Studien ohne eigene Fragen verwenden?"
+  ],
+  "Set studio default": [
+    "Сделать общим шаблоном",
+    "Als Standard festlegen"
+  ],
+  "Scene source": [
+    "Источник сцены",
+    "Szenenquelle"
+  ],
+  "Blank scene": [
+    "Пустая сцена",
+    "Leere Szene"
+  ],
+  "Start with an act from Opera Lab or create your own scene.": [
+    "Выберите акт из энциклопедии или создайте свою сцену.",
+    "Wähle einen Akt aus dem Opernlexikon oder erstelle eine eigene Szene."
+  ],
+  "Scene title": [
+    "Название сцены",
+    "Szenentitel"
+  ],
+  "Beats": [
+    "Событийные отрезки",
+    "Spieleinheiten"
+  ],
+  "Export scene": [
+    "Экспорт сцены",
+    "Szene exportieren"
+  ],
+  "Add beat": [
+    "Добавить отрезок",
+    "Spieleinheit hinzufügen"
+  ],
+  "Character name": [
+    "Имя персонажа",
+    "Figurenname"
+  ],
+  "Add node": [
+    "Добавить персонажа",
+    "Figur hinzufügen"
+  ],
+  "Add two characters to draw a relationship.": [
+    "Добавьте двух персонажей, чтобы показать их связь.",
+    "Füge zwei Figuren hinzu, um eine Beziehung darzustellen."
+  ],
+  "Drag a character or use the arrow keys.": [
+    "Перетаскивайте персонажей или используйте стрелки.",
+    "Figuren ziehen oder mit den Pfeiltasten bewegen."
+  ],
+  "Selected character": [
+    "Выбранный персонаж",
+    "Ausgewählte Figur"
+  ],
+  "Remove node": [
+    "Убрать персонажа",
+    "Figur entfernen"
+  ],
+  "Remove this character and its connections from the map?": [
+    "Убрать персонажа и его связи со схемы?",
+    "Diese Figur und ihre Verbindungen aus dem Beziehungsbild entfernen?"
+  ],
+  "Connect": [
+    "Связать",
+    "Verbinden"
+  ],
+  "Remove relationship": [
+    "Убрать связь",
+    "Verbindung entfernen"
+  ],
+  "Emotional connection": [
+    "Эмоциональная связь",
+    "Emotionale Verbindung"
+  ],
+  "Shifts in power": [
+    "Изменения баланса сил",
+    "Machtverschiebungen"
+  ],
+  "Upload images": [
+    "Загрузить изображения",
+    "Bilder hochladen"
+  ],
+  "Close gallery": [
+    "Закрыть галерею",
+    "Galerie schließen"
+  ],
+  "Studio paintings": [
+    "Картины студии",
+    "Studiogalerie"
+  ],
+  "Add painting": [
+    "Добавить картину",
+    "Gemälde hinzufügen"
+  ],
+  "Caption": [
+    "Подпись",
+    "Bildunterschrift"
+  ],
+  "Image": [
+    "Изображение",
+    "Bild"
+  ],
+  "Each production starts as a separate copy of the saved study.": [
+    "Каждая постановка начинается с отдельной копии сохранённого разбора.",
+    "Jede Inszenierung beginnt mit einer eigenen Kopie der gespeicherten Studie."
+  ],
+  "New production": [
+    "Новая постановка",
+    "Neue Produktion"
+  ],
+  "Save the character first.": [
+    "Сначала сохраните персонажа.",
+    "Speichere zuerst die Figur."
+  ],
+  "Production title": [
+    "Название постановки",
+    "Produktionstitel"
+  ],
+  "Add rehearsal": [
+    "Добавить репетицию",
+    "Probe hinzufügen"
+  ],
+  "Compare with": [
+    "Сравнить с",
+    "Vergleichen mit"
+  ],
+  "Version": [
+    "Версия",
+    "Version"
+  ],
+  "Save another version or create a production to compare changes.": [
+    "Сохраните ещё одну версию или создайте постановку для сравнения.",
+    "Speichere eine weitere Version oder erstelle eine Produktion zum Vergleich."
+  ],
+  "Revision unavailable.": [
+    "Версия недоступна.",
+    "Version nicht verfügbar."
+  ],
+  "Loading…": [
+    "Загрузка…",
+    "Wird geladen…"
+  ],
+  "Differences only": [
+    "Только различия",
+    "Nur Unterschiede"
+  ],
+  "Replace this draft with the selected version?": [
+    "Заменить черновик выбранной версией?",
+    "Diesen Entwurf durch die gewählte Version ersetzen?"
+  ],
+  "Restore to draft": [
+    "Восстановить в черновик",
+    "Als Entwurf wiederherstellen"
+  ],
+  "Current": [
+    "Текущая",
+    "Aktuell"
+  ],
+  "No differences": [
+    "Различий нет",
+    "Keine Unterschiede"
+  ],
+  "Up to 50 images per board.": [
+    "До 50 изображений на мудборд.",
+    "Bis zu 50 Bilder pro Moodboard."
+  ],
+  "Choose a different image.": [
+    "Выберите другое изображение.",
+    "Bitte ein anderes Bild wählen."
+  ],
+  "Enter a character and a production title where applicable.": [
+    "Укажите имя персонажа и, для постановки, её название.",
+    "Figur und bei Produktionen auch den Titel angeben."
+  ],
+  "Name every scene.": [
+    "Назовите каждую сцену.",
+    "Jede Szene benötigt einen Titel."
+  ],
+  "Name every character.": [
+    "Укажите имена всех персонажей.",
+    "Jede Figur benötigt einen Namen."
+  ],
+  "Enter a rehearsal date.": [
+    "Введите дату репетиции.",
+    "Bitte ein Probendatum eingeben."
+  ],
+  "Save fewer images at once.": [
+    "Сохраните меньше изображений за один раз.",
+    "Weniger Bilder auf einmal speichern."
+  ],
+  "Production": [
+    "Постановка",
+    "Produktion"
+  ],
+  "Choose or type a role": [
+    "Выберите или введите роль",
+    "Rolle auswählen oder eingeben"
+  ],
+  "Method name": [
+    "Название метода",
+    "Methodenname"
+  ],
+  "Add method": [
+    "Добавить метод",
+    "Methode hinzufügen"
+  ],
+  "Save changes before creating a production.": [
+    "Перед созданием постановки сохраните изменения.",
+    "Vor dem Erstellen einer Produktion die Änderungen speichern."
+  ],
+  "Export study": [
+    "Экспорт разбора",
+    "Studie exportieren"
+  ],
+  "Export language": [
+    "Язык экспорта",
+    "Exportsprache"
+  ],
+  "Restore this study?": [
+    "Восстановить разбор?",
+    "Studie wiederherstellen?"
+  ],
+  "Archive this study?": [
+    "Отправить разбор в архив?",
+    "Diese Studie archivieren?"
+  ],
+  "Preparing images…": [
+    "Подготовка изображений…",
+    "Bilder werden vorbereitet…"
+  ],
+  "Unsaved changes": [
+    "Несохранённые изменения",
+    "Ungespeicherte Änderungen"
+  ],
+  "Voice history, journal, exercises, recordings and preparation routines are available.": [
+    "Доступны история голоса, дневник, упражнения, записи и подготовка к выступлению.",
+    "Stimmverlauf, Tagebuch, Übungen, Aufnahmen und Vorbereitungsabläufe sind verfügbar."
+  ],
+  "Voice biography": [
+    "История голоса",
+    "Stimmbiografie"
+  ],
+  "Exercises": [
+    "Упражнения",
+    "Übungen"
+  ],
+  "Before the Stage": [
+    "Перед сценой",
+    "Vor dem Auftritt"
+  ],
+  "journal entry": [
+    "запись в дневнике",
+    "Tagebucheintrag"
+  ],
+  "exercise": [
+    "упражнение",
+    "Übung"
+  ],
+  "routine": [
+    "комплекс",
+    "Ablauf"
+  ],
+  "All media": [
+    "Все форматы",
+    "Alle Medien"
+  ],
+  "Compare by piece": [
+    "Сравнить по произведению",
+    "Nach Stück vergleichen"
+  ],
+  "Audio": [
+    "Аудио",
+    "Audio"
+  ],
+  "Media type": [
+    "Тип записи",
+    "Medientyp"
+  ],
+  "Search recordings": [
+    "Поиск записей",
+    "Aufnahmen suchen"
+  ],
+  "take": [
+    "дубль",
+    "Aufnahme"
+  ],
+  "takes": [
+    "дублей",
+    "Aufnahmen"
+  ],
+  "Comfortable low": [
+    "Низ тесситуры",
+    "Bequemer Tiefton"
+  ],
+  "Comfortable high": [
+    "Верх тесситуры",
+    "Bequemer Hochton"
+  ],
+  "Session": [
+    "Занятие",
+    "Einheit"
+  ],
+  "This edits your latest journal range. Keep the comfortable notes inside it.": [
+    "Изменение последнего диапазона в дневнике. Тесситура должна оставаться внутри диапазона.",
+    "Hier änderst du deinen letzten Stimmumfang im Tagebuch. Die bequeme Lage muss darin liegen."
+  ],
+  "This permanently deletes this item. Other entries and recordings are kept.": [
+    "Этот элемент будет удалён навсегда. Остальные записи сохранятся.",
+    "Dieser Eintrag wird dauerhaft gelöscht. Andere Einträge und Aufnahmen bleiben erhalten."
+  ],
+  "Observation": [
+    "Наблюдение",
+    "Beobachtung"
+  ],
+  "Voice milestone": [
+    "Этап развития",
+    "Meilenstein"
+  ],
+  "Lesson notes": [
+    "Заметки с урока",
+    "Unterrichtsnotizen"
+  ],
+  "Performance notes": [
+    "Заметки о выступлении",
+    "Auftrittsnotizen"
+  ],
+  "Monthly reflection": [
+    "Итоги месяца",
+    "Monatsrückblick"
+  ],
+  "Technical observations": [
+    "Технические наблюдения",
+    "Technische Beobachtungen"
+  ],
+  "Vocal sensations": [
+    "Ощущения при пении",
+    "Stimmempfinden"
+  ],
+  "Tension": [
+    "Напряжение",
+    "Spannung"
+  ],
+  "Fatigue": [
+    "Усталость",
+    "Ermüdung"
+  ],
+  "Recovery": [
+    "Восстановление",
+    "Erholung"
+  ],
+  "Technical goals": [
+    "Технические цели",
+    "Technische Ziele"
+  ],
+  "Grounding": [
+    "Заземление",
+    "Erdung"
+  ],
+  "Feel the floor": [
+    "Почувствовать пол",
+    "Den Boden spüren"
+  ],
+  "Notice the floor under each foot. Let your gaze settle on a point in the room.": [
+    "Почувствуйте пол под каждой стопой. Остановите взгляд на одной точке в комнате.",
+    "Spüre den Boden unter beiden Füßen. Lass deinen Blick auf einem Punkt im Raum ruhen."
+  ],
+  "Body awareness": [
+    "Осознание тела",
+    "Körperwahrnehmung"
+  ],
+  "A quiet scan": [
+    "Прислушаться к телу",
+    "Den Körper wahrnehmen"
+  ],
+  "Notice your shoulders, ribs and jaw. What feels different from yesterday?": [
+    "Обратите внимание на плечи, рёбра и челюсть. Что изменилось со вчерашнего дня?",
+    "Spüre Schultern, Rippen und Kiefer. Was fühlt sich anders an als gestern?"
+  ],
+  "Physical release": [
+    "Расслабление тела",
+    "Körperliche Lockerung"
+  ],
+  "Let the hands rest": [
+    "Расслабить руки",
+    "Die Hände ruhen lassen"
+  ],
+  "Let your arms hang comfortably. Notice the weight of each hand.": [
+    "Позвольте рукам свободно свисать. Почувствуйте вес каждой кисти.",
+    "Lass die Arme locker hängen. Spüre das Gewicht jeder Hand."
+  ],
+  "Feldenkrais-inspired": [
+    "По мотивам Фельденкрайза",
+    "Nach Feldenkrais"
+  ],
+  "Small shifts": [
+    "Маленькие смещения",
+    "Kleine Verlagerungen"
+  ],
+  "Try a tiny, comfortable shift of weight. Return to the middle and notice what changed.": [
+    "Слегка перенесите вес, сохраняя комфорт. Вернитесь в центр и отметьте изменения.",
+    "Verlagere dein Gewicht ein wenig, so wie es angenehm ist. Kehre zur Mitte zurück und spüre nach."
+  ],
+  "Gentle breathing": [
+    "Спокойное дыхание",
+    "Ruhiges Atmen"
+  ],
+  "Follow one breath": [
+    "Проследить за дыханием",
+    "Einem Atemzug folgen"
+  ],
+  "Follow the natural movement of a few breaths without changing their length.": [
+    "Проследите за несколькими естественными вдохами и выдохами, сохраняя их длительность.",
+    "Beobachte ein paar natürliche Atemzüge, ohne ihre Länge zu verändern."
+  ],
+  "Vocal warm-up": [
+    "Распевка",
+    "Einsingen"
+  ],
+  "Your opening phrase": [
+    "Первая фраза",
+    "Deine erste Phrase"
+  ],
+  "Choose a familiar warm-up from your teacher. Keep it within your comfortable range.": [
+    "Выберите знакомую распевку от педагога и пойте в удобном диапазоне.",
+    "Wähle eine vertraute Einsingübung aus dem Unterricht und bleibe in deiner bequemen Lage."
+  ],
+  "Concentration": [
+    "Концентрация",
+    "Konzentration"
+  ],
+  "Find the first cue": [
+    "Найти первое вступление",
+    "Den ersten Einsatz finden"
+  ],
+  "Recall the tempo, the first orchestral sound and your entrance.": [
+    "Вспомните темп, первый звук оркестра и своё вступление.",
+    "Erinnere dich an das Tempo, den ersten Orchesterklang und deinen Einsatz."
+  ],
+  "Visualization": [
+    "Визуализация",
+    "Visualisierung"
+  ],
+  "Picture the entrance": [
+    "Представить выход",
+    "Den Auftritt vorstellen"
+  ],
+  "Imagine walking onstage and noticing your partner before the first phrase.": [
+    "Представьте свой выход на сцену и встречу с партнёром перед первой фразой.",
+    "Stelle dir vor, wie du die Bühne betrittst und vor der ersten Phrase dein Gegenüber wahrnimmst."
+  ],
+  "Performance anxiety": [
+    "Сценическое волнение",
+    "Lampenfieber"
+  ],
+  "One thing to do": [
+    "Одно действие",
+    "Eine Handlung"
+  ],
+  "Name the feeling, then choose one concrete action to focus on in the opening phrase.": [
+    "Назовите своё чувство и выберите одно конкретное действие для первой фразы.",
+    "Benenne das Gefühl und wähle eine konkrete Handlung für die erste Phrase."
+  ],
+  "Character preparation": [
+    "Подготовка к роли",
+    "Rollenvorbereitung"
+  ],
+  "Meet your partner": [
+    "Встреча с партнёром",
+    "Dein Gegenüber"
+  ],
+  "Who needs to hear your first line? Pick one action verb and direct it toward them.": [
+    "Кому адресована первая реплика? Выберите глагол действия и направьте его на партнёра.",
+    "Wer soll deinen ersten Satz hören? Wähle ein Handlungsverb und richte es an diese Person."
+  ],
+  "Humming": [
+    "Пение с закрытым ртом",
+    "Summen"
+  ],
+  "Use a familiar hummed pattern. Notice where you feel vibration.": [
+    "Пропойте знакомую попевку с закрытым ртом. Где ощущается вибрация?",
+    "Summe eine vertraute Tonfolge. Wo spürst du die Schwingung?"
+  ],
+  "Connect the vowels": [
+    "Связать гласные",
+    "Vokale verbinden"
+  ],
+  "Choose a short phrase. Sing the vowel line, then bring back the words.": [
+    "Выберите короткую фразу. Пропойте гласные, затем верните слова.",
+    "Wähle eine kurze Phrase. Singe zuerst die Vokale und dann wieder die Worte."
+  ],
+  "Text in rhythm": [
+    "Текст в ритме",
+    "Text im Rhythmus"
+  ],
+  "Speak a line in rhythm. Mark the stressed syllables and repeat the line.": [
+    "Произнесите строку в ритме. Отметьте ударные слоги и повторите.",
+    "Sprich eine Zeile im Rhythmus. Markiere betonte Silben und wiederhole die Zeile."
+  ],
+  "SOVT": [
+    "SOVT",
+    "SOVT"
+  ],
+  "Straw phonation": [
+    "Фонация через трубочку",
+    "Phonation mit Strohhalm"
+  ],
+  "Use the straw exercise from your lesson. Notice the ease of each onset.": [
+    "Повторите упражнение с трубочкой с урока. Обратите внимание на лёгкость начала звука.",
+    "Nutze die Strohhalmübung aus dem Unterricht. Achte auf die Leichtigkeit jedes Einsatzes."
+  ],
+  "From wings to stage": [
+    "Из-за кулис на сцену",
+    "Von der Seitenbühne ins Licht"
+  ],
+  "A quiet warm-up": [
+    "Спокойная распевка",
+    "Ruhiges Einsingen"
+  ],
+  "What changed this month? What will you keep working on?": [
+    "Что изменилось за месяц? Над чем продолжите работать?",
+    "Was hat sich diesen Monat verändert? Woran arbeitest du weiter?"
+  ],
+  "What did you notice today?": [
+    "Что вы заметили сегодня?",
+    "Was ist dir heute aufgefallen?"
+  ],
+  "Choose both comfortable notes in order and within the recorded range.": [
+    "Укажите обе границы тесситуры по порядку в пределах диапазона.",
+    "Wähle beide Grenzen der bequemen Lage in der richtigen Reihenfolge innerhalb des Stimmumfangs."
+  ],
+  "Add a title, an observation or a range.": [
+    "Укажите название, наблюдение или диапазон.",
+    "Ergänze einen Titel, eine Beobachtung oder einen Stimmumfang."
+  ],
+  "New entry": [
+    "Новая запись",
+    "Neuer Eintrag"
+  ],
+  "Entry type": [
+    "Тип записи",
+    "Eintragsart"
+  ],
+  "Voice type & range": [
+    "Тип голоса и диапазон",
+    "Stimmfach und Umfang"
+  ],
+  "Comfortable tessitura": [
+    "Удобная тесситура",
+    "Bequeme Tessitur"
+  ],
+  "Sensations & recovery": [
+    "Ощущения и восстановление",
+    "Empfinden und Erholung"
+  ],
+  "Lessons & goals": [
+    "Уроки и цели",
+    "Unterricht und Ziele"
+  ],
+  "Linked material": [
+    "Связанные материалы",
+    "Verknüpfungen"
+  ],
+  "Lessons and performances appear under Sessions.": [
+    "Уроки и выступления доступны в разделе «Занятия».",
+    "Unterricht und Auftritte stehen unter „Einheiten“."
+  ],
+  "Voice history": [
+    "История голоса",
+    "Stimmverlauf"
+  ],
+  "Last logged voice type": [
+    "Последний тип голоса",
+    "Letztes Stimmfach"
+  ],
+  "Range & voice type history": [
+    "История диапазона и типа голоса",
+    "Verlauf von Umfang und Stimmfach"
+  ],
+  "Journal": [
+    "Дневник",
+    "Tagebuch"
+  ],
+  "Search journal": [
+    "Поиск по дневнику",
+    "Tagebuch durchsuchen"
+  ],
+  "Month": [
+    "Месяц",
+    "Monat"
+  ],
+  "All months": [
+    "Все месяцы",
+    "Alle Monate"
+  ],
+  "Your voice journal": [
+    "Ваш вокальный дневник",
+    "Dein Stimmtagebuch"
+  ],
+  "Write a first observation or log a practice session. Both appear here.": [
+    "Запишите наблюдение или занятие. Они появятся здесь.",
+    "Halte eine Beobachtung oder Übungseinheit fest. Beides erscheint hier."
+  ],
+  "Duration (seconds)": [
+    "Длительность (сек.)",
+    "Dauer (Sekunden)"
+  ],
+  "Instructions": [
+    "Инструкции",
+    "Anleitung"
+  ],
+  "Edit exercise": [
+    "Изменить упражнение",
+    "Übung bearbeiten"
+  ],
+  "New exercise": [
+    "Новое упражнение",
+    "Neue Übung"
+  ],
+  "Add at least one step.": [
+    "Добавьте хотя бы один шаг.",
+    "Füge mindestens einen Schritt hinzu."
+  ],
+  "Give each step a title and 1 to 3600 seconds.": [
+    "Укажите название и длительность от 1 до 3600 секунд для каждого шага.",
+    "Jeder Schritt braucht einen Titel und eine Dauer von 1 bis 3600 Sekunden."
+  ],
+  "Edit routine": [
+    "Изменить комплекс",
+    "Ablauf bearbeiten"
+  ],
+  "New routine": [
+    "Новый комплекс",
+    "Neuer Ablauf"
+  ],
+  "Warm-ups": [
+    "Распевки",
+    "Einsingen"
+  ],
+  "Routine name": [
+    "Название комплекса",
+    "Name des Ablaufs"
+  ],
+  "Steps": [
+    "Шаги",
+    "Schritte"
+  ],
+  "steps": [
+    "шагов",
+    "Schritte"
+  ],
+  "Custom step": [
+    "Свой шаг",
+    "Eigener Schritt"
+  ],
+  "Choose exercise": [
+    "Выберите упражнение",
+    "Übung wählen"
+  ],
+  "Add step": [
+    "Добавить шаг",
+    "Schritt hinzufügen"
+  ],
+  "Each step is a copy. Editing it leaves the library exercise unchanged.": [
+    "Каждый шаг — копия. Его изменение сохраняет исходное упражнение в библиотеке.",
+    "Jeder Schritt ist eine Kopie. Die Übung in der Bibliothek bleibt unverändert."
+  ],
+  "My routine": [
+    "Мой комплекс",
+    "Mein Ablauf"
+  ],
+  "Studio routine": [
+    "Комплекс студии",
+    "Studioablauf"
+  ],
+  "Start routine": [
+    "Начать комплекс",
+    "Ablauf starten"
+  ],
+  "Customize": [
+    "Настроить",
+    "Anpassen"
+  ],
+  "Sequence": [
+    "Последовательность",
+    "Reihenfolge"
+  ],
+  "Tap a step for instructions.": [
+    "Нажмите на шаг для инструкций.",
+    "Tippe für die Anleitung auf einen Schritt."
+  ],
+  "Follow your own cues.": [
+    "Следуйте своим ориентирам.",
+    "Folge deinen eigenen Impulsen."
+  ],
+  "Library": [
+    "Библиотека",
+    "Bibliothek"
+  ],
+  "Search exercises": [
+    "Поиск упражнений",
+    "Übungen suchen"
+  ],
+  "All categories": [
+    "Все категории",
+    "Alle Kategorien"
+  ],
+  "All goals": [
+    "Все цели",
+    "Alle Ziele"
+  ],
+  "My exercises": [
+    "Мои упражнения",
+    "Meine Übungen"
+  ],
+  "Studio exercises": [
+    "Упражнения студии",
+    "Studioübungen"
+  ],
+  "Sequence complete": [
+    "Комплекс завершён",
+    "Ablauf beendet"
+  ],
+  "Subtract 15 seconds": [
+    "Убрать 15 секунд",
+    "15 Sekunden abziehen"
+  ],
+  "Remaining": [
+    "Осталось",
+    "Verbleibend"
+  ],
+  "Ready": [
+    "Готово",
+    "Bereit"
+  ],
+  "Add 15 seconds": [
+    "Добавить 15 секунд",
+    "15 Sekunden hinzufügen"
+  ],
+  "Previous step": [
+    "Предыдущий шаг",
+    "Voriger Schritt"
+  ],
+  "Finish": [
+    "Завершить",
+    "Beenden"
+  ],
+  "Next": [
+    "Далее",
+    "Weiter"
+  ],
+  "Next step": [
+    "Следующий шаг",
+    "Nächster Schritt"
+  ],
+  "Reset step": [
+    "Сбросить шаг",
+    "Schritt zurücksetzen"
+  ],
+  "Auto-advance": [
+    "Автопереход",
+    "Automatisch weiter"
+  ],
+  "Skip to end": [
+    "Перейти к завершению",
+    "Zum Ende springen"
+  ],
+  "Off": [
+    "Выкл.",
+    "Aus"
+  ],
+  "At start": [
+    "В начале",
+    "Zu Beginn"
+  ],
+  "Reminder": [
+    "Напоминание",
+    "Erinnerung"
+  ],
+  "15 minutes before": [
+    "За 15 минут",
+    "15 Minuten vorher"
+  ],
+  "1 hour before": [
+    "За час",
+    "1 Stunde vorher"
+  ],
+  "1 day before": [
+    "За день",
+    "1 Tag vorher"
+  ],
+  "3 days before": [
+    "За 3 дня",
+    "3 Tage vorher"
+  ],
+  "1 week before": [
+    "За неделю",
+    "1 Woche vorher"
+  ],
+  "2 weeks before": [
+    "За 2 недели",
+    "2 Wochen vorher"
+  ],
+  "Custom": [
+    "Свой вариант",
+    "Benutzerdefiniert"
+  ],
+  "Minutes before": [
+    "За сколько минут",
+    "Minuten vorher"
+  ],
+  "Check the title, dates and times.": [
+    "Проверьте название, даты и время.",
+    "Titel, Datum und Uhrzeit prüfen."
+  ],
+  "Edit event": [
+    "Изменить событие",
+    "Termin bearbeiten"
+  ],
+  "New event": [
+    "Новое событие",
+    "Neuer Termin"
+  ],
+  "Start date": [
+    "Дата начала",
+    "Startdatum"
+  ],
+  "End date": [
+    "Дата окончания",
+    "Enddatum"
+  ],
+  "Start time": [
+    "Начало",
+    "Beginn"
+  ],
+  "End time": [
+    "Окончание",
+    "Ende"
+  ],
+  "Brussels time. Leave times empty for an all-day event. All-day reminders count from 09:00.": [
+    "Время Брюсселя. Оставьте время пустым для события на весь день. Напоминания отсчитываются от 09:00.",
+    "Brüsseler Zeit. Für ganztägige Termine Uhrzeiten frei lassen. Erinnerungen beziehen sich dann auf 09:00 Uhr."
+  ],
+  "Application": [
+    "Заявка",
+    "Bewerbung"
+  ],
+  "None": [
+    "Нет",
+    "Keine"
+  ],
+  "Course": [
+    "Курс",
+    "Kurs"
+  ],
+  "Save event": [
+    "Сохранить событие",
+    "Termin speichern"
+  ],
+  "All day": [
+    "Весь день",
+    "Ganztägig"
+  ],
+  "Application deadline": [
+    "Срок подачи заявки",
+    "Bewerbungsfrist"
+  ],
+  "Reminders": [
+    "Напоминания",
+    "Erinnerungen"
+  ],
+  "Coming up": [
+    "Ближайшие события",
+    "Demnächst"
+  ],
+  "Week": [
+    "Неделя",
+    "Woche"
+  ],
+  "Day": [
+    "День",
+    "Tag"
+  ],
+  "Export ICS": [
+    "Экспорт ICS",
+    "ICS exportieren"
+  ],
+  "Events": [
+    "События",
+    "Termine"
+  ],
+  "No events scheduled.": [
+    "Нет запланированных событий.",
+    "Keine Termine geplant."
+  ],
+  "Reminders & export": [
+    "Напоминания и экспорт",
+    "Erinnerungen und Export"
+  ],
+  "Alerts run on this device while VOCE is open. For reminders when closed, import the ICS file into your calendar.": [
+    "Уведомления на этом устройстве работают, пока открыт VOCE. Для напоминаний после закрытия добавьте файл ICS в календарь.",
+    "Hinweise erscheinen auf diesem Gerät, solange VOCE geöffnet ist. Für weitere Erinnerungen die ICS-Datei in den Kalender importieren."
+  ],
+  "Use ICS for calendar alerts.": [
+    "Используйте ICS для напоминаний в календаре.",
+    "ICS für Kalendererinnerungen verwenden."
+  ],
+  "Turn alerts off": [
+    "Отключить уведомления",
+    "Hinweise deaktivieren"
+  ],
+  "Turn alerts on": [
+    "Включить уведомления",
+    "Hinweise aktivieren"
+  ],
+  "ICS includes all dated events, applications, lists, repertoire targets and open goals. Private notes and practice logs stay in VOCE.": [
+    "В ICS входят события, заявки, программы с датами, сроки подготовки и открытые цели. Личные заметки и дневник остаются в VOCE.",
+    "ICS enthält Termine, Bewerbungen, Programme mit Datum, Repertoirefristen und offene Ziele. Persönliche Notizen und Übungsprotokolle bleiben in VOCE."
+  ],
+  "Repertoire requirements": [
+    "Требования к репертуару",
+    "Repertoirevorgaben"
+  ],
+  "Enter a valid source URL.": [
+    "Укажите корректную ссылку.",
+    "Gültige Quelladresse eingeben."
+  ],
+  "Edit application": [
+    "Редактировать заявку",
+    "Bewerbung bearbeiten"
+  ],
+  "New opportunity": [
+    "Новая возможность",
+    "Neue Ausschreibung"
+  ],
+  "Application status": [
+    "Статус заявки",
+    "Bewerbungsstatus"
+  ],
+  "Organization": [
+    "Организация",
+    "Organisation"
+  ],
+  "City": [
+    "Город",
+    "Stadt"
+  ],
+  "Country": [
+    "Страна",
+    "Land"
+  ],
+  "Time in Brussels": [
+    "Время Брюсселя",
+    "Brüsseler Zeit"
+  ],
+  "All-day reminders count from 09:00 Brussels time. Submission stops deadline alerts.": [
+    "Если время не указано, отсчёт идёт от 09:00 по Брюсселю. После подачи напоминания прекращаются.",
+    "Ohne Zeitangabe gilt 09:00 Uhr Brüsseler Zeit. Nach der Einreichung enden die Fristerinnerungen."
+  ],
+  "Event start": [
+    "Начало события",
+    "Veranstaltungsbeginn"
+  ],
+  "Event end": [
+    "Конец события",
+    "Veranstaltungsende"
+  ],
+  "Official source": [
+    "Официальный источник",
+    "Offizielle Quelle"
+  ],
+  "Verified on": [
+    "Дата проверки",
+    "Geprüft am"
+  ],
+  "Visit source": [
+    "Открыть источник",
+    "Quelle öffnen"
+  ],
+  "Application checklist": [
+    "Список задач",
+    "Checkliste"
+  ],
+  "Add a task": [
+    "Добавить задачу",
+    "Aufgabe hinzufügen"
+  ],
+  "Add": [
+    "Добавить",
+    "Hinzufügen"
+  ],
+  "Requirements & contact": [
+    "Требования и контакты",
+    "Voraussetzungen und Kontakt"
+  ],
+  "Audition feedback": [
+    "Отзывы после прослушивания",
+    "Rückmeldung zum Vorsingen"
+  ],
+  "Programme check & recordings": [
+    "Проверка программы и записи",
+    "Programmprüfung und Aufnahmen"
+  ],
+  "Enter the published limits below. VOCE checks the numbers and language names you enter. Review all other conditions with the organizer.": [
+    "Укажите официальные ограничения. VOCE сверит числа и названия языков. Остальные условия уточните у организатора.",
+    "Offizielle Vorgaben eingeben. VOCE prüft Zahlen und Sprachnamen. Alle weiteren Bedingungen beim Veranstalter prüfen."
+  ],
+  "Minimum pieces": [
+    "Минимум произведений",
+    "Mindestzahl an Werken"
+  ],
+  "Maximum minutes": [
+    "Максимум минут",
+    "Maximale Minuten"
+  ],
+  "Required languages, comma separated": [
+    "Обязательные языки через запятую",
+    "Pflichtsprachen, durch Kommas getrennt"
+  ],
+  "More pieces needed": [
+    "Не хватает произведений",
+    "Fehlende Werke"
+  ],
+  "Over time limit": [
+    "Превышено время",
+    "Zeitlimit überschritten"
+  ],
+  "Timing incomplete": [
+    "Не все длительности известны",
+    "Zeitangaben unvollständig"
+  ],
+  "Missing languages": [
+    "Не хватает языков",
+    "Fehlende Sprachen"
+  ],
+  "Entered checks passed": [
+    "Указанные условия выполнены",
+    "Eingegebene Vorgaben erfüllt"
+  ],
+  "Notes & feedback": [
+    "Заметки и отзывы",
+    "Notizen und Feedback"
+  ],
+  "Linked events": [
+    "Связанные события",
+    "Verknüpfte Termine"
+  ],
+  "Save application": [
+    "Сохранить заявку",
+    "Bewerbung speichern"
+  ],
+  "No structured opportunities found.": [
+    "Нет объявлений со структурированными данными.",
+    "Keine strukturierten Ausschreibungen gefunden."
+  ],
+  "Could not read this source. Try a saved page or feed up to 3 MB.": [
+    "Не удалось прочитать источник. Попробуйте загрузить страницу или ленту до 3 МБ.",
+    "Quelle nicht lesbar. Gespeicherte Seite oder Feed bis 3 MB hochladen."
+  ],
+  "Discover opportunities": [
+    "Поиск возможностей",
+    "Ausschreibungen finden"
+  ],
+  "Read a public RSS, Atom or JSON feed, or an official page with structured event or job listings. Some sites require you to upload a saved copy.": [
+    "Укажите публичную ленту RSS, Atom, JSON или страницу со структурированными объявлениями. Для некоторых сайтов нужна сохранённая копия.",
+    "Öffentlichen RSS-, Atom- oder JSON-Feed oder offizielle Seite mit strukturierten Angeboten einlesen. Bei manchen Seiten ist eine gespeicherte Kopie nötig."
+  ],
+  "Reading…": [
+    "Чтение…",
+    "Wird gelesen…"
+  ],
+  "Find listings": [
+    "Найти объявления",
+    "Angebote suchen"
+  ],
+  "Upload saved page or feed": [
+    "Загрузить страницу или ленту",
+    "Seite oder Feed hochladen"
+  ],
+  "Review each draft against the official notice. Dates, categories and requirements may need correction.": [
+    "Сверьте черновик с официальным объявлением. Проверьте даты, категорию и требования.",
+    "Jeden Entwurf mit der offiziellen Ausschreibung abgleichen. Daten, Kategorie und Anforderungen prüfen."
+  ],
+  "Already saved": [
+    "Уже сохранено",
+    "Bereits gespeichert"
+  ],
+  "Applications": [
+    "Заявки",
+    "Bewerbungen"
+  ],
+  "Discover": [
+    "Поиск",
+    "Entdecken"
+  ],
+  "Private CV": [
+    "Моё резюме",
+    "Mein Lebenslauf"
+  ],
+  "Your next audition": [
+    "Ваше следующее прослушивание",
+    "Ihr nächstes Vorsingen"
+  ],
+  "Save a call, track its deadline and check your programme against the requirements.": [
+    "Сохраняйте объявления, следите за сроками и сверяйте программу с требованиями.",
+    "Ausschreibung speichern, Fristen verfolgen und das Programm mit den Vorgaben abgleichen."
+  ],
+  "Erasmus": [
+    "Erasmus",
+    "Erasmus"
+  ],
+  "Erasmus application": [
+    "Заявка Erasmus",
+    "Erasmus-Bewerbung"
+  ],
+  "Next deadline": [
+    "Ближайший срок",
+    "Nächste Frist"
+  ],
+  "Review application": [
+    "Открыть заявку",
+    "Bewerbung prüfen"
+  ],
+  "Search applications": [
+    "Поиск по заявкам",
+    "Bewerbungen suchen"
+  ],
+  "All statuses": [
+    "Все статусы",
+    "Alle Status"
+  ],
+  "Edit CV": [
+    "Изменить резюме",
+    "Lebenslauf bearbeiten"
+  ],
+  "New CV": [
+    "Новое резюме",
+    "Neuer Lebenslauf"
+  ],
+  "Version name": [
+    "Название версии",
+    "Versionsname"
+  ],
+  "The document language sets the headings. Write the text in that language or duplicate a CV to translate it.": [
+    "Язык документа задаёт заголовки. Пишите на этом языке или создайте копию резюме для перевода.",
+    "Die Dokumentsprache bestimmt die Überschriften. Text in dieser Sprache schreiben oder Lebenslauf für die Übersetzung duplizieren."
+  ],
+  "Name": [
+    "Имя",
+    "Name"
+  ],
+  "Use as portrait": [
+    "Выбрать портрет",
+    "Als Porträt verwenden"
+  ],
+  "Add portrait": [
+    "Добавить портрет",
+    "Porträt hinzufügen"
+  ],
+  "Tap a photo to select it for PDF and DOCX. Empty sections are omitted.": [
+    "Выберите фото для PDF и DOCX. Пустые разделы будут скрыты.",
+    "Foto für PDF und DOCX auswählen. Leere Abschnitte werden ausgelassen."
+  ],
+  "Version history": [
+    "История версий",
+    "Versionsverlauf"
+  ],
+  "Load a previous version into the editor. Save to keep the change.": [
+    "Откройте предыдущую версию в редакторе. Сохраните изменения для восстановления.",
+    "Frühere Version im Editor laden. Zum Übernehmen speichern."
+  ],
+  "Select version": [
+    "Выбрать версию",
+    "Version auswählen"
+  ],
+  "Save CV": [
+    "Сохранить резюме",
+    "Lebenslauf speichern"
+  ],
+  "Your artistic CV": [
+    "Творческое резюме",
+    "Ihr künstlerischer Lebenslauf"
+  ],
+  "Keep separate versions for auditions and applications. Export your biography, credits and portrait in PDF or Word.": [
+    "Создайте версии для разных прослушиваний и заявок. Скачивайте биографию, список работ и фото в PDF или Word.",
+    "Eigene Versionen für Vorsingen und Bewerbungen anlegen. Biografie, Engagements und Porträt als PDF oder Word exportieren."
+  ],
+  "Preview": [
+    "Предпросмотр",
+    "Vorschau"
+  ],
+  "Copy": [
+    "Копия",
+    "Kopie"
+  ],
+  "Duplicate": [
+    "Создать копию",
+    "Duplizieren"
+  ],
+  "Auditions": [
+    "Прослушивания",
+    "Vorsingen"
+  ],
+  "Competitions": [
+    "Конкурсы",
+    "Wettbewerbe"
+  ],
+  "Summer Academies": [
+    "Летние академии",
+    "Sommerakademien"
+  ],
+  "Opernstudios": [
+    "Оперные студии",
+    "Opernstudios"
+  ],
+  "Masterclasses": [
+    "Мастер-классы",
+    "Meisterkurse"
+  ],
+  "Professional Projects": [
+    "Профессиональные проекты",
+    "Berufliche Projekte"
+  ],
+  "Interested": [
+    "Интересует",
+    "Interessiert"
+  ],
+  "Preparing": [
+    "Подготовка",
+    "In Vorbereitung"
+  ],
+  "Submitted": [
+    "Подано",
+    "Eingereicht"
+  ],
+  "Invited": [
+    "Приглашение",
+    "Eingeladen"
+  ],
+  "Accepted": [
+    "Принято",
+    "Angenommen"
+  ],
+  "Rejected": [
+    "Отказ",
+    "Abgelehnt"
+  ],
+  "Completed": [
+    "Завершено",
+    "Abgeschlossen"
+  ],
+  "Singing lesson": [
+    "Урок вокала",
+    "Gesangsunterricht"
+  ],
+  "Individual practice": [
+    "Самостоятельное занятие",
+    "Eigenes Üben"
+  ],
+  "Acting lesson": [
+    "Актёрское мастерство",
+    "Schauspielunterricht"
+  ],
+  "Conducting lesson": [
+    "Урок дирижирования",
+    "Dirigierunterricht"
+  ],
+  "Educational activity": [
+    "Учёба",
+    "Weiterbildung"
+  ],
+  "Repertoire revision": [
+    "Повторение репертуара",
+    "Repertoirepflege"
+  ],
+  "Personal task": [
+    "Личная задача",
+    "Persönliche Aufgabe"
+  ],
+  "Personal details": [
+    "Личные данные",
+    "Persönliche Angaben"
+  ],
+  "Education": [
+    "Образование",
+    "Ausbildung"
+  ],
+  "Teachers": [
+    "Педагоги",
+    "Lehrkräfte"
+  ],
+  "Performed roles": [
+    "Исполненные партии",
+    "Gesungene Partien"
+  ],
+  "Concerts": [
+    "Концерты",
+    "Konzerte"
+  ],
+  "Awards": [
+    "Награды",
+    "Auszeichnungen"
+  ],
+  "Languages": [
+    "Языки",
+    "Sprachen"
+  ],
+  "Recording links": [
+    "Ссылки на записи",
+    "Aufnahmelinks"
+  ],
+  "Eligibility": [
+    "Условия участия",
+    "Teilnahmebedingungen"
+  ],
+  "Age requirements": [
+    "Ограничения по возрасту",
+    "Altersgrenzen"
+  ],
+  "Voice type requirements": [
+    "Требования к голосу",
+    "Geforderte Stimmfächer"
+  ],
+  "Language requirements": [
+    "Языковые требования",
+    "Sprachkenntnisse"
+  ],
+  "Required documents": [
+    "Необходимые документы",
+    "Erforderliche Unterlagen"
+  ],
+  "Participation cost": [
+    "Стоимость участия",
+    "Teilnahmegebühr"
+  ],
+  "Contact information": [
+    "Контактные данные",
+    "Kontaktdaten"
+  ],
+  "Applications, programme checks, CVs, events and reminders are available. AI review needs a provider.": [
+    "Доступны заявки, проверка программ, резюме, события и напоминания. Для ИИ нужен провайдер.",
+    "Bewerbungen, Programmprüfung, Lebensläufe, Termine und Erinnerungen sind verfügbar. KI-Prüfung benötigt einen Anbieter."
+  ],
+  "Link a repertoire list": [
+    "Связать со списком",
+    "Repertoireliste verknüpfen"
+  ],
+  "Link a recording": [
+    "Связать с записью",
+    "Aufnahme verknüpfen"
+  ],
+  "Link a piece": [
+    "Связать с произведением",
+    "Werk verknüpfen"
+  ],
+  "application": [
+    "заявку",
+    "Bewerbung"
+  ],
+  "event": [
+    "событие",
+    "Termin"
+  ],
+  "CV": [
+    "резюме",
+    "Lebenslauf"
+  ],
+  "This deletes the CV and its revision history. Uploaded photos may remain in private storage.": [
+    "Резюме и его история версий будут удалены. Фото могут остаться в личном хранилище.",
+    "Der Lebenslauf und sein Versionsverlauf werden gelöscht. Fotos können im privaten Speicher verbleiben."
+  ],
+  "Bookmarks": [
+    "Закладки",
+    "Lesezeichen"
+  ],
+  "New bookmark": [
+    "Добавить закладку",
+    "Neues Lesezeichen"
+  ],
+  "Bookmark": [
+    "Закладка",
+    "Lesezeichen"
+  ],
+  "Page or timestamp": [
+    "Страница или время в видео",
+    "Seite oder Zeitmarke"
+  ],
+  "Quote": [
+    "Цитата",
+    "Zitat"
+  ],
+  "Practical exercise": [
+    "Практическое упражнение",
+    "Praktische Übung"
+  ],
+  "Remove this bookmark and its notes?": [
+    "Удалить закладку вместе с заметками?",
+    "Lesezeichen und Notizen entfernen?"
+  ],
+  "Remove bookmark": [
+    "Удалить закладку",
+    "Lesezeichen entfernen"
+  ],
+  "Syllabus": [
+    "Программа",
+    "Lehrplan"
+  ],
+  "Details": [
+    "Сведения",
+    "Details"
+  ],
+  "Replace file": [
+    "Заменить файл",
+    "Datei ersetzen"
+  ],
+  "Choose a file up to 30 MB.": [
+    "Выберите файл до 30 МБ.",
+    "Datei bis 30 MB auswählen."
+  ],
+  "Connections": [
+    "Связи",
+    "Verknüpfungen"
+  ],
+  "Enter a title.": [
+    "Введите название.",
+    "Titel eingeben."
+  ],
+  "Check module titles, lecture titles and links.": [
+    "Проверьте названия модулей, лекций и ссылки.",
+    "Modultitel, Lektionstitel und Links prüfen."
+  ],
+  "New course": [
+    "Новый курс",
+    "Neuer Kurs"
+  ],
+  "New resource": [
+    "Добавить материал",
+    "Neue Ressource"
+  ],
+  "Open source": [
+    "Открыть источник",
+    "Quelle öffnen"
+  ],
+  "Open file": [
+    "Открыть файл",
+    "Datei öffnen"
+  ],
+  "Teacher or institution": [
+    "Педагог или учреждение",
+    "Lehrkraft oder Institution"
+  ],
+  "Author or artist": [
+    "Автор или исполнитель",
+    "Autor oder Künstler"
+  ],
+  "Format": [
+    "Формат",
+    "Format"
+  ],
+  "Subject": [
+    "Предмет",
+    "Fach"
+  ],
+  "Tags": [
+    "Теги",
+    "Schlagwörter"
+  ],
+  "Course progress follows completed lectures.": [
+    "Прогресс рассчитывается по завершённым лекциям.",
+    "Der Fortschritt ergibt sich aus abgeschlossenen Lektionen."
+  ],
+  "Upload cover": [
+    "Загрузить обложку",
+    "Titelbild hochladen"
+  ],
+  "Remove cover": [
+    "Убрать обложку",
+    "Titelbild entfernen"
+  ],
+  "Attach document": [
+    "Прикрепить документ",
+    "Dokument anhängen"
+  ],
+  "Attach certificate (PDF)": [
+    "Прикрепить сертификат (PDF)",
+    "Zertifikat anhängen (PDF)"
+  ],
+  "PDF, DOCX, ODT, EPUB, TXT or MD · 30 MB per file": [
+    "PDF, DOCX, ODT, EPUB, TXT или MD · до 30 МБ на файл",
+    "PDF, DOCX, ODT, EPUB, TXT oder MD · 30 MB pro Datei"
+  ],
+  "Apply in practice": [
+    "Применение на практике",
+    "In der Praxis anwenden"
+  ],
+  "Save course": [
+    "Сохранить курс",
+    "Kurs speichern"
+  ],
+  "Save resource": [
+    "Сохранить материал",
+    "Ressource speichern"
+  ],
+  "Book": [
+    "Книга",
+    "Buch"
+  ],
+  "Vocal Technique": [
+    "Вокальная техника",
+    "Gesangstechnik"
+  ],
+  "Interview": [
+    "Интервью",
+    "Interview"
+  ],
+  "Acting": [
+    "Актёрское мастерство",
+    "Schauspiel"
+  ],
+  "Conducting": [
+    "Дирижирование",
+    "Dirigieren"
+  ],
+  "Suggested reading": [
+    "Рекомендуемое чтение",
+    "Leseempfehlungen"
+  ],
+  "Read": [
+    "Читать",
+    "Lesen"
+  ],
+  "Add to library": [
+    "В библиотеку",
+    "Hinzufügen"
+  ],
+  "Courses": [
+    "Курсы",
+    "Kurse"
+  ],
+  "Your study plan": [
+    "Ваш план обучения",
+    "Ihr Studienplan"
+  ],
+  "Your study library": [
+    "Ваша библиотека",
+    "Ihre Bibliothek"
+  ],
+  "Break a course into modules, track lectures and bring assignments into your practice.": [
+    "Делите курс на модули, отмечайте пройденные лекции и применяйте знания на практике.",
+    "Kurse in Module einteilen, Lektionen verfolgen und Aufgaben beim Üben anwenden."
+  ],
+  "Collect books, interviews and masterclasses. Connect a passage or a video moment to the music you’re studying.": [
+    "Собирайте книги, интервью и мастер-классы. Связывайте цитаты и фрагменты видео с произведениями.",
+    "Bücher, Interviews und Meisterkurse sammeln. Textstellen und Videomomente mit einstudierten Werken verknüpfen."
+  ],
+  "Start a course": [
+    "Начать курс",
+    "Kurs beginnen"
+  ],
+  "Explore Opera World": [
+    "Мир оперы",
+    "Opernwelt entdecken"
+  ],
+  "Search Academy": [
+    "Поиск в Академии",
+    "Akademie durchsuchen"
+  ],
+  "All subjects": [
+    "Все предметы",
+    "Alle Fächer"
+  ],
+  "All formats": [
+    "Все форматы",
+    "Alle Formate"
+  ],
+  "Continue studying": [
+    "Продолжить обучение",
+    "Weiterlernen"
+  ],
+  "Lectures": [
+    "Лекции",
+    "Lektionen"
+  ],
+  "Open assignments": [
+    "Задания к выполнению",
+    "Offene Aufgaben"
+  ],
+  "Mark complete": [
+    "Завершить",
+    "Abschließen"
+  ],
+  "Link to": [
+    "Связать с",
+    "Verknüpfen mit"
+  ],
+  "Choose an item": [
+    "Выберите запись",
+    "Eintrag wählen"
+  ],
+  "No items available": [
+    "Нет доступных записей",
+    "Keine Einträge verfügbar"
+  ],
+  "From Academy": [
+    "Из Академии",
+    "Aus der Akademie"
+  ],
+  "Module": [
+    "Модуль",
+    "Modul"
+  ],
+  "Remove module": [
+    "Удалить модуль",
+    "Modul entfernen"
+  ],
+  "Remove this module and its lectures?": [
+    "Удалить модуль со всеми лекциями?",
+    "Modul und Lektionen entfernen?"
+  ],
+  "Module title": [
+    "Название модуля",
+    "Modultitel"
+  ],
+  "Lecture notes": [
+    "Конспект лекции",
+    "Notizen zur Lektion"
+  ],
+  "Lecture title": [
+    "Название лекции",
+    "Lektionstitel"
+  ],
+  "Lecture link": [
+    "Ссылка на лекцию",
+    "Link zur Lektion"
+  ],
+  "Open lecture": [
+    "Открыть лекцию",
+    "Lektion öffnen"
+  ],
+  "Assignment": [
+    "Задание",
+    "Aufgabe"
+  ],
+  "Assignment complete": [
+    "Задание выполнено",
+    "Aufgabe erledigt"
+  ],
+  "Schedule": [
+    "Запланировать",
+    "Einplanen"
+  ],
+  "Remove this lecture and its notes?": [
+    "Удалить лекцию и конспект?",
+    "Lektion und Notizen entfernen?"
+  ],
+  "Remove lecture": [
+    "Удалить лекцию",
+    "Lektion entfernen"
+  ],
+  "Add lecture": [
+    "Добавить лекцию",
+    "Lektion hinzufügen"
+  ],
+  "Paste lecture titles": [
+    "Вставить названия лекций",
+    "Lektionstitel einfügen"
+  ],
+  "One title per line": [
+    "Одно название в строке",
+    "Ein Titel pro Zeile"
+  ],
+  "Add lectures": [
+    "Добавить лекции",
+    "Lektionen hinzufügen"
+  ],
+  "Add module": [
+    "Добавить модуль",
+    "Modul hinzufügen"
+  ],
+  "Interviews": [
+    "Интервью",
+    "Interviews"
+  ],
+  "Article": [
+    "Статья",
+    "Artikel"
+  ],
+  "Saved to Academy": [
+    "Сохранено в Академии",
+    "In der Akademie gespeichert"
+  ],
+  "In Academy": [
+    "В Академии",
+    "In der Akademie"
+  ],
+  "Save to Academy": [
+    "В Академию",
+    "In Akademie speichern"
+  ],
+  "In Career": [
+    "В разделе «Карьера»",
+    "In Karriere"
+  ],
+  "Add to Career": [
+    "В карьеру",
+    "Zu Karriere hinzufügen"
+  ],
+  "All countries": [
+    "Все страны",
+    "Alle Länder"
+  ],
+  "Reading room": [
+    "Читальный зал",
+    "Lesesaal"
+  ],
+  "Checking feeds…": [
+    "Обновление…",
+    "Feeds prüfen…"
+  ],
+  "Refresh": [
+    "Обновить",
+    "Aktualisieren"
+  ],
+  "Search headlines": [
+    "Поиск по заголовкам",
+    "Schlagzeilen suchen"
+  ],
+  "Topic": [
+    "Тема",
+    "Thema"
+  ],
+  "All topics": [
+    "Все темы",
+    "Alle Themen"
+  ],
+  "Interests": [
+    "Интересы",
+    "Interessen"
+  ],
+  "Interests · bass, Wagner, Berlin": [
+    "Интересы · bass, Wagner, Berlin",
+    "Interessen · Bass, Wagner, Berlin"
+  ],
+  "Preferences saved": [
+    "Настройки сохранены",
+    "Einstellungen gespeichert"
+  ],
+  "Save filters": [
+    "Сохранить фильтры",
+    "Filter speichern"
+  ],
+  "Sources & imports": [
+    "Источники и импорт",
+    "Quellen und Import"
+  ],
+  "Topics and countries are estimated from headlines and feed tags. Separate interests with commas to match any term.": [
+    "Темы и страны определяются по заголовкам и тегам. Перечислите интересы через запятую для поиска по любому из них.",
+    "Themen und Länder werden aus Überschriften und Schlagwörtern abgeleitet. Interessen für eine Oder-Suche mit Kommas trennen."
+  ],
+  "Use an RSS or Atom file from a publisher you follow. Imported headlines stay here until you leave this page. Save individual articles to keep them.": [
+    "Загрузите файл RSS или Atom издателя. Импортированные заголовки видны, пока страница открыта. Сохраняйте нужные статьи.",
+    "RSS- oder Atom-Datei eines Verlags hochladen. Importierte Schlagzeilen bleiben bis zum Verlassen der Seite sichtbar. Gewünschte Artikel einzeln speichern."
+  ],
+  "Import feed": [
+    "Импортировать ленту",
+    "Feed importieren"
+  ],
+  "Feed imported": [
+    "Лента загружена",
+    "Feed importiert"
+  ],
+  "Choose an RSS or Atom file with dated links, up to 3 MB.": [
+    "Выберите файл RSS или Atom со ссылками и датами до 3 МБ.",
+    "RSS- oder Atom-Datei mit datierten Links bis 3 MB wählen."
+  ],
+  "Feed unavailable": [
+    "Лента недоступна",
+    "Feed nicht verfügbar"
+  ],
+  "Feed headlines": [
+    "Свежие публикации из лент",
+    "Schlagzeilen aus Feeds"
+  ],
+  "Editor’s picks": [
+    "Выбор редакции",
+    "Redaktionstipps"
+  ],
+  "Opera news": [
+    "Новости оперы",
+    "Opernnachrichten"
+  ],
+  "New productions": [
+    "Новые постановки",
+    "Neuinszenierungen"
+  ],
+  "Premieres": [
+    "Премьеры",
+    "Premieren"
+  ],
+  "Reviews": [
+    "Рецензии",
+    "Rezensionen"
+  ],
+  "Professional announcements": [
+    "Профессиональные объявления",
+    "Berufliche Ausschreibungen"
+  ],
+  "Educational opportunities": [
+    "Возможности обучения",
+    "Bildungsangebote"
+  ],
+  "Discussion": [
+    "Дискуссия",
+    "Diskussion"
+  ],
+  "Masterclass": [
+    "Мастер-класс",
+    "Meisterkurs"
+  ],
+  "PDF": [
+    "PDF",
+    "PDF"
+  ],
+  "External link": [
+    "Внешняя ссылка",
+    "Externer Link"
+  ],
+  "Personal document": [
+    "Личный документ",
+    "Persönliches Dokument"
+  ],
+  "Vocal Pedagogy": [
+    "Вокальная педагогика",
+    "Gesangspädagogik"
+  ],
+  "Directing": [
+    "Режиссура",
+    "Regie"
+  ],
+  "Philosophy": [
+    "Философия",
+    "Philosophie"
+  ],
+  "Art & History": [
+    "Искусство и история",
+    "Kunst und Geschichte"
+  ],
+  "This deletes the item, its files and its notes. Linked studio records are kept.": [
+    "Материал, файлы и заметки будут удалены. Связанные записи сохранятся.",
+    "Eintrag, Dateien und Notizen werden gelöscht. Verknüpfte Einträge bleiben erhalten."
+  ],
+  "course": [
+    "курс",
+    "Kurs"
+  ],
+  "resource": [
+    "материал",
+    "Ressource"
+  ],
+  "Course lecture": [
+    "Лекция",
+    "Lektion"
+  ],
+  "Please upload files over 50 MB combined in separate saves.": [
+    "Общий объём больше 50 МБ. Сохраните файлы по отдельности.",
+    "Dateien über insgesamt 50 MB bitte einzeln speichern."
+  ],
+  "Hidden achievement": [
+    "Скрытое достижение",
+    "Verborgene Auszeichnung"
+  ],
+  "A keepsake awaits in your archive.": [
+    "В архиве вас ждёт особая находка.",
+    "Eine besondere Erinnerung wartet im Archiv."
+  ],
+  "Unlocked": [
+    "Открыто",
+    "Freigeschaltet"
+  ],
+  "Linked milestones": [
+    "Связанные события",
+    "Zugehörige Meilensteine"
+  ],
+  "Log singing lessons in Vocal Studio.": [
+    "Записывайте уроки вокала в вокальной студии.",
+    "Halte Gesangsstunden im Gesangsstudio fest."
+  ],
+  "Vocal development": [
+    "Развитие голоса",
+    "Stimmentwicklung"
+  ],
+  "Add milestone": [
+    "Добавить событие",
+    "Meilenstein hinzufügen"
+  ],
+  "Recent achievements": [
+    "Недавние достижения",
+    "Neue Auszeichnungen"
+  ],
+  "Achievement unlocked": [
+    "Новое достижение",
+    "Neue Auszeichnung"
+  ],
+  "Collection": [
+    "Коллекция",
+    "Sammlung"
+  ],
+  "All collections": [
+    "Все коллекции",
+    "Alle Sammlungen"
+  ],
+  "Milestones": [
+    "Вехи",
+    "Meilensteine"
+  ],
+  "Confirmed milestones": [
+    "Подтверждённые события",
+    "Bestätigte Meilensteine"
+  ],
+  "Add a dated memory or confirm a past event below.": [
+    "Добавьте воспоминание с датой или подтвердите прошедшее событие ниже.",
+    "Ergänze eine Erinnerung mit Datum oder bestätige einen vergangenen Termin."
+  ],
+  "Awaiting confirmation": [
+    "Ждут подтверждения",
+    "Bestätigung ausstehend"
+  ],
+  "Only confirm events that took place. Choose one record per occasion.": [
+    "Подтвердите только состоявшиеся события. Выберите по одной записи на каждое событие.",
+    "Bestätige nur tatsächlich wahrgenommene Termine. Wähle pro Anlass einen Eintrag."
+  ],
+  "Nothing to confirm.": [
+    "Нет событий для подтверждения.",
+    "Keine offenen Bestätigungen."
+  ],
+  "Date needed": [
+    "Укажите дату",
+    "Datum erforderlich"
+  ],
+  "My Year in Music": [
+    "Мой год в музыке",
+    "Mein Jahr in der Musik"
+  ],
+  "Hidden": [
+    "Скрыто",
+    "Verborgen"
+  ],
+  "No achievements unlocked here yet.": [
+    "В этой коллекции пока нет открытых достижений.",
+    "Hier wurden noch keine Auszeichnungen freigeschaltet."
+  ],
+  "Photograph": [
+    "Фотография",
+    "Fotografie"
+  ],
+  "Add a photograph first.": [
+    "Сначала добавьте фотографию.",
+    "Füge zuerst ein Foto hinzu."
+  ],
+  "Prepared piece": [
+    "Подготовленное произведение",
+    "Einstudiertes Stück"
+  ],
+  "Check the text, dates, range and duration.": [
+    "Проверьте текст, даты, диапазон и длительность.",
+    "Überprüfe Text, Daten, Umfang und Dauer."
+  ],
+  "Course completed": [
+    "Завершённый курс",
+    "Abgeschlossener Kurs"
+  ],
+  "Milestone saved": [
+    "Событие сохранено",
+    "Meilenstein gespeichert"
+  ],
+  "Edit milestone": [
+    "Изменить событие",
+    "Meilenstein bearbeiten"
+  ],
+  "Link a studio record": [
+    "Связать с записью студии",
+    "Studioeintrag verknüpfen"
+  ],
+  "Independent milestone": [
+    "Без привязки",
+    "Ohne Verknüpfung"
+  ],
+  "Original record": [
+    "Исходная запись",
+    "Ursprünglicher Eintrag"
+  ],
+  "Remove photo": [
+    "Убрать фото",
+    "Foto entfernen"
+  ],
+  "Preparing image…": [
+    "Подготовка фото…",
+    "Foto wird vorbereitet…"
+  ],
+  "Add photograph": [
+    "Добавить фото",
+    "Foto hinzufügen"
+  ],
+  "Save milestone": [
+    "Сохранить событие",
+    "Meilenstein speichern"
+  ],
+  "Temple": [
+    "Храм",
+    "Tempel"
+  ],
+  "Atlas": [
+    "Атлас",
+    "Atlas"
+  ],
+  "Moonlit harbor": [
+    "Лунная гавань",
+    "Hafen im Mondlicht"
+  ],
+  "Horseman": [
+    "Всадник",
+    "Reiter"
+  ],
+  "Wanderer": [
+    "Странник",
+    "Wanderer"
+  ],
+  "Rose": [
+    "Роза",
+    "Rose"
+  ],
+  "The storm": [
+    "Буря",
+    "Sturm"
+  ],
+  "Stained glass": [
+    "Витраж",
+    "Glasmalerei"
+  ],
+  "Raven": [
+    "Ворон",
+    "Rabe"
+  ],
+  "Crown": [
+    "Корона",
+    "Krone"
+  ],
+  "Violin": [
+    "Скрипка",
+    "Violine"
+  ],
+  "Castle": [
+    "Замок",
+    "Schloss"
+  ],
+  "The actor": [
+    "Актёр",
+    "Schauspieler"
+  ],
+  "Opera house": [
+    "Оперный театр",
+    "Opernhaus"
+  ],
+  "Yearbook saved": [
+    "Ежегодник сохранён",
+    "Jahrbuch gespeichert"
+  ],
+  "Design yearbook": [
+    "Оформить ежегодник",
+    "Jahrbuch gestalten"
+  ],
+  "Artist": [
+    "Артист",
+    "Künstler"
+  ],
+  "Opening reflection": [
+    "Вступление",
+    "Vorwort"
+  ],
+  "Chapters": [
+    "Главы",
+    "Kapitel"
+  ],
+  "Choose a chapter to change its title or artwork. Empty chapters stay out of the book.": [
+    "Выберите главу, чтобы изменить заголовок или иллюстрацию. Пустые главы в книгу не войдут.",
+    "Wähle ein Kapitel, um Titel oder Bild zu ändern. Leere Kapitel werden ausgelassen."
+  ],
+  "Closing reflection": [
+    "Послесловие",
+    "Nachwort"
+  ],
+  "Save yearbook": [
+    "Сохранить ежегодник",
+    "Jahrbuch speichern"
+  ],
+  "Edit yearbook entry": [
+    "Изменить запись в ежегоднике",
+    "Jahrbucheintrag bearbeiten"
+  ],
+  "Include photos": [
+    "Включить фотографии",
+    "Fotos einschließen"
+  ],
+  "Edits apply only to this yearbook.": [
+    "Изменения затронут только этот ежегодник.",
+    "Änderungen gelten nur für dieses Jahrbuch."
+  ],
+  "Restore original": [
+    "Восстановить оригинал",
+    "Original wiederherstellen"
+  ],
+  "Practice time": [
+    "Время занятий",
+    "Übezeit"
+  ],
+  "Annual timeline": [
+    "Хроника года",
+    "Jahreschronik"
+  ],
+  "Select & arrange": [
+    "Отбор и порядок",
+    "Auswahl und Reihenfolge"
+  ],
+  "Chapter order": [
+    "Порядок глав",
+    "Kapitelreihenfolge"
+  ],
+  "Hide an entry to leave it out of the book, timeline and totals. Studio records stay unchanged.": [
+    "Скрытая запись не попадёт в книгу, хронику и статистику. Записи студии не изменятся.",
+    "Ausgeblendete Einträge erscheinen weder im Buch noch in Chronik und Statistik. Studioeinträge bleiben unverändert."
+  ],
+  "Hide chapter": [
+    "Скрыть главу",
+    "Kapitel ausblenden"
+  ],
+  "Include chapter": [
+    "Включить главу",
+    "Kapitel aufnehmen"
+  ],
+  "Include entry": [
+    "Включить запись",
+    "Eintrag aufnehmen"
+  ],
+  "Exclude entry": [
+    "Исключить запись",
+    "Eintrag ausblenden"
+  ],
+  "Compare years": [
+    "Сравнить годы",
+    "Jahre vergleichen"
+  ],
+  "Edition": [
+    "Издание",
+    "Ausgabe"
+  ],
+  "Selected entries": [
+    "Выбранные записи",
+    "Ausgewählte Einträge"
+  ],
+  "Totals use only the entries included in each yearbook.": [
+    "Учитываются только записи, включённые в соответствующий ежегодник.",
+    "Die Zahlen beruhen auf den Einträgen im jeweiligen Jahrbuch."
+  ],
+  "Save a permanent, read-only edition with the selected text and photos? You can keep editing the live book.": [
+    "Сохранить навсегда неизменяемое издание с выбранными текстами и фотографиями? Рабочую версию можно редактировать и дальше.",
+    "Eine unveränderliche Ausgabe mit den gewählten Texten und Fotos dauerhaft speichern? Du kannst die aktuelle Fassung weiter bearbeiten."
+  ],
+  "This edition is too large. Shorten text or exclude some entries.": [
+    "Слишком большой объём. Сократите текст или исключите часть записей.",
+    "Diese Ausgabe ist zu groß. Kürze Texte oder entferne Einträge."
+  ],
+  "Edition archived": [
+    "Издание в архиве",
+    "Ausgabe archiviert"
+  ],
+  "Could not export the book. Check your connection and photos.": [
+    "Не удалось экспортировать книгу. Проверьте соединение и фотографии.",
+    "Export fehlgeschlagen. Prüfe Verbindung und Fotos."
+  ],
+  "Reflection": [
+    "Размышления",
+    "Rückblick"
+  ],
+  "Edit contents": [
+    "Изменить содержание",
+    "Inhalte bearbeiten"
+  ],
+  "Year": [
+    "Год",
+    "Jahr"
+  ],
+  "Return to live book": [
+    "К рабочей версии",
+    "Zur aktuellen Fassung"
+  ],
+  "Archive edition": [
+    "Сохранить в архив",
+    "Ausgabe archivieren"
+  ],
+  "Preparing PDF…": [
+    "Подготовка PDF…",
+    "PDF wird erstellt…"
+  ],
+  "Export PDF": [
+    "Экспорт в PDF",
+    "PDF exportieren"
+  ],
+  "Archived edition": [
+    "Архивное издание",
+    "Archivierte Ausgabe"
+  ],
+  "Timeline": [
+    "Хроника",
+    "Chronik"
+  ],
+  "Add memory": [
+    "Добавить воспоминание",
+    "Erinnerung hinzufügen"
+  ],
+  "Archived editions": [
+    "Архивные издания",
+    "Archivierte Ausgaben"
+  ],
+  "Archive an edition to keep a permanent copy here.": [
+    "Отправьте издание в архив, чтобы сохранить здесь постоянную копию.",
+    "Archiviere eine Ausgabe, um hier eine dauerhafte Kopie abzulegen."
+  ],
+  "Your first page": [
+    "Первая страница",
+    "Deine erste Seite"
+  ],
+  "Saved sessions, new repertoire and dated milestones appear here. Add a reflection, a photograph or a favorite recording.": [
+    "Здесь появятся занятия, новый репертуар и события с датами. Добавьте размышления, фотографию или любимую запись.",
+    "Hier erscheinen Einheiten, neues Repertoire und datierte Meilensteine. Ergänze einen Rückblick, ein Foto oder eine Lieblingsaufnahme."
+  ],
+  "Milestone": [
+    "Важное событие",
+    "Meilenstein"
+  ],
+  "milestone": [
+    "событие",
+    "Meilenstein"
+  ],
+  "Book completed": [
+    "Прочитанная книга",
+    "Gelesenes Buch"
+  ],
+  "Article read": [
+    "Прочитанная статья",
+    "Gelesener Artikel"
+  ],
+  "Role performed": [
+    "Исполненная партия",
+    "Gesungene Rolle"
+  ],
+  "Opera production": [
+    "Оперная постановка",
+    "Opernproduktion"
+  ],
+  "Role studied": [
+    "Изученная партия",
+    "Einstudierte Rolle"
+  ],
+  "New repertoire": [
+    "Новый репертуар",
+    "Neues Repertoire"
+  ],
+  "Character analysis": [
+    "Анализ персонажа",
+    "Figurenanalyse"
+  ],
+  "Full role completed": [
+    "Освоенная партия целиком",
+    "Vollständig erarbeitete Partie"
+  ],
+  "Memorized piece": [
+    "Выучено наизусть",
+    "Auswendig gelerntes Stück"
+  ],
+  "Role journal": [
+    "Дневник роли",
+    "Rollentagebuch"
+  ],
+  "Artistic discovery": [
+    "Творческое открытие",
+    "Künstlerische Entdeckung"
+  ],
+  "Favorite recording": [
+    "Любимая запись",
+    "Lieblingsaufnahme"
+  ],
+  "Vocal Development": [
+    "Развитие голоса",
+    "Stimmentwicklung"
+  ],
+  "Character and Acting": [
+    "Персонаж и актёрское мастерство",
+    "Figur und Schauspiel"
+  ],
+  "Knowledge and Education": [
+    "Знания и образование",
+    "Wissen und Bildung"
+  ],
+  "Artistic Legacy": [
+    "Творческое наследие",
+    "Künstlerisches Erbe"
+  ],
+  "Document a first performance.": [
+    "Зафиксируйте первое выступление.",
+    "Halte deinen ersten Auftritt fest."
+  ],
+  "Record a milestone in your vocal development.": [
+    "Отметьте важный этап в развитии голоса.",
+    "Dokumentiere einen Meilenstein deiner Stimmentwicklung."
+  ],
+  "Memorize ten pieces.": [
+    "Выучите наизусть десять произведений.",
+    "Lerne zehn Stücke auswendig."
+  ],
+  "Complete ten character analyses.": [
+    "Завершите анализ десяти персонажей.",
+    "Schließe zehn Figurenanalysen ab."
+  ],
+  "Finish twenty-five books.": [
+    "Прочтите двадцать пять книг.",
+    "Lies fünfundzwanzig Bücher zu Ende."
+  ],
+  "Save a personal reflection.": [
+    "Сохраните личное размышление.",
+    "Halte einen persönlichen Rückblick fest."
+  ],
+  "Prepare repertoire in five languages.": [
+    "Подготовьте репертуар на пяти языках.",
+    "Erarbeite Repertoire in fünf Sprachen."
+  ],
+  "Complete a full opera role.": [
+    "Освойте оперную партию целиком.",
+    "Erarbeite eine vollständige Opernpartie."
+  ],
+  "Complete courses in five artistic disciplines.": [
+    "Завершите курсы по пяти творческим дисциплинам.",
+    "Schließe Kurse in fünf künstlerischen Disziplinen ab."
+  ],
+  "Memorize twenty-five pieces.": [
+    "Выучите наизусть двадцать пять произведений.",
+    "Lerne fünfundzwanzig Stücke auswendig."
+  ],
+  "Document ten singing lessons.": [
+    "Запишите десять уроков вокала.",
+    "Dokumentiere zehn Gesangsstunden."
+  ],
+  "Choose a favorite recording.": [
+    "Выберите любимую запись.",
+    "Wähle eine Lieblingsaufnahme."
+  ],
+  "Performances": [
+    "Выступления",
+    "Auftritte"
+  ],
+  "Auditions & competitions": [
+    "Прослушивания и конкурсы",
+    "Vorsingen und Wettbewerbe"
+  ],
+  "Roles studied": [
+    "Изученные партии",
+    "Einstudierte Rollen"
+  ],
+  "Books & articles": [
+    "Книги и статьи",
+    "Bücher und Artikel"
+  ],
+  "Chapter": [
+    "Глава",
+    "Kapitel"
+  ],
+  "On stage": [
+    "На сцене",
+    "Auf der Bühne"
+  ],
+  "Roles & repertoire": [
+    "Партии и репертуар",
+    "Rollen und Repertoire"
+  ],
+  "The voice": [
+    "Голос",
+    "Die Stimme"
+  ],
+  "Study & discovery": [
+    "Учёба и открытия",
+    "Studium und Entdeckungen"
+  ],
+  "This removes the milestone from your live collection. Archived editions and their photos stay intact.": [
+    "Событие исчезнет из текущей коллекции. Архивные издания и их фото сохранятся.",
+    "Der Meilenstein verschwindet aus der aktuellen Sammlung. Archivierte Ausgaben und Fotos bleiben erhalten."
+  ],
+  "Confirm": [
+    "Подтвердить",
+    "Bestätigen"
+  ],
+  "This milestone is already linked. Edit it under Milestones.": [
+    "Событие уже связано с этой записью. Измените его в разделе «Вехи».",
+    "Dieser Meilenstein ist bereits verknüpft. Bearbeite ihn unter „Meilensteine“."
+  ],
+  "Garden": [
+    "Сад",
+    "Garten"
+  ],
+  "Masquerade": [
+    "Маскарад",
+    "Maskenball"
+  ],
+  "No dated entries selected.": [
+    "Не выбраны записи с датами.",
+    "Keine datierten Einträge ausgewählt."
+  ],
+  "Routines": [
+    "Комплексы",
+    "Routinen"
+  ],
+  "Restoring studio…": [
+    "Восстановление студии…",
+    "Studio wird wiederhergestellt…"
+  ],
+  "Checking backup…": [
+    "Проверка копии…",
+    "Sicherung wird geprüft…"
+  ],
+  "Preparing backup…": [
+    "Подготовка копии…",
+    "Sicherung wird vorbereitet…"
+  ],
+  "Restore stopped. Review the current records and try again.": [
+    "Восстановление остановлено. Проверьте текущие записи и повторите попытку.",
+    "Wiederherstellung gestoppt. Prüfe die aktuellen Einträge und versuche es erneut."
+  ],
+  "Could not reach your studio. Check your connection and try again.": [
+    "Не удалось подключиться к студии. Проверьте соединение и повторите попытку.",
+    "Studio nicht erreichbar. Prüfe deine Verbindung und versuche es erneut."
+  ],
+  "Backup & restore": [
+    "Резервные копии",
+    "Sichern und wiederherstellen"
+  ],
+  "Keep VOCE open until this finishes.": [
+    "Не закрывайте VOCE до завершения.",
+    "Lass VOCE bis zum Abschluss geöffnet."
+  ],
+  "Restore complete": [
+    "Восстановление завершено",
+    "Wiederherstellung abgeschlossen"
+  ],
+  "Records restored": [
+    "Восстановлено записей",
+    "Wiederhergestellte Einträge"
+  ],
+  "Files repaired": [
+    "Восстановлено файлов",
+    "Reparierte Dateien"
+  ],
+  "Backup ready": [
+    "Копия готова",
+    "Sicherung bereit"
+  ],
+  "Records": [
+    "Записи",
+    "Einträge"
+  ],
+  "Files": [
+    "Файлы",
+    "Dateien"
+  ],
+  "Revisions": [
+    "Версии",
+    "Versionen"
+  ],
+  "Save this file somewhere private. Anyone with the file can read its contents.": [
+    "Сохраните файл в надёжном месте. Любой, у кого есть файл, сможет прочитать его содержимое.",
+    "Bewahre die Datei an einem sicheren Ort auf. Wer die Datei hat, kann ihren Inhalt lesen."
+  ],
+  "Save backup": [
+    "Сохранить копию",
+    "Sicherung speichern"
+  ],
+  "KB": [
+    "КБ",
+    "KB"
+  ],
+  "MB": [
+    "МБ",
+    "MB"
+  ],
+  "Check this backup": [
+    "Проверить копию",
+    "Sicherung prüfen"
+  ],
+  "Back": [
+    "Назад",
+    "Zurück"
+  ],
+  "Restore preview": [
+    "Предпросмотр восстановления",
+    "Vorschau der Wiederherstellung"
+  ],
+  "Nothing has been written. Current records are kept unless you choose a version below.": [
+    "Изменений пока нет. Текущие записи сохранятся, если вы не выберете другую версию ниже.",
+    "Bisher wurde nichts geändert. Deine Einträge bleiben erhalten, sofern du unten keine andere Version wählst."
+  ],
+  "Older JSON exports have no files or history. Records that need attachments are skipped.": [
+    "В старых файлах JSON нет вложений и истории версий. Записи с вложениями будут пропущены.",
+    "Ältere JSON-Exporte enthalten weder Dateien noch frühere Versionen. Einträge mit Anhängen werden übersprungen."
+  ],
+  "To add": [
+    "Добавить",
+    "Neu"
+  ],
+  "Unchanged": [
+    "Без изменений",
+    "Unverändert"
+  ],
+  "Different": [
+    "Отличаются",
+    "Abweichend"
+  ],
+  "Skipped": [
+    "Пропущено",
+    "Übersprungen"
+  ],
+  "Verified files": [
+    "Проверено файлов",
+    "Geprüfte Dateien"
+  ],
+  "Files to repair": [
+    "Файлов к восстановлению",
+    "Fehlende Dateien"
+  ],
+  "Records to add": [
+    "Новые записи",
+    "Neue Einträge"
+  ],
+  "Choose records to replace": [
+    "Выбрать записи для замены",
+    "Zu ersetzende Einträge auswählen"
+  ],
+  "Only select a record if you want its backup version to replace the current one. Existing CV and character histories are kept.": [
+    "Отметьте только записи, которые хотите заменить версиями из копии. История версий резюме и персонажей сохранится.",
+    "Wähle nur Einträge aus, die du durch ihre gesicherte Version ersetzen möchtest. Der Versionsverlauf von Lebensläufen und Figuren bleibt erhalten."
+  ],
+  "I confirm the selected replacements and additions.": [
+    "Подтверждаю замену и добавление выбранных записей.",
+    "Ich bestätige die Änderungen und Ergänzungen."
+  ],
+  "I want to restore the missing records and files.": [
+    "Восстановить недостающие записи и файлы.",
+    "Ich möchte die fehlenden Einträge und Dateien wiederherstellen."
+  ],
+  "There is nothing to restore with this selection.": [
+    "Для текущего выбора восстанавливать нечего.",
+    "Mit dieser Auswahl gibt es nichts wiederherzustellen."
+  ],
+  "Full backup": [
+    "Полная копия",
+    "Vollständige Sicherung"
+  ],
+  "Save your studio records, scores, recordings, photos, documents and earlier character and CV versions in one .voce file.": [
+    "Сохраните записи студии, ноты, аудио и видео, фотографии, документы и прошлые версии персонажей и резюме в одном файле .voce.",
+    "Sichere Einträge, Noten, Aufnahmen, Fotos, Dokumente und frühere Fassungen von Figuren und Lebensläufen in einer .voce-Datei."
+  ],
+  "Create backup": [
+    "Создать копию",
+    "Sicherung erstellen"
+  ],
+  "Restore from a file": [
+    "Из файла",
+    "Aus Datei wiederherstellen"
+  ],
+  "Check a .voce backup or an older studio JSON file. Review any differences before saving changes.": [
+    "Проверьте копию .voce или старый файл JSON. Перед сохранением можно просмотреть различия.",
+    "Prüfe eine .voce-Sicherung oder einen älteren JSON-Export. Vergleiche die Unterschiede vor dem Speichern."
+  ],
+  "Choose backup": [
+    "Выбрать копию",
+    "Datei auswählen"
+  ],
+  "External links stay links. Device preferences and unsaved work are excluded. Backups are unencrypted.": [
+    "Внешние ссылки сохранятся как ссылки. Настройки устройства и несохранённые изменения не входят в копию. Файл не зашифрован.",
+    "Externe Links bleiben Links. Geräteeinstellungen und ungespeicherte Arbeit sind ausgenommen. Sicherungen sind unverschlüsselt."
+  ],
+  "This record is no longer available.": [
+    "Эта запись больше недоступна.",
+    "Dieser Eintrag ist nicht mehr verfügbar."
+  ],
+  "Wait for the transfer to finish or cancel it.": [
+    "Дождитесь завершения передачи или отмените её.",
+    "Warte auf den Abschluss der Übertragung oder brich sie ab."
+  ],
+  "Discard this unsaved recording?": [
+    "Удалить несохранённую запись?",
+    "Ungespeicherte Aufnahme verwerfen?"
+  ],
+  "Skip to content": [
+    "Перейти к содержанию",
+    "Zum Inhalt"
+  ],
+  "Private link": [
+    "Личная ссылка",
+    "Privater Link"
+  ],
+  "Copy private link": [
+    "Скопировать личную ссылку",
+    "Privaten Link kopieren"
+  ],
+  "Last logged": [
+    "Последняя запись",
+    "Zuletzt erfasst"
+  ],
+  "week": [
+    "неделя",
+    "Woche"
+  ],
+  "Save your settings before opening backups.": [
+    "Сохраните настройки перед открытием резервных копий.",
+    "Speichere zuerst deine Einstellungen."
+  ],
+  "Records, files and revision history": [
+    "Записи, файлы и история версий",
+    "Einträge, Dateien und Versionsverlauf"
+  ],
+  "JSON contains text and file references. Choose Backup & restore to include the files.": [
+    "JSON содержит текст и ссылки на файлы. Чтобы сохранить сами файлы, выберите «Резервные копии».",
+    "JSON enthält Texte und Dateiverweise. Wähle „Sichern und wiederherstellen“, um die Dateien mitzunehmen."
+  ],
+  "The studio changed during backup. Please create it again.": [
+    "Во время копирования данные изменились. Создайте копию заново.",
+    "Die Daten wurden während der Sicherung geändert. Erstelle sie erneut."
+  ],
+  "Choose a valid VOCE backup. The file may be incomplete or damaged.": [
+    "Выберите корректную копию VOCE. Файл может быть неполным или повреждённым.",
+    "Wähle eine gültige VOCE-Sicherung. Die Datei ist möglicherweise unvollständig oder beschädigt."
+  ],
+  "An attachment is missing. Check the backup and try again.": [
+    "Не хватает вложения. Проверьте копию и повторите попытку.",
+    "Ein Anhang fehlt. Prüfe die Sicherung und versuche es erneut."
+  ],
+  "The studio index is too large for one backup.": [
+    "Индекс студии превышает размер одной копии.",
+    "Der Studioindex ist für eine einzelne Sicherung zu groß."
+  ],
+  "One of your files is unavailable. No backup was created.": [
+    "Один из файлов недоступен. Копия не создана.",
+    "Eine Datei ist nicht verfügbar. Es wurde keine Sicherung erstellt."
+  ],
+  "This backup is too large to restore in one pass.": [
+    "Копия слишком большая для восстановления за один раз.",
+    "Die Sicherung ist für einen Durchlauf zu groß."
+  ],
+  "A file has changed. Check the backup and try again.": [
+    "Файл изменился. Проверьте копию и повторите попытку.",
+    "Eine Datei hat sich geändert. Prüfe die Sicherung und versuche es erneut."
+  ],
+  "Backups with files, restore previews, private record links and browser accessibility checks are available. Physical iPhone and iPad testing remains open.": [
+    "Доступны копии с файлами, предпросмотр восстановления и личные ссылки. Проведена проверка доступности в браузере. Тестирование на физических iPhone и iPad ещё предстоит.",
+    "Dateisicherungen, Wiederherstellungsvorschau und private Links sind verfügbar. Die Barrierefreiheit wurde im Browser geprüft. Tests auf echten iPhones und iPads stehen noch aus."
+  ],
+  "I understand this deletion cannot be undone without a backup.": [
+    "Я понимаю, что без резервной копии восстановить удалённые данные невозможно.",
+    "Mir ist bewusst, dass ich die Löschung ohne Sicherung nicht rückgängig machen kann."
+  ],
+  "ChatGPT drafts": [
+    "Черновики ChatGPT",
+    "ChatGPT-Entwürfe"
+  ],
+  "Review each draft, then save the editor to keep your changes.": [
+    "Проверьте черновики и сохраните изменения в редакторе.",
+    "Prüfe die Entwürfe und speichere deine Änderungen im Editor."
+  ],
+  "Replace this text in the editor?": [
+    "Заменить этот текст в редакторе?",
+    "Diesen Text im Editor ersetzen?"
+  ],
+  "Approve an IPA reference for ChatGPT": [
+    "Утвердить образец МФА для ChatGPT",
+    "IPA-Referenz für ChatGPT freigeben"
+  ],
+  "Reference type": [
+    "Тип образца",
+    "Art der Referenz"
+  ],
+  "Approved excerpt or correction": [
+    "Утверждённый фрагмент или исправление",
+    "Freigegebener Auszug oder Korrektur"
+  ],
+  "Only the excerpt, language, type, title, author and source link are shared as a reference.": [
+    "В образец войдут только отрывок, язык, тип, название, автор и ссылка.",
+    "Nur Auszug, Sprache, Art, Titel, Autor und Link werden als Referenz freigegeben."
+  ],
+  "Reference": [
+    "Образец",
+    "Referenz"
+  ],
+  "Dictionary": [
+    "Словарь",
+    "Wörterbuch"
+  ],
+  "Language profile": [
+    "Языковой профиль",
+    "Sprachprofil"
+  ],
+  "Teacher correction": [
+    "Исправление преподавателя",
+    "Lehrerkorrektur"
+  ],
+  "Complete the IPA reference or clear its approval.": [
+    "Заполните образец МФА или снимите отметку.",
+    "IPA-Referenz ergänzen oder Freigabe aufheben."
+  ],
+  "Performances & Films": [
+    "Спектакли и фильмы",
+    "Aufführungen & Filme"
+  ],
+  "Complete staged performances": [
+    "Полные сценические постановки",
+    "Vollständige Bühnenaufnahmen"
+  ],
+  "Opera films & television": [
+    "Фильмы-оперы и телеверсии",
+    "Opernfilme & Fernsehen"
+  ],
+  "Complete audio recordings": [
+    "Полные аудиозаписи",
+    "Vollständige Audioaufnahmen"
+  ],
+  "Selected singer excerpts": [
+    "Избранные выступления певцов",
+    "Ausgewählte Gesangsausschnitte"
+  ],
+  "Free to access": [
+    "Бесплатно",
+    "Kostenlos"
+  ],
+  "Registration required": [
+    "Требуется регистрация",
+    "Registrierung erforderlich"
+  ],
+  "Subscription required": [
+    "По подписке",
+    "Abonnement erforderlich"
+  ],
+  "Rental": [
+    "Аренда",
+    "Leihe"
+  ],
+  "Purchase": [
+    "Покупка",
+    "Kauf"
+  ],
+  "Watch on YouTube": [
+    "Смотреть на YouTube",
+    "Auf YouTube ansehen"
+  ],
+  "Listen on YouTube": [
+    "Слушать на YouTube",
+    "Auf YouTube anhören"
+  ],
+  "Open audio recording": [
+    "Открыть аудиозапись",
+    "Audioaufnahme öffnen"
+  ],
+  "Open provider": [
+    "Открыть у источника",
+    "Beim Anbieter öffnen"
+  ],
+  "Principal cast": [
+    "Основной состав",
+    "Hauptbesetzung"
+  ],
+  "Subtitles": [
+    "Субтитры",
+    "Untertitel"
+  ],
+  "Streaming window ended": [
+    "Срок показа истёк",
+    "Streamingzeitraum abgelaufen"
+  ],
+  "Historical recording": [
+    "Историческая запись",
+    "Historische Aufnahme"
+  ],
+  "Excerpt — not the complete opera": [
+    "Фрагмент, не полная опера",
+    "Ausschnitt, keine vollständige Oper"
+  ],
+  "Streaming until": [
+    "Доступно до",
+    "Verfügbar bis"
+  ],
+  "Direct link": [
+    "Прямая ссылка",
+    "Direkter Link"
+  ],
+  "Recording URL": [
+    "Адрес записи",
+    "Aufnahme-URL"
+  ],
+  "Copy the link and open it in your browser if the button does not work.": [
+    "Если кнопка не срабатывает, скопируй ссылку и открой её в браузере.",
+    "Falls die Schaltfläche nicht funktioniert, kopiere den Link und öffne ihn im Browser."
+  ],
+  "Production source": [
+    "Источник сведений о постановке",
+    "Quelle zur Produktion"
+  ],
+  "Part": [
+    "Часть",
+    "Teil"
+  ],
+  "Editorially checked sources. Playback and availability can vary by country and provider. Card artwork represents the opera, not the recording.": [
+    "Источники проверены редакционно. Доступ зависит от страны и площадки. На карточках обложка оперы, а не кадр из записи.",
+    "Redaktionell geprüfte Quellen. Wiedergabe und Verfügbarkeit hängen von Land und Anbieter ab. Die Karten zeigen das Opernmotiv, kein Standbild der Aufnahme."
+  ],
+  "No verified recordings are listed yet.": [
+    "Проверенных записей пока нет.",
+    "Noch keine geprüften Aufnahmen."
+  ],
+  "Complete concert performances": ["Полные концертные исполнения", "Vollständige Konzertaufführungen"],
+  "Weekly monitor": [
+    "Мониторинг",
+    "Wochenmonitor"
+  ],
+  "Weekly opportunity monitor": [
+    "Еженедельный мониторинг",
+    "Wöchentlicher Ausschreibungsmonitor"
+  ],
+  "European opera calls for basses and young singers. Saved applications stay separate.": [
+    "Оперные возможности в Европе для басов и молодых певцов. Сохранённые заявки хранятся отдельно.",
+    "Opernausschreibungen in Europa für Bässe und junge Stimmen. Gespeicherte Bewerbungen bleiben getrennt."
+  ],
+  "Last source check": [
+    "Последняя проверка источников",
+    "Letzte Quellenprüfung"
+  ],
+  "No fresh check in the last nine days. Verify deadlines at the source.": [
+    "За последние девять дней не было новой проверки. Сверь сроки на сайте организатора.",
+    "Seit neun Tagen gab es keine neue Prüfung. Prüfe Fristen direkt beim Veranstalter."
+  ],
+  "Checked": [
+    "Проверено",
+    "Geprüft"
+  ],
+  "Automatic access blocked": [
+    "Автоматический доступ заблокирован",
+    "Automatischer Zugriff blockiert"
+  ],
+  "Not reachable in last check": [
+    "Недоступен при последней проверке",
+    "Bei der letzten Prüfung nicht erreichbar"
+  ],
+  "No verified open calls in this category.": [
+    "В этой категории нет подтверждённых открытых наборов.",
+    "Keine bestätigten offenen Ausschreibungen in dieser Kategorie."
+  ],
+  "Review and save": [
+    "Проверить и сохранить",
+    "Prüfen und speichern"
+  ],
+  "Catalogue, preparation, recordings, programme timing and exports are available.": [
+    "Готовы каталог, подготовка, записи, хронометраж и экспорт.",
+    "Katalog, Vorbereitung, Aufnahmen, Dauer und Export verfügbar."
+  ],
+  "Open Text & Diction for IPA, translations and source review.": [
+    "В разделе Text & Diction доступны МФА, переводы и проверка источников.",
+    "Text & Diction bietet IPA, Übersetzungen und Quellenprüfung."
+  ],
+  "Sourced works, scenes, roles and study lists are available.": [
+    "Доступны оперы с источниками, сцены, роли и списки для изучения.",
+    "Opern mit Quellen, Szenen, Rollen und Studienlisten sind verfügbar."
+  ],
+  "Character studies, scenes, maps and productions are available.": [
+    "Доступны персонажи, сцены, схемы и постановки.",
+    "Rollenstudien, Szenen, Beziehungsbilder und Inszenierungen sind verfügbar."
+  ],
+  "Applications, programme checks, CVs, events and reminders are available.": [
+    "Доступны заявки, проверка программ, резюме, события и напоминания.",
+    "Bewerbungen, Programmprüfung, Lebensläufe, Termine und Erinnerungen sind verfügbar."
+  ],
+  "Covers use studio artwork or your photos.": [
+    "Для обложек используется галерея студии или твои фотографии.",
+    "Cover verwenden Studiokunst oder eigene Fotos."
+  ],
+  "Mark as a pronunciation reference": [
+    "Отметить как источник по произношению",
+    "Als Aussprachequelle markieren"
+  ],
+  "Save an excerpt or a correction alongside this source.": [
+    "Сохрани отрывок или исправление вместе с источником.",
+    "Speichere einen Auszug oder eine Korrektur zu dieser Quelle."
+  ],
+  "Add the original text to practise. Use one line per phrase.": [
+    "Добавь оригинальный текст для тренировки. По одной фразе на строку.",
+    "Füge den Originaltext zum Üben hinzu. Ein Satz pro Zeile."
+  ],
+  "Pronunciation references": [
+    "Образцы произношения",
+    "Aussprachebeispiele"
+  ],
+  "Pronunciation reference": [
+    "Образец произношения",
+    "Aussprachebeispiel"
+  ],
+  "Open audio file": [
+    "Открыть аудиофайл",
+    "Audiodatei öffnen"
+  ],
+  "Attach an audio file": [
+    "Прикрепить аудиофайл",
+    "Audiodatei anhängen"
+  ],
+  "Choose an audio file up to 50 MB.": [
+    "Выбери аудиофайл до 50 МБ.",
+    "Wähle eine Audiodatei bis 50 MB."
+  ],
+  "Audio file attached.": [
+    "Аудиофайл прикреплён.",
+    "Audiodatei angehängt."
+  ],
+  "Enter a valid HTTPS YouTube link.": [
+    "Вставь корректную HTTPS-ссылку на YouTube.",
+    "Gib einen gültigen HTTPS-Link zu YouTube ein."
+  ],
+  "This link is already attached.": [
+    "Эта ссылка уже прикреплена.",
+    "Dieser Link ist bereits angehängt."
+  ],
+  "YouTube link attached.": [
+    "Ссылка YouTube прикреплена.",
+    "YouTube-Link angehängt."
+  ],
+  "Attach link": [
+    "Прикрепить ссылку",
+    "Link anhängen"
+  ],
+  "Remove link": [
+    "Убрать ссылку",
+    "Link entfernen"
+  ],
+  "YouTube link": [
+    "Ссылка YouTube",
+    "YouTube-Link"
+  ],
+  "Open on YouTube": [
+    "Открыть на YouTube",
+    "Auf YouTube öffnen"
+  ],
+  "Up to 20 YouTube links per piece.": [
+    "До 20 ссылок YouTube на произведение.",
+    "Bis zu 20 YouTube-Links pro Stück."
+  ],
+  "Text layers": [
+    "Слои текста",
+    "Textebenen"
+  ],
+  "Nothing saved in this layer yet.": [
+    "В этом слое пока ничего не сохранено.",
+    "In dieser Ebene ist noch nichts gespeichert."
+  ],
+  "Layers": [
+    "Слои",
+    "Ebenen"
+  ],
+  "Presets": [
+    "Варианты",
+    "Vorgaben"
+  ],
+  "Original only": [
+    "Только оригинал",
+    "Nur Original"
+  ],
+  "Original": [
+    "Оригинал",
+    "Original"
+  ],
+  "All layers": [
+    "Все слои",
+    "Alle Ebenen"
+  ],
+  "Literal translation": [
+    "Дословный перевод",
+    "Wörtliche Übersetzung"
+  ],
+  "Poetic translation": [
+    "Поэтический перевод",
+    "Poetische Übersetzung"
+  ],
+  "Not saved": [
+    "Нет данных",
+    "Nicht gespeichert"
+  ],
+  "Reading settings": [
+    "Настройки чтения",
+    "Leseeinstellungen"
+  ],
+  "Font scale": [
+    "Масштаб текста",
+    "Schriftgröße"
+  ],
+  "Original size": [
+    "Размер оригинала",
+    "Originalgröße"
+  ],
+  "IPA size": [
+    "Размер транскрипции",
+    "IPA-Größe"
+  ],
+  "Translation size": [
+    "Размер перевода",
+    "Übersetzungsgröße"
+  ],
+  "Line spacing": [
+    "Интервал между строками",
+    "Zeilenabstand"
+  ],
+  "Stanza spacing": [
+    "Интервал между строфами",
+    "Strophenabstand"
+  ],
+  "Reading width": [
+    "Ширина текста",
+    "Textbreite"
+  ],
+  "Center text": [
+    "По центру",
+    "Text zentrieren"
+  ],
+  "Line numbers": [
+    "Номера строк",
+    "Zeilennummern"
+  ],
+  "Reset reading settings": [
+    "Сбросить настройки",
+    "Leseeinstellungen zurücksetzen"
+  ],
+  "Rehearsal mode": [
+    "Режим репетиции",
+    "Probenmodus"
+  ],
+  "Exit rehearsal": [
+    "Выйти из репетиции",
+    "Probenmodus verlassen"
+  ],
+  "Rehearsal controls": [
+    "Настройки репетиции",
+    "Probeneinstellungen"
+  ],
+  "Toggle full screen": [
+    "Полноэкранный режим",
+    "Vollbild umschalten"
+  ],
+  "Full screen is unavailable in this browser.": [
+    "В этом браузере нет полноэкранного режима.",
+    "Vollbild ist in diesem Browser nicht verfügbar."
+  ],
+  "Automatic scroll": [
+    "Автопрокрутка",
+    "Automatisch scrollen"
+  ],
+  "Highlight current line": [
+    "Выделить текущую строку",
+    "Aktuelle Zeile hervorheben"
+  ],
+  "Reveal translations for current line": [
+    "Показать переводы текущей строки",
+    "Übersetzungen der aktuellen Zeile anzeigen"
+  ],
+  "Text options": [
+    "Параметры текста",
+    "Textoptionen"
+  ],
+  "Edit text, IPA & translations": [
+    "Изменить текст, IPA и переводы",
+    "Text, IPA und Übersetzungen bearbeiten"
+  ],
+  "Sources & import": [
+    "Источники и импорт",
+    "Quellen und Import"
+  ],
+  "Export text": [
+    "Экспортировать текст",
+    "Text exportieren"
+  ],
+  "Back to text": [
+    "Вернуться к тексту",
+    "Zurück zum Text"
+  ],
+  "Nothing saved in the selected layers": [
+    "В выбранных слоях ничего нет",
+    "In den gewählten Ebenen ist noch nichts gespeichert"
+  ],
+  "No text added": [
+    "Текст пока не добавлен",
+    "Noch kein Text hinzugefügt"
+  ],
+  "Import text": [
+    "Импортировать текст",
+    "Text importieren"
+  ],
+  "Current line": [
+    "Текущая строка",
+    "Aktuelle Zeile"
+  ],
+  "Previous line": [
+    "Предыдущая строка",
+    "Vorherige Zeile"
+  ],
+  "Next line": [
+    "Следующая строка",
+    "Nächste Zeile"
+  ],
+  "reviewed": [
+    "повторено",
+    "wiederholt"
+  ],
+  "due": [
+    "к повторению",
+    "fällig"
+  ],
+  "Pronunciation & references": [
+    "Произношение и материалы",
+    "Aussprache und Referenzen"
+  ],
+  "columns": [
+    "колонки",
+    "Spalten"
+  ],
+  "Edit by line": [
+    "Редактировать построчно",
+    "Zeilenweise bearbeiten"
+  ],
+  "Blank line": [
+    "Пустая строка",
+    "Leerzeile"
+  ],
+  "Show more lines": [
+    "Показать ещё строки",
+    "Weitere Zeilen anzeigen"
+  ],
+  "First word hints": [
+    "Подсказки по первому слову",
+    "Erstes Wort als Hinweis"
+  ],
+  "Stanza recall": [
+    "Вспомнить строфу",
+    "Strophen auswendig"
+  ],
+  "Use the first word to recall the phrase.": [
+    "Вспомни фразу по первому слову.",
+    "Nutze das erste Wort, um dich an die Zeile zu erinnern."
+  ],
+  "Recall one stanza at a time.": [
+    "Вспоминай по одной строфе.",
+    "Rufe jeweils eine Strophe ab."
+  ]
+}

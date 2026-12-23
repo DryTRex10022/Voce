@@ -1,0 +1,230 @@
+.ai-fold,
+.notebook {
+  font: 400 14px/1.6 var(--sans);
+  color: var(--body);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ai-fold {
+  border-block: 1px solid var(--hair);
+  padding: 11px 2px;
+  margin: 12px 0;
+}
+.rep-page > .ai-fold {
+  border: 1px solid var(--surface-edge);
+  padding-inline: var(--surface-pad);
+  margin: 0;
+}
+.ai-fold summary,
+.notebook summary {
+  cursor: pointer;
+  color: var(--gold);
+  font-weight: 500;
+  min-height: 30px;
+  line-height: 30px;
+}
+.ai-fold summary small {
+  margin-left: 10px;
+  font-weight: 400;
+}
+.study-stack,
+.ai-list,
+.study-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 13px;
+  min-width: 0;
+}
+.study-stack {
+  padding: 16px 0;
+  align-items: start;
+}
+.study-stack :is(label, small, p, select, input, textarea, .dict-bar),
+.ai-opt {
+  min-width: 0;
+  max-width: 100%;
+  line-height: 1.55;
+}
+.study-stack label {
+  display: grid;
+  gap: 6px;
+  color: var(--body);
+  font-size: 13px;
+}
+.study-stack input,
+.study-stack select,
+.study-stack textarea {
+  width: 100%;
+  font-size: 14px;
+}
+.study-stack textarea {
+  font-family: var(--phonetics);
+  resize: vertical;
+}
+.study-stack label:has(input[type='checkbox']),
+.ai-opt,
+.notebook label.ai-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  cursor: pointer;
+}
+.study-stack input[type='checkbox'],
+.ai-opt input,
+.notebook input[type='checkbox'] {
+  width: 17px !important;
+  height: 17px;
+  min-height: 0;
+  flex: none;
+  margin: 2px 0;
+  accent-color: var(--gold);
+}
+.ai-opt {
+  font-size: 13px;
+  color: var(--muted);
+}
+.study-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(195px, 100%), 1fr));
+}
+.ai-list {
+  max-height: 242px;
+  overflow: auto;
+  gap: 0;
+  overscroll-behavior: contain;
+}
+.ai-list label {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--hair);
+}
+.ai-list small {
+  margin-left: auto;
+}
+.notebook {
+  border-block: 1px solid var(--hair);
+  padding: 22px 0;
+  margin: 24px 0 12px;
+}
+.notebook > .dict-bar:first-child {
+  justify-content: space-between;
+}
+.notebook h3 {
+  margin: 0;
+  font: 500 27px/1.2 var(--serif);
+  color: var(--ink);
+}
+:is(.study-stack, .notebook) .dict-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px 16px;
+  flex-wrap: wrap;
+}
+:is(.study-stack, .notebook) .dict-bar :is(input:not([type='checkbox']), select) {
+  flex: 1 1 155px;
+}
+:is(.study-stack, .notebook) .inline,
+.study-stack a {
+  min-height: 34px;
+  white-space: normal;
+  text-align: left;
+  color: var(--gold);
+  font-size: 13px;
+}
+.notebook .ai-menu {
+  gap: 4px 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--hair);
+}
+.notebook .ai-menu button {
+  color: var(--muted);
+  border-radius: 0;
+  border-bottom: 1px solid transparent;
+}
+.notebook .ai-menu button:is(:hover, [aria-pressed='true']) {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+.ai-status {
+  font-size: 13px;
+  color: var(--gold);
+  background: rgba(193, 153, 90, 0.06);
+  margin: 10px 0;
+  padding: 10px 14px;
+  border-left: 2px solid var(--dull);
+}
+.ai-status p,
+.study-stack p {
+  margin: 0;
+  color: var(--muted);
+}
+.ai-lines {
+  margin: 14px 0 0;
+}
+.ai-lines article {
+  padding: 12px 4px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+.ai-lines .reading {
+  background: rgba(193, 153, 90, 0.12);
+  box-shadow: -3px 0 var(--gold);
+}
+.ai-lines .original {
+  font: 500 clamp(22px, 2.1vw, 26px) / 1.34 var(--serif);
+  color: var(--ink);
+}
+.ai-lines .phonetic,
+.ai-words span {
+  font:
+    400 15px/1.8 var(--phonetics);
+  color: var(--gold);
+}
+.ai-lines p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+.ai-lines .poetic {
+  color: var(--body);
+  font:
+    italic 17px/1.55 Georgia,
+    serif;
+}
+.ai-words {
+  display: flex;
+  gap: 9px 16px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+.ai-words button {
+  display: grid;
+  align-content: start;
+  text-align: left;
+  max-width: 100%;
+  min-height: 42px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.ai-words button:is(.uncertain, :hover) {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.ai-lines small {
+  display: block;
+}
+@media (max-width: 680px) {
+  :is(.study-stack, .notebook) .inline,
+  .study-stack a {
+    min-height: 42px;
+  }
+  .study-stack :is(input, textarea, select) {
+    font-size: 16px;
+  }
+  .notebook .ai-menu {
+    gap: 1px 14px;
+  }
+  .ai-fold summary small {
+    display: block;
+    margin-left: 0;
+  }
+}

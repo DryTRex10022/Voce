@@ -1,0 +1,149 @@
+/* Shared actions only. Content surfaces retain their own geometry. */
+:root {
+  --control-radius: 999px;
+  --control-height: 44px;
+  --control-icon: 18px;
+  --control-square: 36px;
+  --control-gap: 8px;
+  --control-inset: 4px;
+  --control-track-radius: 26px;
+  --control-row-radius: 14px;
+  --control-speed: 180ms;
+  --control-motion: var(--control-speed) var(--ease);
+  --control-light: #edc79612;
+  --control-track: #15120feb;
+  --control-active: #35281e;
+}
+.shell :is(.btn,button.inline,a.inline,.air,.pill,button.iconbtn,a.iconbtn,button.round,button.avatar) {
+  border-radius: var(--control-radius);
+}
+.shell :is(.btn,.air) {
+  min-height: var(--control-height);
+  gap: var(--control-gap);
+  font-family: var(--sans);
+}
+.shell .btn {padding-inline:clamp(12px,1.35vw,20px)}
+.shell .home .hero-actions .btn {border-radius:var(--control-radius)}
+.shell :is(button.iconbtn,a.iconbtn,button.round) {
+  width:var(--control-square);
+  height:var(--control-square);
+  min-width:var(--control-square);
+  min-height:var(--control-square);
+  padding:0;
+  aspect-ratio:1;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+}
+.shell :is(.btn,.iconbtn,.round) > svg {
+  width:var(--control-icon);
+  height:var(--control-icon);
+  flex-shrink:0;
+}
+.shell .segmented {
+  isolation:isolate;
+  background:var(--control-track);
+  border:0;
+  box-shadow:inset 0 0 0 1px var(--hair);
+  border-radius:var(--control-track-radius);
+  gap:3px;
+  padding:var(--control-inset);
+  max-width:100%;
+}
+.shell .segmented:not(.ch-tabs) {position:relative}
+.shell .segmented > button {
+  position:relative;
+  border-radius:var(--control-radius);
+  min-height:36px;
+  font-family:var(--sans);
+  line-height:var(--leading-ui);
+  border-color:transparent;
+}
+.shell .segmented.ch-tabs > button {padding-inline:12px}
+.shell .segmented.list-tabs > button img {border-radius:50%}
+.shell .segmented::before {
+  content:"";
+  position:absolute;
+  inset:0 auto auto 0;
+  pointer-events:none;
+  width:var(--segment-width,0px);
+  height:var(--segment-height,0px);
+  transform:translate(var(--segment-x,0),var(--segment-y,0));
+  border-radius:var(--control-radius);
+  background:var(--control-active);
+  box-shadow:inset 0 0 0 1px #e5bf9645,0 1px 3px #0004;
+  opacity:0;
+}
+.shell .segmented[data-selected]::before {opacity:1}
+.shell .segmented[data-selected] > button[aria-pressed=true] {
+  background:transparent;
+  box-shadow:none;
+  border-color:transparent;
+  color:var(--gold);
+}
+.shell :is(.btn,.inline,.iconbtn,.round,.air,.segmented > button):focus-visible {
+  outline:2px solid var(--gold);
+  outline-offset:2px;
+}
+.shell .segmented > button:focus-visible {outline-offset:-2px}
+@media (pointer:coarse), (max-width:720px) {
+  :root {--control-square:44px}
+  .shell :is(button.inline,a.inline,.segmented > button) {min-height:var(--control-height)}
+}
+@media (hover:hover) {
+  .shell :is(.btn,.inline,.iconbtn,.round,.air,.segmented > button):not(:disabled):hover {
+    filter:brightness(1.09);
+    box-shadow:inset 0 0 0 100vmax var(--control-light);
+  }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .shell:not([data-reduce=true]) .segmented::before {
+    transition:transform 220ms var(--ease),width 220ms var(--ease),height 220ms var(--ease);
+  }
+  .shell:not([data-reduce=true]) :is(.btn,.inline,.iconbtn,.round,.air,.segmented > button) {
+    transition:scale var(--control-motion),color var(--control-motion),background-color var(--control-motion),
+      filter var(--control-motion),box-shadow var(--control-motion),border-color var(--control-motion);
+  }
+  .shell:not([data-reduce=true]) :is(.btn,.inline,.iconbtn,.round,.air,.segmented > button):not(:disabled):active {
+    scale:.97;
+  }
+}
+@media (forced-colors:active) {
+  .shell .segmented[data-selected] > button[aria-pressed=true] {border:2px solid Highlight}
+}
+
+/* Keep the browser's checkmark, including on iOS and in forced colors. */
+.shell input[type='checkbox'] {
+  -webkit-appearance: auto;
+  appearance: auto;
+  accent-color: var(--gold);
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  flex: none;
+  padding: 0;
+  cursor: pointer;
+}
+.shell input[type='checkbox']:disabled {cursor: not-allowed}
+.shell .rep-page > .ai-fold label:has(input[type='checkbox']) {
+  min-height: 32px;
+  align-items: center;
+}
+@media (pointer:coarse) {
+  .shell .rep-page > .ai-fold label:has(input[type='checkbox']) {min-height:44px}
+}
+
+/* Short actions use one silhouette. Rows that contain data are not action pills. */
+@media screen {
+  .shell :where(button:not(.pkey)) { border-radius: var(--control-radius); }
+  .shell :is(.cr-tabs, .pwm-segment, .piece-text-layers) { border-radius: var(--control-track-radius); }
+  .shell :is(.swap, .voice-tabs, .dict-tabs, .cr-tabs, .ac-switch, .pwm-segment,
+    .score-mobile-switch, .piece-text-layers, .piece-reading-actions) > button,
+  .shell .workspace-reading-toolbar > button,
+  .shell .workspace-reading-menu > summary,
+  #studio-nav :is(.brand, .fold, .user) {
+    border-radius: var(--control-radius);
+  }
+  .shell :is(.query-results > button, .dict-picker > button, .cr-row, .pwn-list > li > button),
+  .shell .workspace-reading-menu button { border-radius: var(--control-row-radius); }
+}

@@ -1,0 +1,444 @@
+dialog:has(.panel:not([hidden]) .dict-studio) {
+  width: min(920px, calc(100% - 32px));
+}
+.dict-studio {
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+.dict-studio h3,
+.dict-bar h3 {
+  margin: 0;
+}
+.dict-title,
+.dict-bar,
+.dict-nav,
+.dict-tabs button,
+.dict-layers,
+.dict-record {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dict-title {
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.dict-title img {
+  width: 64px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px #0003;
+}
+.dict-title .modal-head {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+.dict-title .modal-head h2 {
+  margin-top: 5px;
+}
+.dict-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-bottom: 1px solid var(--border);
+}
+.dict-tabs button {
+  justify-content: center;
+  min-height: 44px;
+  color: var(--muted);
+  gap: 8px;
+  padding: 8px 2px;
+  border-bottom: 2px solid transparent;
+}
+.dict-tabs button[aria-pressed='true'] {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+.dict-tabs button:hover,
+.dict-layers button:hover {
+  color: var(--ink);
+}
+.dict-bar,
+.dict-record {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 15px 0;
+  gap: 8px;
+}
+.dict-bar > .select,
+.dict-record > .select {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 65%;
+}
+.dict-bar select,
+.dict-record select {
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+.dict-bar .btn {
+  min-height: 39px;
+  padding: 0 14px;
+}
+.dict-bar .inline,
+.diction-section .inline {
+  white-space: normal;
+  text-align: left;
+}
+.dict-bar .inline[aria-pressed='false'] {
+  color: var(--muted);
+}
+.dict-nav {
+  gap: 6px;
+  flex-shrink: 0;
+}
+.dict-layers {
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 15px;
+}
+.dict-layers button {
+  color: var(--muted);
+  font-size: 0.84rem;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  min-height: 35px;
+}
+.dict-layers button[aria-pressed='true'],
+.dict-bar .btn[aria-pressed='true'],
+.dict-order button[aria-pressed='true'] {
+  color: var(--gold);
+  background: #d8b57612;
+  border-color: #d8b57663;
+  opacity: 1;
+}
+.dict-grid {
+  display: grid;
+  background: #05050526;
+  border: 1px solid var(--hair);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.dict-row {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: subgrid;
+  border-top: 1px solid var(--hair);
+}
+.dict-row:hover {
+  background: #dec38707;
+}
+.dict-cell,
+.dict-label {
+  padding: 14px;
+  min-width: 0;
+}
+.dict-label,
+.dict-cell small {
+  color: var(--faint);
+  font-size: 0.78rem;
+}
+.dict-label {
+  padding-block: 10px;
+  background: #ffffff03;
+}
+.dict-cell + .dict-cell {
+  border-left: 1px solid var(--hair);
+}
+.dict-cell small {
+  display: none;
+}
+.dict-cell p {
+  margin: 0;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+.dict-cell.lyrics p {
+  font: 1.32rem/1.26 var(--serif);
+  color: var(--ink);
+}
+.dict-cell.literary {
+  font-style: italic;
+}
+.dict-cell.literal {
+  color: var(--muted);
+}
+.dict-studio .phonetic,
+.dict-warn {
+  color: var(--gold);
+}
+.dict-row > h3,
+.dict-row > small {
+  grid-column: 1/-1;
+  padding: 12px 14px 0;
+}
+.dict-row > small {
+  font-style: italic;
+}
+.dict-fold {
+  border-top: 1px solid var(--hair);
+  padding: 14px 0 0;
+  margin-top: 12px;
+}
+.dict-fold summary {
+  cursor: pointer;
+  color: var(--gold);
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+.dict-fold[open] summary {
+  margin-bottom: 10px;
+}
+.dict-fold h3,
+.dict-fold .field,
+.dict-version {
+  margin-top: 14px;
+}
+.dict-fold p,
+.dict-version p {
+  overflow-wrap: anywhere;
+}
+.dict-fold .field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.dict-version summary {
+  color: var(--body);
+}
+.diction-fields .dict-bar,
+.diction-fields .dict-fold {
+  margin: 0;
+}
+.dict-bar.docs,
+.dict-bar.playback {
+  justify-content: flex-start;
+  gap: 10px 14px;
+}
+.dict-stage {
+  margin: 14px 0;
+  padding: clamp(18px, 4vw, 36px);
+  background: radial-gradient(ellipse at top, #ab773c0e, transparent 90%), var(--input);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+.dict-stage.sounding {
+  border-color: var(--gold);
+}
+.dict-stage.sounding .dict-line {
+  color: var(--gold);
+}
+.dict-stage > small {
+  display: block;
+  margin-bottom: 14px;
+}
+.dict-stage .dict-line {
+  font: clamp(1.6rem, 3vw, 2.1rem) / 1.32 var(--serif);
+  margin: 14px 0;
+  white-space: pre-wrap;
+}
+.dict-line button {
+  font: inherit;
+  color: inherit;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.dict-line button:hover {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.dict-stage .phonetic {
+  font-size: 1.06rem;
+  margin: 10px 0;
+}
+.dict-stage textarea {
+  display: block;
+  width: 100%;
+  max-width: 580px;
+  margin: 18px auto 0;
+  background: #ffffff05;
+}
+.dict-answer,
+.dict-takes {
+  border-top: 1px solid var(--hair);
+  margin-top: 22px;
+  padding-top: 18px;
+}
+.dict-voice .dict-bar {
+  justify-content: flex-start;
+}
+.dict-voice .select:first-of-type {
+  flex: 1;
+}
+.dict-record audio {
+  width: 100%;
+  height: 44px;
+}
+.dict-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 10px;
+}
+.dict-options .select {
+  min-width: 0;
+}
+.dict-order {
+  display: grid;
+  gap: 8px;
+}
+.dict-order button {
+  text-align: left;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+.dict-order b {
+  display: inline-block;
+  width: 2em;
+  color: var(--gold);
+}
+.dict-bar.grades {
+  margin: 0;
+}
+.dict-log {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--hair);
+}
+.dict-log p {
+  font: 1.3rem var(--serif);
+  margin: 4px 0;
+}
+@media (max-width: 740px) {
+  .dict-grid,
+  .dict-row {
+    display: block;
+  }
+  .dict-label {
+    display: none;
+  }
+  .dict-cell {
+    padding: 0 15px 9px;
+  }
+  .dict-cell + .dict-cell {
+    border: none;
+  }
+  .dict-cell small {
+    display: block;
+    font-size: 0.73rem;
+  }
+  .dict-row {
+    padding: 12px 0 4px;
+  }
+  .dict-row > small,
+  .dict-row > h3 {
+    display: block;
+    padding: 0 15px 7px;
+  }
+}
+@media (max-width: 540px) {
+  dialog:has(.panel:not([hidden]) .dict-studio) {
+    width: calc(100% - 16px);
+  }
+  .dict-title {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .dict-title img {
+    width: 46px;
+  }
+  .dict-tabs button {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.8rem;
+  }
+  .dict-title .modal-head h2 {
+    font-size: 1.65rem;
+  }
+  .dict-title .eyebrow {
+    letter-spacing: 0.08em;
+    font-size: 0.63rem;
+  }
+  .dict-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dict-options .select:first-child {
+    grid-column: 1/-1;
+  }
+  .dict-options select {
+    padding-left: 9px;
+    font-size: 0.85rem;
+  }
+  .dict-bar > .select {
+    max-width: 100%;
+  }
+  .dict-bar:has(.dict-nav) > .select {
+    width: 100%;
+  }
+  .dict-bar.playback .btn,
+  .grades .btn {
+    flex: auto;
+  }
+  .dict-bar .btn {
+    padding: 0 10px;
+  }
+  .dict-layers button {
+    padding: 6px 9px;
+  }
+  .dict-bar.grades {
+    width: 100%;
+  }
+  .dict-stage {
+    padding: 16px 10px;
+  }
+  .dict-nav {
+    gap: 4px;
+  }
+}
+.dict-draft {
+  padding: 10px 14px;
+  background: #d8b57609;
+  border: 1px solid var(--hair);
+  border-radius: 8px;
+}
+.dict-draft small {
+  display: block;
+}
+.dict-draft textarea {
+  margin-top: 12px;
+}
+.dict-picker button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  text-align: left;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--hair);
+  overflow-wrap: anywhere;
+}
+.dict-picker button img {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+.dict-picker small {
+  display: block;
+  color: var(--muted);
+  margin-top: 5px;
+}
+.dict-picker button:hover,
+.dict-picker button > span:last-child {
+  color: var(--gold);
+}
+.dict-picker button > span:last-child {
+  font-size: 0.8rem;
+  max-width: 31%;
+  text-align: right;
+}

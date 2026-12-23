@@ -1,0 +1,473 @@
+.opera-lab,
+.opera-detail,
+.opera-lists {
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+.op-flex,
+.op-list-title,
+.op-list-item,
+.op-summary,
+.op-search label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.op-flex {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.opera-lab > .op-flex:first-child {
+  margin-bottom: 20px;
+}
+.opera-lab .swap button {
+  min-height: 36px;
+}
+.op-search,
+.op-filters,
+.op-linker,
+.op-reference,
+.op-edit {
+  display: grid;
+  gap: 10px;
+  align-items: center;
+}
+.op-search {
+  grid-template-columns: minmax(0, 1fr) minmax(155px, 21%) auto;
+}
+.op-search label {
+  position: relative;
+}
+.op-search label svg {
+  position: absolute;
+  left: 14px;
+  color: var(--muted);
+}
+.op-search input {
+  padding-left: 42px;
+}
+.op-filters {
+  margin-top: 10px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.op-count {
+  min-height: 52px;
+  color: var(--muted);
+}
+.opera-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.opera-card {
+  background: var(--surface);
+  position: relative;
+  border-radius: 13px;
+  border: 1px solid var(--hair);
+  transition: border-color 0.2s;
+  overflow: hidden;
+}
+.opera-card:hover,
+.opera-card:focus-within {
+  border-color: var(--dull);
+}
+.opera-card a {
+  display: block;
+  color: var(--ink);
+  height: 100%;
+  text-decoration: none;
+}
+.opera-card a:focus-visible {
+  outline-offset: -3px;
+}
+.op-poster {
+  aspect-ratio: 1.85;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.opera-art {
+  display: block;
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  flex-shrink: 0;
+  border-radius: 8px;
+  width: 50px;
+}
+.opera-art > span {
+  display: block;
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  transition: transform 0.35s ease;
+}
+.op-poster .opera-art {
+  width: 100%;
+  border-radius: 0;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.opera-card a:hover .opera-art > span {
+  transform: scale(1.035);
+}
+.op-poster:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #100d0b32, transparent 60%, #0a08072c);
+}
+.op-year,
+.opera-card .opera-mark {
+  position: absolute;
+  top: 12px;
+  z-index: 1;
+  background: #0d0a09b8;
+  color: #fff4e2;
+  backdrop-filter: blur(8px);
+  border: 1px solid #fff2;
+}
+.op-year {
+  left: 12px;
+  border-radius: 6px;
+  padding: 3px 9px;
+  font-size: 0.76rem;
+  letter-spacing: 0.045em;
+}
+.opera-card .opera-mark {
+  right: 12px;
+  border-radius: 50%;
+}
+.opera-mark[aria-pressed='true'],
+.opera-mark:hover {
+  color: var(--gold);
+}
+.op-info {
+  padding: 15px 17px 18px;
+}
+.op-info h2 {
+  font-size: clamp(1.5rem, 2.1vw, 2rem);
+  line-height: 1.12;
+  margin: 0 0 5px;
+}
+.op-info small,
+.op-list-item small,
+.op-meta small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+.op-info p {
+  margin: 9px 0 0;
+  font-size: 0.86rem;
+  color: var(--gold);
+}
+.opera-lists > .inline,
+.opera-detail > .inline {
+  margin-top: 14px;
+}
+.op-list-tools,
+.op-linker,
+.op-list-title,
+.op-edit,
+.op-reference {
+  margin: 16px 0;
+}
+.op-list-tools .select {
+  flex: 1;
+  min-width: 0;
+}
+.op-list-item {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--hair);
+  width: 100%;
+  text-align: left;
+  color: var(--body);
+}
+.op-list-item .grow {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.op-list-item a,
+.opera-detail a {
+  text-decoration: none;
+  color: var(--body);
+}
+.op-list-item[aria-pressed='true'],
+.op-list-item .grow:hover,
+a.op-list-item:hover {
+  color: var(--gold);
+}
+dialog:has(.panel:not([hidden]) .opera-detail) {
+  width: min(750px, calc(100% - 32px));
+}
+.opera-detail .modal-head {
+  margin-bottom: 20px;
+}
+.op-summary {
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.op-summary .opera-art {
+  width: clamp(95px, 17vw, 144px);
+  border-radius: 12px;
+}
+.op-summary > div {
+  flex: 1;
+  min-width: 0;
+}
+.op-summary h3,
+.opera-detail .op-summary p {
+  margin: 0 0 4px;
+}
+.op-summary h3 {
+  font: italic 1.65rem/1.1 var(--serif);
+  color: var(--gold);
+}
+.op-summary p {
+  font-size: 1.05rem;
+}
+.opera-detail p {
+  line-height: 1.65;
+  white-space: pre-line;
+}
+.op-actions {
+  justify-content: flex-start;
+  gap: 4px 20px;
+  margin-top: 8px;
+}
+.op-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+.op-tabs button {
+  text-align: center;
+  font-size: 0.94rem;
+  color: var(--muted);
+  min-height: 44px;
+  padding: 5px;
+  border: 1px solid transparent;
+  border-radius: var(--control-radius);
+}
+.op-tabs button[aria-pressed='true'] {
+  color: var(--gold);
+  background: var(--control-active);
+  border-color: var(--surface-edge);
+}
+.op-tabs button:hover { color: var(--ink); }
+.op-meta,
+.op-edit {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+.op-meta {
+  font-size: 0.93rem;
+  background: #0002;
+  border: 1px solid var(--hair);
+  border-radius: 10px;
+  padding: 16px;
+}
+.op-meta small:first-child {
+  color: var(--gold);
+  margin-bottom: 3px;
+}
+.op-meta small:last-child {
+  font-size: 0.78rem;
+}
+.opera-detail h3:not(.op-summary h3) {
+  font-size: 1.52rem;
+  margin: 20px 0 8px;
+}
+.op-acts details {
+  border-bottom: 1px solid var(--hair);
+}
+.op-acts summary {
+  cursor: pointer;
+  padding: 12px 0;
+  color: var(--gold);
+  font-size: 0.95rem;
+}
+.op-acts p {
+  margin: 0 0 16px;
+}
+.op-linker {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+}
+.op-reference {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px;
+}
+.op-reference button {
+  grid-column: 2;
+  grid-row: 1/3;
+}
+.op-edit .wide {
+  grid-column: 1/-1;
+}
+.op-backlink {
+  max-width: 100%;
+  white-space: normal;
+  text-align: left;
+  overflow-wrap: anywhere;
+  margin-top: 10px;
+}
+.op-backlink svg {
+  flex-shrink: 0;
+}
+@media (min-width: 1560px) {
+  .opera-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 1040px) {
+  .opera-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .op-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .opera-lab > .op-flex:first-child {
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .opera-lab .swap {
+    flex: 1;
+  }
+  .opera-lab .swap button {
+    padding: 7px;
+    flex: auto;
+    line-height: 1.2;
+  }
+  .op-search {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .op-search label {
+    grid-column: 1/-1;
+  }
+  .op-linker {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .op-linker > :first-child {
+    grid-column: 1/-1;
+  }
+  .opera-grid {
+    gap: 10px;
+  }
+  .op-poster {
+    aspect-ratio: 1.1;
+  }
+  .op-info {
+    padding: 10px;
+  }
+  .op-info h2 {
+    font-size: 1.32rem;
+  }
+  .op-info small {
+    font-size: 0.76rem;
+  }
+  .op-year,
+  .opera-card .opera-mark {
+    top: 7px;
+  }
+  .op-year {
+    left: 7px;
+    padding: 2px 6px;
+    max-width: 60%;
+    font-size: 0.7rem;
+  }
+  .opera-card .opera-mark {
+    right: 7px;
+  }
+  .opera-card {
+    border-radius: 10px;
+  }
+  .op-tabs button {
+    font-size: 0.81rem;
+    padding-inline: 1px;
+  }
+  .op-summary {
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .op-summary .opera-art {
+    width: 28%;
+  }
+  .op-summary h3 {
+    font-size: 1.38rem;
+  }
+  .op-summary p {
+    font-size: 0.93rem;
+  }
+  .op-actions {
+    gap: 4px 10px;
+  }
+  .op-actions .inline {
+    font-size: 0.81rem;
+    white-space: normal;
+  }
+  .op-meta,
+  .op-edit {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .opera-detail .inline {
+    white-space: normal;
+    text-align: left;
+  }
+  dialog:has(.panel:not([hidden]) .opera-detail) {
+    width: calc(100% - 16px);
+  }
+  .op-list-title {
+    flex-wrap: wrap;
+  }
+  .op-list-title input {
+    flex: 1;
+    min-width: 130px;
+  }
+}
+@media (max-width: 460px) {
+  .opera-lab > .op-flex:first-child > .btn {
+    width: 100%;
+    min-height: 39px;
+  }
+  .opera-lab .swap button {
+    min-height: 40px;
+  }
+  .op-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Tenebris editorial record cards reuse the current site tokens. */
+.opera-performance-group { margin: 1.4rem 0 2rem; }
+.opera-performance-group > h4 { margin: 0 0 .65rem; font: 600 1.36rem/1.2 var(--serif); }
+.opera-performance-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 19rem),1fr)); gap: .85rem; }
+.opera-performance-card { min-width: 0; border: 1px solid var(--border); border-radius: 1.25rem; overflow: hidden; background: var(--surface, transparent); }
+.opera-performance-art { position: relative; aspect-ratio: 16 / 7; overflow: hidden; }
+.opera-performance-art img { width: 100%; height: 100%; object-fit: cover; object-position: center 38%; }
+.opera-performance-art svg { position: absolute; bottom: .7rem; left: .8rem; color: white; filter: drop-shadow(0 1px 5px black); }
+.opera-performance-body { padding: .9rem 1rem 1.05rem; }
+.opera-performance-body h4 { margin: .4rem 0 .25rem; font: 600 1.32rem/1.2 var(--serif); overflow-wrap: anywhere; }
+.opera-performance-labels,.opera-performance-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+.opera-performance-labels span { border: 1px solid var(--border); padding: .2rem .55rem; border-radius: 99rem; font-size: .79rem; }
+.opera-performance-source,.opera-performance-note { font-size: .88rem; color: var(--muted); margin: .3rem 0 .7rem; }
+.opera-performance-details { display: grid; gap: .38rem; margin: .7rem 0 1rem; font-size: .89rem; }
+.opera-performance-details div { display: grid; grid-template-columns: minmax(5.5rem, 33%) minmax(0, 1fr); gap: .35rem; }
+.opera-performance-details dt { color: var(--muted); }
+.opera-performance-details dd { margin: 0; overflow-wrap: anywhere; }
+.opera-performance-actions :is(a,button) { justify-content: center; min-height: 44px; max-width: 100%; white-space: normal; text-align: center; }
+.opera-performance-evidence { display: inline-block; margin-top: .65rem; color: var(--gold); text-decoration: underline; }
+
+.opera-performance-direct { margin-top: .6rem; font-size: .88rem; }
+.opera-performance-direct summary { width: fit-content; min-height: 44px; align-content: center; cursor: pointer; color: var(--gold); }
+.opera-performance-direct p { color: var(--muted); margin: 0 0 .45rem; }
+.opera-performance-direct label { display: grid; min-width: 0; gap: .3rem; margin-bottom: .6rem; }
+.opera-performance-direct input { width: 100%; min-width: 0; min-height: 44px; font-size: 1rem; }

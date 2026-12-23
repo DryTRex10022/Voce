@@ -1,0 +1,104 @@
+{
+  "version": "1.0-draft",
+  "status": "pending_owner_approval",
+  "purpose": "Classical sung diction; reference-constrained transcription, not a complete phonetic engine",
+  "strict_mode": true,
+  "output": {
+    "preserve_original_lines": true,
+    "ipa_brackets": true,
+    "show_source_per_segment": true,
+    "allow_manual_edit": true,
+    "preserve_original_source_ipa": true
+  },
+  "verification_labels": [
+    "exact_reference_match",
+    "dictionary_verified",
+    "rule_derived",
+    "manual_approved",
+    "needs_review"
+  ],
+  "missing_evidence": "Return null IPA for unresolved segments, with reason and alternatives only if supported by an approved source. Never label inferred output dictionary_verified.",
+  "context": {
+    "required_when_relevant": [
+      "neighboring_words",
+      "word_stress",
+      "morphology",
+      "score_syllables",
+      "phrase_breaks"
+    ],
+    "corrections": "Store approved correction with word, context, source, profile version and date; do not generalize a contextual correction automatically."
+  },
+  "normalization": {
+    "encoding": "UTF-8",
+    "unicode": "NFC",
+    "legacy_pdf_glyphs": "Reject private-use characters in imported IPA until visually checked and mapped to standard Unicode. Keep original source separately."
+  },
+  "language": "Italian",
+  "sources": [
+    {
+      "id": "it_chart",
+      "file": "Italian-Charts (1).pdf",
+      "pages": "1–4",
+      "role": "primary reference"
+    }
+  ],
+  "priority": {
+    "lexical": "approved chart example or rule; otherwise needs_review",
+    "conflict": "flag inconsistent examples; no outside fallback without approval"
+  },
+  "format": {
+    "syllable_separator": ".",
+    "primary_stress": "ˈ",
+    "length": "ː",
+    "r_intervocalic": "ɾ",
+    "r_other": "r"
+  },
+  "rules": [
+    [
+      "it_chart",
+      1,
+      "Distinguish e/ɛ and o/ɔ; lexical stress and vowel quality must be established, not guessed from spelling alone."
+    ],
+    [
+      "it_chart",
+      1,
+      "Use contextual c/g values and geminates; preserve palatal [ʎ] and [ɲ] and their chart-defined doubling."
+    ],
+    [
+      "it_chart",
+      2,
+      "Distinguish syllabic i and glide [j], including silent orthographic i in applicable consonant spellings."
+    ],
+    [
+      "it_chart",
+      2,
+      "Use tap [ɾ] between vowels, including initial r after a vowel, and trill [r] in other contexts per chart; preserve rr doubling."
+    ],
+    [
+      "it_chart",
+      2,
+      "In sung mode use chart's intervocalic s voicing rule, while checking morphological exceptions."
+    ],
+    [
+      "it_chart",
+      3,
+      "Distinguish sc values and doubling across word boundaries; z voicing and doubling require lexical/contextual evidence."
+    ],
+    [
+      "it_chart",
+      4,
+      "Mark lexical stress in polysyllables; separate internal syllables with dots."
+    ],
+    [
+      "it_chart",
+      4,
+      "Use relative vowel length for supported stressed single-vowel or diphthong contexts; no length mark before doubled consonants. Review apocopated forms and affricates according to source."
+    ]
+  ],
+  "review_queue": [
+    "Full lexical rules for stressed open/closed e and o are not present.",
+    "The chart's length guidance for monosyllables conflicts with mai example; do not silently resolve.",
+    "Some example spellings and transcriptions conflict (e.g. babbo and un zero); review before storing.",
+    "Full raddoppiamento fonosintattico trigger list and a complete approved Italian song are not supplied."
+  ]
+}

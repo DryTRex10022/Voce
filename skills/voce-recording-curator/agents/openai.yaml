@@ -1,0 +1,14 @@
+interface:
+  display_name: VOCE Recording Curator
+  short_description: Verify opera recordings and source metadata
+  default_prompt: Use $voce-recording-curator. Verify these opera recordings and prepare
+    VOCE catalogue metadata.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

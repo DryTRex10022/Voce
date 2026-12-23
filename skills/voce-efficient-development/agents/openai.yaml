@@ -1,0 +1,13 @@
+interface:
+  display_name: VOCE Efficient Development
+  short_description: Token-efficient VOCE development and verification
+  default_prompt: Use $voce-efficient-development for this VOCE task.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

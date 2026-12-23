@@ -1,0 +1,15 @@
+interface:
+  display_name: review animations
+  short_description: 'Use only when explicitly requested. Reviews animation and motion
+    code against a high craft bar derived from Emil
+
+    Kowalski''s design engineering philosophy. Default to flagging; approval is earned.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

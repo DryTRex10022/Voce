@@ -1,0 +1,117 @@
+:root {
+  --bg:#090909;
+  --side:#0b0a0a;
+  --surface:#161413;
+  --border:#352f2b;
+  --gold:#dab693;
+  --goldfill:#c89e79;
+  --ink:#f2e7dc;
+  --body:#dfd3ca;
+  --bronze:#bf997a;
+}
+.shell .home .backdrop {
+  inset:0;
+  background:#080808 url(/tenebris/studio.webp) center right/cover no-repeat;
+}
+.shell .home .backdrop:after {
+  background:linear-gradient(0deg,var(--bg),transparent 16%),linear-gradient(90deg,#090909a6,transparent 65%);
+}
+.home .wrap {padding-block:clamp(50px,5vw,92px) clamp(36px,4vw,70px)}
+.home .date,.home .hero-actions .btn,.ten-cards small {
+  font:var(--weight-book) var(--size-label)/var(--leading-body) var(--sans);
+  text-transform:uppercase;
+  letter-spacing:.16em;
+}
+.home .date {color:#dfc5ae;letter-spacing:.25em}
+.shell .home h1 {
+  font:400 var(--size-overview)/.86 var(--serif);
+  color:#e7d8cc;
+  letter-spacing:-.025em;
+  margin:24px 0 0;
+}
+.home h1 em {color:var(--bronze)}
+.home .hero-actions {margin-top:32px}
+.home .hero-actions .btn {border-radius:4px;letter-spacing:.1em;min-height:44px}
+.home .btn.gold {background:linear-gradient(120deg,#b48c69,#dbbb99,#b28c6e);color:#160f0a}
+.home .motto {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ten-cards {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(9px,1vw,20px);
+  margin-bottom:36px;
+}
+.ten-cards button {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  border:1px solid #b8977738;
+  border-radius:9px;
+  min-height:clamp(200px,18.6vw,340px);
+  padding:var(--surface-pad-editorial);
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:flex-end;
+  text-align:left;
+  color:var(--ink);
+  background:#100e0d;
+  font:400 clamp(23px,2.52vw,50px)/1.1 var(--serif);
+}
+.ten-cards img,.ten-cards button:before {
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;
+  transition:transform .6s;
+}
+.ten-cards button:before {
+  content:'';z-index:-1;
+  background:linear-gradient(0deg,#0b0a0afa 4%,#0b0909db 30%,#100c0922 85%);
+}
+.ten-cards small {font-size:clamp(.6875rem,.75vw,.875rem);color:#dfcbb8;margin-top:8px;letter-spacing:.12em}
+.ten-cards b {font:400 22px/1 var(--serif);color:var(--bronze);margin-top:8px}
+.ten-cards button:hover {border-color:var(--bronze)}
+
+.immersive .opera-copy p {max-width:420px;line-height:1.18}
+.immersive .opera-copy strong {font-size:clamp(13px,1.45vw,22px);color:#eadccc}
+.immersive .opera-facts span+span:before {content:'|';color:#b997795c}
+.immersive .op-tabs {margin-bottom:20px}
+.immersive .ten-cards button {min-height:clamp(146px,12.5vw,220px);font-size:clamp(20px,1.7vw,32px);border-radius:4px}
+.immersive .ten-cards small {font:400 .78rem/1.3 var(--sans);text-transform:none;letter-spacing:0;margin:4px 10px 0 0}
+.immersive .ten-cards b {position:absolute;right:9px;bottom:15px}
+@media(min-width:1000px){
+  .shell:not(.compact-rail) .aside-head {position:relative;justify-content:center;padding:36px 0 20px}
+  .aside-head .fold {position:absolute;right:6px;top:8px}
+  .aside-head .brand {flex-direction:column;letter-spacing:.24em;color:var(--bronze)}
+  .aside-head .brand img {width:54px}
+  .shell:not(.compact-rail) aside nav a {font:var(--weight-book) var(--size-nav)/var(--leading-ui) var(--sans);letter-spacing:var(--tracking-nav);text-transform:uppercase;gap:10px}
+  aside nav a.active {border-radius:0;border-left:2px solid var(--bronze);background:linear-gradient(90deg,#351b18aa,transparent)}
+}
+@media(max-width:980px){
+  .ten-cards {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shell .home .backdrop {background-position:66% center}
+  .shell .home .backdrop:after {background:linear-gradient(0deg,var(--bg),transparent 28%),linear-gradient(90deg,#080808ea,transparent 90%)}
+}
+@media(max-width:600px){
+  .home .wrap {padding-block:90px 28px}
+  .shell .home h1 {font-size:clamp(44px,12vw,60px)}
+  .shell .home .backdrop {background-size:145% auto;background-position:right top}
+  .shell .home .backdrop:after {background:linear-gradient(0deg,var(--bg) 26%,transparent 80%),linear-gradient(90deg,#080808a6,transparent)}
+  .home .date {font-size:10px;letter-spacing:.13em}
+  .shell .home .hero-actions .btn {padding:8px;letter-spacing:.04em}
+  .ten-cards button {min-height:178px;padding:12px}
+  .ten-cards small {letter-spacing:.07em}
+}
+@media(prefers-reduced-motion:reduce){.ten-cards img{transition:none}}
+@media(min-width:981px){
+  dialog:has(.panel:not([hidden]) .opera-detail.immersive) {
+    width:min(1440px,100vw);
+    max-width:100vw;
+    max-height:100dvh;
+    border:0;
+    border-radius:0;
+  }
+  .opera-detail.immersive {--edge:4vw}
+  .immersive .opera-world {min-height:min(35vw,550px);padding-block:54px 60px}
+  .immersive .opera-copy p {font-size:clamp(18px,1.48vw,22px);margin-top:12px}
+  .immersive .opera-name {margin-bottom:6px}
+  .immersive .op-tabs {margin-block:4px 16px}
+  .immersive .ten-cards button {min-height:clamp(136px,11.8vw,210px)}
+}

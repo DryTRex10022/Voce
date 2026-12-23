@@ -1,0 +1,85 @@
+{
+  "manifest": {
+    "version": 1,
+    "opera": "tosca",
+    "edition": "demo-study",
+    "demo": true
+  },
+  "metadata": {
+    "title": "Demonstration only · A rehearsal",
+    "language": "Italian",
+    "aliases": [
+      "Репетиция"
+    ]
+  },
+  "sources": {
+    "source": "VOCE original demonstration dialogue. Not from Tosca.",
+    "rights": "Demo only. Do not publish.",
+    "exportable": true
+  },
+  "roles": [
+    "A",
+    "B"
+  ],
+  "analysis": "Demonstration of call and response.",
+  "libretto": [
+    {
+      "id": "l0",
+      "act": "I",
+      "scene": "1",
+      "number": "Study",
+      "speaker": "A",
+      "words": [
+        {
+          "text": "Luna"
+        }
+      ]
+    },
+    {
+      "id": "l1",
+      "act": "I",
+      "scene": "1",
+      "number": "Study",
+      "speaker": "B",
+      "words": [
+        {
+          "text": "Notte"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "act": "I",
+      "scene": "1",
+      "number": "Study",
+      "speaker": "A",
+      "words": [
+        {
+          "text": "Luna"
+        }
+      ],
+      "repeatOf": "l0"
+    }
+  ],
+  "translations": [
+    {
+      "line": "l0",
+      "lang": "en",
+      "literal": "Moon",
+      "literary": "The moon"
+    },
+    {
+      "line": "l0",
+      "lang": "ru",
+      "literal": "Луна",
+      "literary": "Луна"
+    }
+  ],
+  "ipa": [
+    {
+      "line": "l0",
+      "word": 0,
+      "ipa": "ˈluna"
+    }
+  ]
+}

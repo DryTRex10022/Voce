@@ -1,0 +1,15 @@
+interface:
+  display_name: ponytail
+  short_description: 'Use on VOCE coding, bug fixes, refactors, reviews or dependency
+    decisions and explicit
+
+    Ponytail requests. Prefer the smallest complete maintainable change.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

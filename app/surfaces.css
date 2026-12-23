@@ -1,0 +1,79 @@
+/* Tenebris surfaces. Controls retain their own pill and circle geometry. */
+:root {
+  --radius-editorial: clamp(28px, 2.5vw, 34px);
+  --radius-panel: 24px;
+  --radius-collection: 22px;
+  --radius-cover: 16px;
+  --radius-field: 14px;
+  --radius-popover: 20px;
+  --radius-dialog: 32px;
+  --surface-edge: #caa17c30;
+  --surface-edge-hover: #dab69366;
+  --surface-rest: 0 3px 12px #00000014;
+  --surface-lift: 0 6px 18px #00000024;
+  --surface-modal: 0 14px 42px #0004;
+  --surface-pad: var(--padding);
+  --surface-pad-editorial: clamp(14px,1.55vw,30px);
+  --surface-pad-collection: clamp(14px,1.25vw,20px);
+  --surface-pad-dialog: 30px;
+  --surface-motion: 220ms var(--ease);
+  --surface-zoom: 1.035;
+}
+@media (max-width:720px) {
+  :root {--surface-pad-dialog:21px 16px}
+}
+@media screen {
+  .shell :is(.card,.notebook,.ai-fold,.dict-fold,.cr-fold,.yb-fold,.dict-stage,
+    .dict-draft,.dict-grid,.facet-grid,.export-options,.ch-map,.ch-beat,.ac-unit,
+    .vault-actions section,.vault-review details,.op-meta,.op-reference,.opera-performance-card,
+    .yb-tile,.yb-unlock,.cr-monitor-list li,.cr-preview,.pwn-editor,.pwm-player,.pwm-inline-form,.pwm-log-body) {
+    border-radius:var(--radius-panel);
+    border-color:var(--surface-edge);
+    box-shadow:var(--surface-rest);
+  }
+  .shell :is(.ten-cards button,.yb-cover,.yb-chapter,.v-feature,.ac-resume) {
+    border-radius:var(--radius-editorial);
+    border-color:var(--surface-edge);
+    box-shadow:var(--surface-rest);
+  }
+  .shell :is(.opera-card,.rep-page > .ai-fold,.catalogue.card,.programme-banner,.cover-trigger,.cover-view,.art-body > img) {
+    border-radius:var(--radius-collection);
+  }
+  .shell :is(.piece-row img,.dict-title img,.gallery img,.order-line img,
+    .dict-picker button img,.yb-gallery img,.query-results img,.op-summary .opera-art) {
+    border-radius:var(--radius-cover);
+  }
+  .shell .cover-trigger img {border-radius:inherit}
+  .shell :is(input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=hidden]),
+    textarea,select,.search,.file) {border-radius:var(--radius-field)}
+  .shell dialog:not(:has(.panel:not([hidden]) .opera-detail.immersive)) {
+    border-radius:var(--radius-dialog);
+    border-color:var(--surface-edge-hover);
+    box-shadow:var(--surface-modal);
+  }
+  /* Progressive enhancement. Native radii and clipping remain the fallback. */
+  @supports (corner-shape: squircle) {
+    .shell :is(.card,.ten-cards button,.opera-card,.cover-trigger,.cover-view,
+      .piece-row img,.yb-cover,.yb-chapter,.yb-tile,.v-feature,.notebook,.ai-fold,
+      .opera-performance-card,.cr-monitor-list li,.pwm-player,.pwm-inline-form,.pwm-log-body,
+      .dict-fold,.cr-fold,.yb-fold,dialog,textarea,select,.search,input:not([type=checkbox],[type=radio],[type=range])) {
+      corner-shape:squircle;
+    }
+  }
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .shell:not([data-reduce=true]) :is(.opera-card,.ten-cards button,.cover-trigger,.yb-tile,.ac-resume) {
+    transition:border-color var(--surface-motion),box-shadow var(--surface-motion),transform var(--surface-motion);
+  }
+  .shell:not([data-reduce=true]) :is(.opera-card,.ten-cards button,.yb-tile,.ac-resume):is(:hover,:focus-within) {
+    border-color:var(--surface-edge-hover);
+    box-shadow:var(--surface-lift);
+  }
+  .shell:not([data-reduce=true]) :is(.cover-trigger img,.ten-cards img,.op-poster .opera-key) {
+    transition:transform var(--surface-motion);
+  }
+  .shell:not([data-reduce=true]) :is(.cover-trigger,.ten-cards button):hover img,
+  .shell:not([data-reduce=true]) .opera-card a:hover .opera-key {
+    transform:scale(var(--surface-zoom));
+  }
+}

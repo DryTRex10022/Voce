@@ -1,0 +1,252 @@
+/* Tenebris · Shared surfaces and controls */
+:root {
+  --bg:#0b0a09; --side:#0e0d0c; --surface:#171411; --input:#110f0d;
+  --hair:#caa17c29; --border:#493d33; --ink:#f6ebdf; --body:#e3d9cf;
+  --muted:#c0b5ac; --faint:#ae9e90; --gold:#e5bf96; --dull:#d3ac85;
+  --bronze:#d2a580; --goldfill:#d7ad85;
+  --metal:linear-gradient(112deg,#c59b75,#e3c4a4 54%,#c89d77);
+  --paper:linear-gradient(130deg,#1b1714,#121110 78%);
+  --ease:cubic-bezier(.22,.75,.22,1);
+}
+body {background:var(--bg);color:var(--body)}
+.shell :is(aside, .panel, main, dialog){scrollbar-color:#665446 var(--bg);scrollbar-width:thin}
+html {scrollbar-color:#665446 var(--bg);scrollbar-width:thin}
+.shell .card, .shell dialog, .shell :is(.ai-fold,.dict-fold,.cr-fold,.yb-fold,.notebook) {
+  background:var(--paper);border-color:var(--border);border-radius:var(--radius-panel);box-shadow:none;
+}
+.shell :is(.card-head h2, .modal-head h2, .card h2){color:var(--ink);font-family:var(--serif);font-weight:500;line-height:1.09}
+.shell :is(.card-head h2,.card h2){font-size:clamp(24px,2.1vw,34px)}
+.shell .inner h1 {font:400 var(--size-section)/1 var(--serif);letter-spacing:-.03em}
+.shell .inner .backdrop:after{background:linear-gradient(0deg,var(--bg),transparent 80%),linear-gradient(90deg,#090807ec,#0a07053b)}
+.shell .eyebrow,.shell .tools-label{color:var(--bronze);letter-spacing:.16em}
+.shell .btn{border-radius:6px;min-height:42px}
+.shell .btn.gold {background:var(--metal);color:#1c120c;border-color:transparent}
+.shell .btn.outline,.shell :is(.search,.swap) {background:#15120feb;border-color:#514337}
+.shell .swap button[aria-pressed=true],.shell .voice-tabs button[aria-pressed=true],.shell .dict-tabs button[aria-pressed=true],.shell .cr-tabs button[aria-pressed=true]{color:var(--gold);background:#35281e;border-color:#76614d}
+.shell :where(input:not([type=checkbox],[type=range],[type=radio]),select,textarea){accent-color:var(--gold);border-color:var(--border);border-radius:var(--radius-field)}
+.shell :is(.dict-row,.cr-row,.yb-row,.op-list-item,.session-row,.piece-row){border-color:var(--hair)}
+.shell :is(.ai-fold,.dict-fold,.cr-fold,.yb-fold)>summary{color:var(--ink);padding-block:12px;min-height:44px}
+.shell :is(.ai-fold,.dict-fold,.cr-fold,.yb-fold)[open]>summary{color:var(--gold);border-bottom:1px solid var(--hair);margin-bottom:14px}
+.shell :is(.notebook,.study-stack,.dict-row) :is(.notes,textarea){line-height:1.55}
+.shell :focus-visible{outline:2px solid #efc593;outline-offset:3px}
+.shell aside nav :is(a,button){min-height:40px}
+.shell .maestro{color:var(--gold);font:500 var(--size-ui) var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.shell aside .maestro .maestro-mark{display:inline-grid;place-items:center;width:20px;font-size:21px}
+.shell .home .wrap{padding-block:clamp(40px,4.6vw,80px) clamp(36px,3.8vw,66px)}
+.studio-progress{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--hair);margin:0 0 24px;padding:17px 0}
+.studio-progress button{position:relative;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:7px;min-width:0;padding:2px 22px}
+.studio-progress button:first-child{padding-left:0}
+.studio-progress button+button{border-left:1px solid var(--hair)}
+.studio-progress span{font:500 11px/1.35 var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--gold);padding-right:10px}
+.studio-progress strong{font:var(--weight-book) var(--size-stat)/1.12 var(--sans);color:var(--ink);font-variant-numeric:tabular-nums}
+.studio-progress i{position:absolute;right:15px;top:2px;font-style:normal;color:var(--bronze)}
+.shell .ten-cards button{border-radius:var(--radius-editorial)}
+.shell .ten-cards small{display:block;min-height:2.6em;font-size:clamp(10px,.8vw,13px);line-height:1.3}
+.shell main .ten-cards{margin-bottom:24px}
+.shell main .ten-cards button{min-height:clamp(184px,16vw,280px)}
+.shell main .ten-cards button b{font-size:18px;margin-top:3px}
+.shell .ten-cards button:before{background:linear-gradient(0deg,#0b0908 1%,#0b0909de 33%,#100c0900 87%)}
+/* Native dialog provides focus containment. Only the outer viewport scrolls. */
+.shell dialog:has(.panel:not([hidden]) .opera-detail.immersive) {
+  position:fixed;inset:0;margin:0;padding:0;width:100%;height:100dvh;
+  max-width:none;max-height:none;overflow:auto;overflow-x:hidden;
+  border:none;border-radius:0;background:#0c0b0c;overscroll-behavior:contain;
+}
+.shell .panel:has(.opera-detail.immersive){padding:0;max-height:none;overflow:visible}
+.shell .opera-detail.immersive{--edge:max(5vw,calc((100vw - 1540px)/2));max-height:none;overflow:visible;min-height:100dvh;padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+.shell .immersive .modal-head{position:fixed;inset:max(12px,env(safe-area-inset-top)) 18px auto auto;z-index:10;margin:0}
+.shell .immersive .modal-head button{width:44px;height:44px;border:1px solid #d5b18a44;background:#100e0cd9}
+.shell .immersive .opera-world{min-height:clamp(450px,38vw,670px);padding-block:78px 72px}
+.opera-sky>.opera-art {position:absolute;width:72%;right:0;top:50%;transform:translateY(-50%);border-radius:0;mask-image:linear-gradient(90deg,transparent,#000 42%)}
+.shell .immersive .opera-copy{width:min(50%,620px)}
+.shell .immersive .opera-copy strong{display:block;line-height:1.45;letter-spacing:.26em}
+.shell .immersive .opera-copy p{line-height:1.28;max-width:480px;font-size:clamp(18px,1.52vw,24px)}
+.shell .immersive .op-summary{margin:-50px 150px 0 0}
+.shell .immersive .op-actions{flex-wrap:wrap}
+.shell .immersive .air{bottom:6px}
+.shell .immersive .op-tabs{scroll-margin-top:68px;display:flex;gap:6px;flex-wrap:wrap;margin:15px 0 22px}
+.shell .immersive .op-tabs button{min-height:44px;flex:1 1 auto;padding:8px;color:var(--muted)}
+.shell .immersive .op-tabs button[aria-pressed=true]{color:var(--gold)}
+.shell .immersive .ten-cards button{min-height:clamp(145px,12.5vw,212px);padding:16px 24px 12px 16px}
+.shell .immersive .ten-cards small{font-size:13px;margin:6px 0 0}
+.shell .immersive .ten-cards button>.opera-art{width:100%;position:absolute;top:50%;left:0;transform:translateY(-50%);z-index:-2}
+.shell .immersive .ten-cards b{bottom:18px}
+@media(max-width:980px){
+  .studio-progress button{padding-inline:13px}
+  .studio-progress i{display:none}
+}
+@media(max-width:720px){
+  .shell .inner h1{font-size:42px}
+  .shell .home .wrap{padding-block:110px 24px}
+  .shell .home .backdrop{background-size:cover;background-position:72% center}
+  .shell .home .backdrop:after{background:linear-gradient(0deg,var(--bg),transparent 84%),linear-gradient(90deg,#08080896,transparent 95%)}
+  .shell .home .date{color:#f3dcc3;text-shadow:0 1px 5px #000}
+  .shell .home .hero-actions{margin-top:20px}
+  .shell .home .hero-actions .btn{font-size:11px;min-height:44px}
+  .studio-progress{grid-template-columns:1fr 1fr;gap:16px 0;margin-bottom:16px;padding-block:15px}
+  .studio-progress button:nth-child(odd){border:none;padding-left:0}
+  .studio-progress button{padding:0 0 0 14px;gap:4px}
+  .studio-progress span{font-size:10px;letter-spacing:.07em;padding:0}
+  .studio-progress strong{font-size:24px}
+  .shell main .ten-cards button{min-height:154px;padding:11px}
+  .shell .ten-cards small{font-size:10px;letter-spacing:.04em}
+  .shell .opera-detail.immersive{--edge:clamp(16px,5vw,32px)}
+  .shell .immersive .modal-head{right:12px}
+  .shell .immersive .opera-world{padding-top:clamp(155px,51vw,340px);min-height:0;padding-bottom:16px}
+  .shell .immersive .opera-sky{height:79vw;max-height:490px;background-position:85% top}
+  .opera-sky>.opera-art{width:100%;mask-image:none}
+  .shell .immersive .opera-sky:after{background:linear-gradient(0deg,#0c0b0c 2%,transparent 65%)}
+  .shell .immersive .opera-copy{width:100%}
+  .shell .immersive .opera-copy strong{font-size:12px}
+  .shell .immersive .opera-copy p{font-size:18px;margin:13px 0 0}
+  .shell .immersive .air{position:relative;right:auto;bottom:auto;margin-left:auto;margin-top:10px;padding:0 6px;font-size:12px;align-self:flex-end;background:transparent;color:var(--gold)}
+  .shell .immersive .opera-world{flex-direction:column}
+  .shell .immersive .op-summary{margin:-60px 110px 0 0;min-height:44px}
+  .shell .immersive .op-actions{gap:0 14px}
+  .shell .immersive .op-actions button{min-height:44px;font-size:13px}
+  .shell .immersive .op-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-block:12px 16px}
+  .shell .immersive .op-tabs button{font-size:13px;padding:4px 2px}
+  .shell .immersive .ten-cards button{padding:10px 12px;min-height:146px;font-size:20px}
+  .shell .immersive .ten-cards small{font-size:12px}
+  .shell .immersive .ten-cards b{display:none}
+  .shell .immersive .opera-world:has(.air){padding-bottom:16px}
+}
+@media(prefers-reduced-motion:reduce){.shell .immersive .op-summary{margin:0}}
+.shell[data-reduce=true] .immersive .op-summary{margin:0}
+@keyframes arrive{from{opacity:0;transform:translateY(7px)}}
+@keyframes unveil{from{opacity:.55;scale:1.025}}
+@keyframes float-art{to{translate:0 4%}}
+@media(prefers-reduced-motion:no-preference){
+ .shell:not([data-reduce=true]) :is(.banner .wrap,.page-block,.opera-copy,.studio-progress){animation:arrive .44s var(--ease)}
+ .shell:not([data-reduce=true]) :is(.ten-cards img,.opera-sky){animation:unveil .68s var(--ease)}
+ .shell:not([data-reduce=true]) :is(.studio-progress button,.ten-cards button,aside a){transition:background-color .2s,color .2s,border-color .2s,transform .28s var(--ease)}
+ @supports(animation-timeline:view()){
+   .shell:not([data-reduce=true]) .banner.home {overflow:clip}
+   .shell:not([data-reduce=true]) :is(.home .backdrop,.opera-sky>.opera-art>span){animation:float-art linear both;animation-timeline:view();animation-range:exit 0% exit 100%}
+ }
+ @media(hover:hover){
+   .shell:not([data-reduce=true]) :is(.ten-cards button,.studio-progress button):hover{transform:translateY(-2px)}
+   .studio-progress button:hover strong{color:var(--gold)}
+ }
+}
+.shell[data-reduce=true] *,.shell[data-reduce=true] *::before,.shell[data-reduce=true] *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+
+/* Catalogue lighting and image treatment. Uploaded files retain their original colours. */
+.shell .opera-card{border:1px solid var(--hair);border-radius:var(--radius-collection);overflow:hidden;background:var(--paper)}
+.shell .opera-card .op-info{padding:var(--surface-pad-collection)}
+.shell .op-poster:after{background:linear-gradient(180deg,#100d0b38,transparent 45%,#151210b5)}
+.shell .op-poster .opera-art,.shell .opera-sky>.opera-art,.ten-cards button>.opera-art{filter:saturate(.77) sepia(.1) contrast(1.05)}
+.shell .op-poster .op-year{color:var(--ink);background:#100c09d9}
+.shell .opera-sky>.opera-art{background:#100e0c}
+.shell .opera-sky:has(.opera-art):after{background:linear-gradient(0deg,#0c0b0c,transparent 45%),linear-gradient(90deg,#0c0b0c 10%,#0c0b0cbf 39%,transparent 73%)}
+.shell .ten-cards button:before{background:linear-gradient(0deg,#0c0a09 1%,#0c0a09db 34%,transparent 94%)}
+.shell .ten-cards small{min-height:2lh}
+.shell .ten-cards button>span:not(.opera-art){text-wrap:balance}
+.shell .ten-cards img{object-position:center 42%}
+.shell .piece-row img,.shell .cover-trigger img{border-radius:var(--radius-cover);outline:1px solid #e8c39b28;outline-offset:-1px}
+@media(max-width:720px){
+ .shell .opera-sky:has(.opera-art):after{background:linear-gradient(0deg,#0c0b0c 1%,#0c0b0c99 32%,transparent 76%)}
+ .shell .home .backdrop:after{background:linear-gradient(0deg,var(--bg) 1%,transparent 52%),linear-gradient(90deg,#0909099e,transparent 84%)}
+ .shell .ten-cards small{letter-spacing:.07em;font-size:10px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .shell:not([data-reduce=true]) .opera-card .op-poster{animation:unveil .55s var(--ease) backwards}
+ .shell:not([data-reduce=true]) .opera-card:nth-child(2){animation-delay:.045s}
+ .shell:not([data-reduce=true]) .opera-card:nth-child(3){animation-delay:.09s}
+ .shell:not([data-reduce=true]) .opera-card:nth-child(4){animation-delay:.135s}
+ .shell:not([data-reduce=true]) .opera-card{transition:border-color .3s var(--ease)}
+ @media(hover:hover){
+  .shell .opera-card:hover{border-color:var(--bronze)}
+  .shell .ten-cards button:hover .opera-art>span{transform:scale(1.04)}
+ }
+}
+
+/* Contain artwork motion within the viewport and keep long titles intact. */
+.shell .immersive .opera-world{overflow:clip}
+.shell .immersive .op-tabs button{min-width:0;white-space:normal;overflow-wrap:anywhere}
+.shell .immersive .modal-head{right:max(22px,env(safe-area-inset-right))}
+.shell .immersive .op-actions .inline{min-height:44px}
+.shell .immersive .op-tabs button:focus-visible,.shell aside nav :focus-visible{outline-offset:-3px}
+.shell .dict-cell .phonetic{line-height:1.75;overflow-wrap:anywhere}
+.shell :is(.dict-title,.dict-grid,.dict-stage,.ai-list){min-width:0}
+.shell .dict-cell,.shell .ai-list{color:var(--body)}
+.shell .dict-label,.shell .dict-cell small{color:var(--gold)}
+@media(max-width:720px){
+ .shell .immersive .op-tabs{grid-template-columns:1fr 1.28fr 1fr;column-gap:5px}
+ .shell .immersive .op-tabs button{text-align:center}
+ .shell .immersive .modal-head{right:max(16px,env(safe-area-inset-right))}
+ .shell .ten-cards small{min-height:3lh}
+ .shell .immersive .ten-cards small{min-height:2lh}
+ .shell .studio-progress button{min-height:48px}
+ .shell :is(.btn,.dict-tabs button,.voice-tabs button,.cr-tabs button,aside nav a,aside nav button){min-height:44px}
+ .shell .immersive .opera-facts{gap:5px 10px;line-height:1.5}
+ .shell .immersive .opera-facts span+span:before{display:none}
+ .shell .immersive .opera-facts span:not(:last-child){padding-right:10px;border-right:1px solid #ba987c66}
+}
+@media(max-width:365px){
+ .shell .immersive .op-tabs button{font-size:12px}
+ .shell .immersive .ten-cards button{font-size:18px}
+ .shell .immersive .ten-cards small{min-height:3lh}
+}
+@media(forced-colors:active){
+ .shell button[aria-pressed=true],.shell [aria-current=page]{outline:2px solid Highlight;outline-offset:-3px}
+}
+
+/* Section headers share the parent section title across subpages and locales. */
+.inner [data-section="Repertoire"] {--scene:url('/tenebris/backgrounds/repertoire.webp');--focus:63%}
+.inner [data-section="Vocal Studio"] {--scene:url('/tenebris/backgrounds/vocal-studio.webp');--focus:65%}
+.inner [data-section="Opera Lab"] {--scene:url('/tenebris/backgrounds/opera-lab.webp');--focus:49%}
+.inner [data-section="Calendar"] {--scene:url('/tenebris/backgrounds/calendar.webp');--focus:42%}
+.inner [data-section="Career"] {--scene:url('/tenebris/backgrounds/career.webp');--focus:41%}
+.inner [data-section="Academy"] {--scene:url('/tenebris/backgrounds/academy.webp');--focus:57%}
+.inner [data-section="Opera World"] {--scene:url('/tenebris/backgrounds/opera-world.webp');--focus:39%}
+.inner [data-section="Achievements"] {--scene:url('/tenebris/backgrounds/achievements.webp');--focus:55%}
+.inner [data-section="Artist Yearbook"] {--scene:url('/tenebris/backgrounds/artist-yearbook.webp');--focus:58%}
+.shell .inner .backdrop[data-section] {
+  inset:0 0 -18px;
+  overflow:hidden;
+  background:var(--bg);
+}
+.shell .inner .backdrop[data-section]::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:var(--scene) 82% var(--focus)/cover no-repeat;
+}
+.shell .inner .backdrop[data-section]::after {
+  background:linear-gradient(0deg,var(--bg),transparent 30%),
+    linear-gradient(90deg,#090807d9,#09080794 33%,transparent 71%);
+}
+.shell .inner .wrap {
+  min-height:clamp(226px,21vw,356px);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding-block:40px;
+  text-shadow:0 2px 12px #080604;
+}
+@media(max-width:720px){
+  .shell .inner .wrap{min-height:clamp(174px,47vw,246px);padding-block:26px 32px;justify-content:flex-end}
+  .shell .inner .backdrop[data-section]::after{
+    background:linear-gradient(0deg,var(--bg),#0b090890 23%,transparent 75%),
+      linear-gradient(90deg,#090807c9,transparent 90%);
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  .shell:not([data-reduce=true]) .inner .backdrop[data-section]::before{
+    animation:unveil .68s var(--ease);
+    transform-origin:80% center;
+  }
+}
+
+/* Panoramic catalogue artwork. Tosca keeps its original cover and hero framing. */
+.opera-key{display:block;width:50px;aspect-ratio:1;object-fit:cover;object-position:80% center;border-radius:8px;flex-shrink:0}
+.op-poster .opera-key{position:absolute;inset:0;width:100%;height:100%;border-radius:0;transition:transform .35s var(--ease)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+}
+.shell .immersive .opera-sky[data-panoramic]{background-position:78% 32%}
+@media(max-width:720px){
+ .shell .immersive .opera-sky[data-panoramic]{background-position:89% top}
+ .shell .immersive .opera-sky[data-panoramic]::after{background:linear-gradient(0deg,#0c0b0c 2%,#0c0b0ca8 29%,transparent 65%)}
+}
+

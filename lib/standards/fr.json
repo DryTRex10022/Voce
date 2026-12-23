@@ -1,0 +1,109 @@
+{
+  "version": "1.0-draft",
+  "status": "pending_owner_approval",
+  "purpose": "Classical sung diction; reference-constrained transcription, not a complete phonetic engine",
+  "strict_mode": true,
+  "output": {
+    "preserve_original_lines": true,
+    "ipa_brackets": true,
+    "show_source_per_segment": true,
+    "allow_manual_edit": true,
+    "preserve_original_source_ipa": true
+  },
+  "verification_labels": [
+    "exact_reference_match",
+    "dictionary_verified",
+    "rule_derived",
+    "manual_approved",
+    "needs_review"
+  ],
+  "missing_evidence": "Return null IPA for unresolved segments, with reason and alternatives only if supported by an approved source. Never label inferred output dictionary_verified.",
+  "context": {
+    "required_when_relevant": [
+      "neighboring_words",
+      "word_stress",
+      "morphology",
+      "score_syllables",
+      "phrase_breaks"
+    ],
+    "corrections": "Store approved correction with word, context, source, profile version and date; do not generalize a contextual correction automatically."
+  },
+  "normalization": {
+    "encoding": "UTF-8",
+    "unicode": "NFC",
+    "legacy_pdf_glyphs": "Reject private-use characters in imported IPA until visually checked and mapped to standard Unicode. Keep original source separately."
+  },
+  "language": "French",
+  "sources": [
+    {
+      "id": "fr_chart",
+      "file": "French-Charts.pdf",
+      "pages": "1–7",
+      "role": "primary reference"
+    }
+  ],
+  "priority": {
+    "lexical": "approved chart example or rule; otherwise needs_review",
+    "conflict": "flag inconsistent rules/examples; no outside fallback without approval"
+  },
+  "format": {
+    "syllable_separator": ".",
+    "primary_stress": null,
+    "length": null,
+    "r_initial": "r",
+    "r_medial_final": "ɾ"
+  },
+  "rules": [
+    [
+      "fr_chart",
+      1,
+      "Maintain the chart distinctions a/ɑ and e/ɛ; select vowels according to context and listed exceptions."
+    ],
+    [
+      "fr_chart",
+      2,
+      "In sung mode consider final mute e as [ə]; determine realization from score and phrasing. Do not copy the spoken setting."
+    ],
+    [
+      "fr_chart",
+      2,
+      "Distinguish verbal -ent from other -ent endings using grammar."
+    ],
+    [
+      "fr_chart",
+      3,
+      "Keep o/ɔ, ø/œ and nasal ɑ̃/ɛ̃/ɔ̃/œ̃ distinct; do not merge into modern colloquial categories."
+    ],
+    [
+      "fr_chart",
+      3,
+      "Distinguish glides j, w, ɥ from syllabic vowels; consult score for sung syllabification."
+    ],
+    [
+      "fr_chart",
+      4,
+      "Liaison consonants depend on spelling and context; use only supported combinations, not automatic linking before every vowel."
+    ],
+    [
+      "fr_chart",
+      5,
+      "h muet permits linking; h aspiré blocks linking. Require verified lexical classification."
+    ],
+    [
+      "fr_chart",
+      5,
+      "For sung r use initial trill and medial/final tap per chart rule; chart examples with inconsistent notation require review."
+    ],
+    [
+      "fr_chart",
+      6,
+      "Distinguish silent final consonants, exceptions and liaison; s/x can become [z] in permitted liaison."
+    ]
+  ],
+  "review_queue": [
+    "Full contextual liaison grammar and enchaînement are not exhaustively specified.",
+    "Chart contains inconsistent examples (including r notation and que); require approval rather than inventing corrections.",
+    "No complete French song with approved line-by-line IPA supplied yet.",
+    "Musical setting may override default schwa and syllable treatment."
+  ]
+}

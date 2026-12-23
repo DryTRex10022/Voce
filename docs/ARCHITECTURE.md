@@ -1,0 +1,8 @@
+# VOCE architecture
+- Full-stack React / TypeScript App Router on Vinext/Vite + Worker: app/, worker/, components/, hooks/. Source assets in public/, fonts and licensing alongside.
+- D1 binding DB; schema and migrations in db/ and drizzle/. Auxiliary SQL in lib/study-sql.ts, edition-storage.ts, server.ts and lyrics-service.ts. R2 BUCKET stores owner-scoped uploads. Stable composite keys and optimistic revisions in lib/server.ts. Native backup and restore support in lib/backup.ts and restore.ts. No actual owner data is included.
+- MCP: app/mcp and lib/mcp*.ts. Site-scoped owner authorization is intentionally unconfigured: rebind only after selecting the new owner. Owner-only media, draft changes and reference retrieval. 
+- IPA and translations: lib/standard.ts, standard-engine.ts, guided-ipa.ts, ipa-draft.ts, diction.ts, lib/standards/*.json, lib/study-engine.ts, study-openrouter.ts, study-schema.ts; app/diction*, standards.tsx, piece-workspace-text.tsx. Keep approved corrections and distinct draft/verification statuses.
+- AI: lib/ai-availability.ts is false, lib/router-policy.ts and study-openrouter.ts. OPENROUTER_API_KEY provision separately; do not activate without approval.
+- Library: public lib/operas.json, opera-performances.json, tosca-profile.json and edition.ts plus four optional edition tables. Imported originals reside in private storage and are not source.
+- Design: app/nocturne.css, typography.css, tenebris*.css, controls.css, surfaces.css, sidebar.css; app/artwork.tsx, opera-hero.tsx and public/tenebris/. Preserve responsive, reduced-motion and caption/contrast behavior.

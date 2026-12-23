@@ -1,0 +1,15 @@
+interface:
+  display_name: high end visual design
+  short_description: 'Use when designing expensive agency-grade interfaces with premium
+    fonts, spatial rhythm, soft depth, and fluid
+
+    microinteractions.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Tenebris Design
+  short_description: Keep VOCE styling consistent and usable
+  default_prompt: Use $tenebris-design. Apply the existing Tenebris design system
+    to this VOCE screen.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

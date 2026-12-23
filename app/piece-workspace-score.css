@@ -1,0 +1,232 @@
+/* Canonical piece score workspace: controls inherit the Tenebris scale. */
+.piece-score-workspace {
+  container: score-workspace / inline-size;
+  min-inline-size: 0;
+  color: var(--body);
+}
+.piece-score-workspace :is(h3, p) { margin: 0; overflow-wrap: anywhere; }
+.score-workspace-empty {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 12px;
+  min-block-size: clamp(200px, 30vh, 300px);
+  text-align: center;
+  padding: clamp(16px, 4vw, 36px);
+  border-radius: var(--radius-panel, 16px);
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+}
+.score-workspace-empty > svg { color: var(--gold); }
+.score-workspace-empty h3, .score-companion-content h3, .score-edition-form h3 {
+  color: var(--ink);
+  font: 500 1.65rem/1.1 var(--serif);
+}
+.score-workspace-empty > p { color: var(--muted); line-height: 1.45; }
+.score-workspace-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.score-edition-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(110px, .34fr) auto;
+  align-items: end;
+  gap: 9px;
+}
+.score-edition-bar label { display: grid; min-inline-size: 0; gap: 4px; }
+.score-edition-bar label select, .score-compare-select select { inline-size: 100%; }
+.score-caption, .score-credit {
+  color: var(--muted);
+  font: 400 .875rem/1.4 var(--sans);
+}
+.piece-score-workspace .score-credit { margin-block: 8px 0; }
+.score-disclosure { min-inline-size: 0; position: relative; }
+.score-disclosure > summary, .score-marks > summary {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  min-height: 44px;
+  padding: 6px 12px;
+  color: var(--ink);
+  font-size: .875rem;
+  list-style: none;
+  border-radius: var(--control-radius, 12px);
+  border: 1px solid var(--hair);
+}
+.score-disclosure > summary::-webkit-details-marker, .score-marks > summary::-webkit-details-marker { display: none; }
+.score-disclosure[open] > summary, .score-marks[open] > summary {
+  background: var(--control-active);
+  color: var(--gold);
+}
+.score-disclosure-content {
+  position: absolute;
+  inset-inline-end: 0;
+  inset-block-start: calc(100% + 6px);
+  z-index: 4;
+  min-inline-size: min(247px, 75vw);
+  display: grid;
+  padding: 8px;
+  border-radius: var(--radius-panel, 14px);
+  border: 1px solid var(--surface-edge);
+  background: var(--panel, #211d19);
+  box-shadow: var(--shadow);
+}
+.score-disclosure-content :is(a, button) { padding-inline: 8px; text-align: start; justify-content: start; }
+.score-disclosure-content :is(a, button):hover { background: var(--control-active); }
+.score-edition-form {
+  display: grid;
+  gap: 12px;
+  margin-block: 14px;
+  padding: 16px;
+  border: 1px solid var(--surface-edge);
+  border-radius: var(--radius-panel, 14px);
+  background: var(--surface);
+}
+.score-edition-form .score-workspace-actions { justify-content: start; }
+.score-edition-inputs {
+  display: grid;
+  min-inline-size: 0;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+}
+.score-edition-inputs .field { min-inline-size: 0; }
+.score-split-controls, .score-split-width, .score-mobile-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.score-split-controls { margin-block: 9px 0; }
+.score-split-width { margin-inline-start: auto; font-size: .8rem; color: var(--muted); }
+.score-split-width input { width: 110px; accent-color: var(--gold); }
+.score-mobile-switch { display: none; }
+.score-mobile-switch button[aria-pressed=true] { color: var(--gold); background: var(--control-active); }
+.score-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  min-inline-size: 0;
+  margin-block-start: 12px;
+}
+.score-split.is-split {
+  grid-template-columns: minmax(0, var(--score-width)) minmax(0, 1fr);
+}
+.score-split > div { min-inline-size: 0; }
+.score-pdf-view {
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-panel, 14px);
+  background: var(--surface);
+  color: var(--body);
+}
+.score-pdf-view:fullscreen { border-radius: 0; margin: 0; }
+.score-pdf-view:fullscreen .score-paper-window { height: auto; flex: 1; }
+.score-pdf-toolbar, .score-toolbar-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.score-pdf-toolbar { padding: 6px; justify-content: space-between; }
+/* Wrap between groups first; allow wrapping inside a group only in a narrow pane. */
+.score-pdf-toolbar .score-toolbar-group { flex: 0 0 auto; max-inline-size: 100%; }
+.shell .score-pdf-toolbar .score-toolbar-group select { width: auto; inline-size: auto; }
+.score-toolbar-group .iconbtn { min-inline-size: 44px; min-block-size: 44px; }
+.score-toolbar-group :is(input, select) { min-block-size: 40px; }
+.score-toolbar-group input { inline-size: 3.2rem; text-align: center; padding-inline: 4px; }
+.score-toolbar-group > span { font-size: .875rem; color: var(--muted); white-space: nowrap; padding-inline: 2px; }
+.score-paper-window {
+  block-size: clamp(290px, 48dvh, 640px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  min-width: 0;
+  padding: 12px;
+  background: color-mix(in srgb, var(--surface) 40%, #100e0c);
+}
+.score-paper {
+  position: relative;
+  margin-inline: auto;
+  background: #fff;
+}
+.score-paper > canvas { display: block; width: 100%; height: 100%; }
+.score-paper[data-drawing=true] { cursor: crosshair; touch-action: none; }
+.score-highlight { position: absolute; pointer-events: none; background: rgba(253, 201, 49, .43); outline: 1px solid rgba(226, 151, 24, .65); }
+.score-mark-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  align-items: center;
+  padding: 6px 10px;
+}
+.piece-score-workspace .inline { min-block-size: 44px; }
+.score-mark-tools > :is(p, .score-mark-editor) { flex: 0 0 100%; }
+.score-status { color: var(--muted); padding: 8px 10px; }
+.score-error { color: var(--danger, #f8a293); }
+.score-marks { flex: 1 1 185px; min-inline-size: 0; }
+.score-marks ul { padding: 0; margin: 6px 0; list-style: none; }
+.score-marks li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  border-block-end: 1px solid var(--hair);
+}
+.score-marks li button:first-child { display: block; text-align: start; overflow-wrap: anywhere; }
+.score-mark-editor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 8px;
+}
+.score-mark-editor > label { flex: 1 1 155px; }
+.score-companion-content {
+  color: var(--body);
+  background: var(--surface);
+  border-radius: var(--radius-panel, 14px);
+  max-block-size: clamp(350px, 57dvh, 700px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: clamp(16px, 2.5vw, 28px);
+}
+.piece-score-workspace .score-companion-content h3 { margin-block: 0 12px; }
+.piece-score-workspace .score-companion-content p { margin-block-end: 10px; line-height: 1.55; white-space: pre-wrap; }
+.score-compare-select { margin-block-end: 8px; }
+@container score-workspace (max-width: 660px) {
+  .score-split-width { display: none; }
+  .score-mobile-switch { display: flex; }
+  .score-split.is-split { grid-template-columns: minmax(0, 1fr); }
+  .score-split.is-split[data-visible=score] .score-companion-pane,
+  .score-split.is-split[data-visible=companion] .score-primary-pane { display: none; }
+}
+@container score-workspace (max-width: 418px) {
+  .score-edition-bar { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+  .score-edition-bar label:first-child { grid-column: 1 / -1; }
+  .score-toolbar-group .iconbtn { min-inline-size: 44px; }
+  .score-paper-window { block-size: clamp(280px, 50dvh, 590px); }
+  .score-pdf-toolbar { gap: 2px 6px; padding: 4px; }
+}
+.score-linked-preview { min-inline-size: 0; }
+.score-linked-preview iframe {
+  display: block;
+  width: 100%;
+  height: clamp(280px, 48dvh, 640px);
+  border: 0;
+  border-radius: var(--radius-panel, 14px);
+  background: var(--surface);
+}
+.score-linked-preview > .score-workspace-actions { margin-block-start: 10px; }
+.piece-score-workspace select {
+  padding-inline-end: 29px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position: calc(100% - 15px) center, calc(100% - 10px) center;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+.shell .score-pdf-toolbar .iconbtn {
+  min-inline-size: 44px;
+  min-block-size: 44px;
+}

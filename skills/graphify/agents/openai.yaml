@@ -1,0 +1,17 @@
+interface:
+  display_name: graphify
+  short_description: 'Use for VOCE architecture, dependency tracing, locating code
+    and maintaining a local
+
+    Graphify graph, or explicit Graphify requests. Use only if CLI is available; otherwise
+
+    targeted source search.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

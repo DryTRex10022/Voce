@@ -1,0 +1,354 @@
+/* Nocturne: unified presentation layer. The underlying data, record controls,
+   file URLs and existing routes remain canonical. All artwork is display-only. */
+.shell.tenebris-edition.nocturne {
+  --nocturne-black:#0c0a08;
+  --nocturne-surface:#14110f;
+  --nocturne-raised:#1c1713;
+  --nocturne-line:#393027;
+  --nocturne-paper:#f1e7db;
+  --nocturne-muted:#bbaea0;
+  --nocturne-gold:#cea478;
+  --nocturne-gold-hover:#e3bd93;
+  --nocturne-burgundy:#56272e;
+  --nocturne-space-1:4px;
+  --nocturne-space-2:8px;
+  --nocturne-space-3:12px;
+  --nocturne-space-4:16px;
+  --nocturne-space-5:24px;
+  --nocturne-space-6:32px;
+  --nocturne-space-7:48px;
+  --nocturne-field:12px;
+  --nocturne-card:20px;
+  --nocturne-panel:24px;
+  --nocturne-dialog:28px;
+  --nocturne-rail:32px;
+  --nocturne-press:100ms;
+  --nocturne-control:190ms;
+  --nocturne-nav:220ms;
+  --nocturne-reveal:260ms;
+  --nocturne-ease:cubic-bezier(.22,.68,.28,1);
+  --nocturne-grade:saturate(.87) contrast(1.035) brightness(.93);
+  --nocturne-thumb:52px;
+  --edition-type:Inter,'Voce IPA',system-ui,sans-serif;
+  --sans:var(--edition-type);
+  --edition-base:var(--nocturne-black);
+  --edition-panel:var(--nocturne-surface);
+  --edition-ink:var(--nocturne-paper);
+  --edition-muted:var(--nocturne-muted);
+  --edition-fill:var(--nocturne-gold);
+  --edition-focus:var(--nocturne-gold-hover);
+  --edition-edge:var(--nocturne-line);
+  --edition-tone:#cea47816;
+  --bg:var(--edition-base);--side:var(--nocturne-surface);
+  --surface:var(--edition-panel);--input:var(--nocturne-raised);
+  --ink:var(--edition-ink);--body:#ded3c7;--muted:var(--edition-muted);
+  --faint:#a99a8b;--gold:var(--nocturne-gold-hover);--bronze:var(--nocturne-gold);
+  --goldfill:var(--nocturne-gold);--dull:#b68d69;
+  --border:var(--nocturne-line);--hair:#393027a8;--paper:var(--edition-panel);
+  --glass-ink:var(--edition-ink);--glass-muted:var(--edition-muted);
+  --glass-bronze:var(--nocturne-gold);--glass-solid:var(--nocturne-surface);
+  --glass-chrome:#14110ff5;--glass-line:var(--nocturne-line);
+  --glass-frame:var(--nocturne-panel);--glass-item-inset:0px;
+  --glass-shade:none;--glass-highlight:#cea47825;
+  --surface-edge:#393027b8;--surface-edge-hover:#a98765;
+  --surface-lift:none;--studio-hairline:inset 0 0 0 1px var(--surface-edge);
+  --radius-editorial:var(--nocturne-dialog);--radius-collection:var(--nocturne-card);
+  --radius-panel:var(--nocturne-panel);--radius-field:var(--nocturne-field);
+  --radius-dialog:var(--nocturne-dialog);
+  --control-square:44px;--control-height:44px;--control-track:var(--nocturne-surface);
+  --control-active:#30251d;--control-track-radius:999px;
+  --ease:var(--nocturne-ease);--studio-motion:var(--nocturne-control) var(--nocturne-ease);
+  --rail-radius:var(--nocturne-rail);--rail-selected:#30251d;--rail-hover:#cea47812;
+  --rail-pad:12px;--rail-group:24px;--rail-heading:12px;--rail-row:44px;
+  --rail-gap:4px;--rail-icon-gap:12px;--rail-width:248px;--rail-float:12px;
+  --px:clamp(20px,3vw,48px);
+  --size-overview:clamp(3.5rem,5.7vw,5.8rem);
+  --size-section:clamp(2.8rem,4.7vw,4.8rem);
+  color:var(--edition-ink);
+  background:var(--edition-base);
+  font-family:var(--sans);
+}
+.shell.nocturne[data-appearance=charcoal] {
+  --nocturne-black:#1a1613;--nocturne-surface:#211c18;--nocturne-raised:#29221d;
+  --nocturne-line:#504035;
+}
+.shell.nocturne :is(.home,.inner) h1,
+.shell.nocturne :is(.card-head h2,.card h2,.modal-head h2,.edition-section-heading h2,.pw-hero h2,.edition-feature-piece h3,.op-info h2,.op-info h3) {
+  font-family:var(--serif);font-weight:400;letter-spacing:-.025em;line-height:1.04;
+  color:var(--edition-ink);overflow-wrap:anywhere;
+}
+.shell.nocturne :is(h2,h3) {font-family:var(--serif);font-weight:400;letter-spacing:-.018em}
+.shell.nocturne :is(button,input,textarea,select,nav,table,summary,kbd,.tag,.eyebrow,.tools-label) {font-family:var(--sans)}
+.shell.nocturne .home h1 {font-size:var(--size-overview);max-width:10.5em;margin:12px 0 0}
+.shell.nocturne .home h1 em{font-style:italic;color:var(--nocturne-gold);font-weight:400}
+.shell.nocturne .inner h1{font-size:var(--size-section);margin:8px 0 0}
+.shell.nocturne .date{font-size:.77rem;letter-spacing:.13em;color:var(--nocturne-gold)}
+.shell.nocturne .edition-intro{font:400 1rem/1.55 var(--sans);color:var(--body);max-width:37ch;margin-top:17px}
+.shell.nocturne .edition-strip {position:relative;z-index:2;min-height:64px;color:var(--muted)}
+.shell.nocturne .studio-utilities button:first-child{box-shadow:none;background:transparent}
+.shell.nocturne .home .wrap{min-height:clamp(402px,36vw,523px);padding-block:26px 36px;justify-content:center;position:relative}
+.shell.nocturne .inner .wrap{min-height:clamp(216px,19vw,286px);padding-block:32px 28px;justify-content:flex-end}
+.shell.nocturne .home .hero-actions{margin-top:24px;gap:10px}
+.shell.nocturne .home .hero-actions .btn {min-height:46px;font-size:.875rem;letter-spacing:normal}
+.shell.nocturne .banner .backdrop{inset:0;animation:none!important;transform:none!important}
+.shell.nocturne .home .backdrop{
+  background:var(--edition-base) url('/tenebris/nocturne/art-10.webp') 71% 48%/cover no-repeat;
+}
+/* Do not color-filter the approved master. Only reading layers and crop change. */
+.shell.nocturne .home .backdrop::after{
+  background:linear-gradient(0deg,var(--edition-base),transparent 30%),
+    linear-gradient(90deg,var(--edition-base) 0%,#0c0a08df 14%,#0c0a0860 43%,transparent 68%);
+}
+.shell.nocturne .inner [data-section="Repertoire"]{--scene:url('/tenebris/nocturne/art-1.webp');--nocturne-focus:73% 10%}
+.shell.nocturne .inner [data-section="Vocal Studio"]{--scene:url('/tenebris/nocturne/art-2.webp');--nocturne-focus:79% 22%}
+.shell.nocturne .inner [data-section="Opera Lab"]{--scene:url('/tenebris/nocturne/art-3.webp');--nocturne-focus:79% 20%}
+.shell.nocturne .inner [data-section="Calendar"]{--scene:url('/tenebris/nocturne/art-4.webp');--nocturne-focus:86% 22%}
+.shell.nocturne .inner [data-section="Achievements"]{--scene:url('/tenebris/nocturne/art-5.webp');--nocturne-focus:83% 18%}
+.shell.nocturne .inner [data-section="Academy"]{--scene:url('/tenebris/nocturne/art-6.webp');--nocturne-focus:84% 20%}
+.shell.nocturne .inner [data-section="Career"]{--scene:url('/tenebris/nocturne/art-7.webp');--nocturne-focus:83% 16%}
+.shell.nocturne .inner [data-section="Opera World"]{--scene:url('/tenebris/nocturne/art-8.webp');--nocturne-focus:82% 18%}
+.shell.nocturne .inner [data-section="Artist Yearbook"]{--scene:url('/tenebris/nocturne/art-9.webp');--nocturne-focus:80% 18%}
+.shell.nocturne .inner .backdrop[data-section]::before{
+  background:var(--scene) var(--nocturne-focus,80% 20%)/cover no-repeat;
+  animation:none;transform:none;
+}
+.shell.nocturne .inner .backdrop[data-section]::after{
+  background:linear-gradient(0deg,var(--edition-base) 0%,transparent 42%),
+    linear-gradient(90deg,var(--edition-base) 0%,#0c0a08cb 25%,#0c0a0850 50%,transparent 78%);
+}
+.shell.nocturne #studio-nav{
+  background:var(--nocturne-surface);border:1px solid var(--surface-edge);
+  box-shadow:none;backdrop-filter:none;border-radius:var(--nocturne-rail);
+}
+.shell.nocturne #studio-nav .aside-head{justify-content:center;padding:24px 12px 14px;border:0;background:var(--nocturne-surface)}
+.shell.nocturne #studio-nav .brand,.shell.nocturne .mobile-header .brand{
+  font:400 1.8rem/1 var(--serif);letter-spacing:.16em;color:var(--gold);gap:10px;
+}
+.shell.nocturne #studio-nav .brand img{width:32px;height:36px;margin:0}
+.shell.nocturne #studio-nav .fold{top:5px;right:5px;width:32px;height:32px;min-width:32px;min-height:32px}
+.shell.nocturne #studio-nav .tools-label{padding-inline:16px;margin-block:24px 12px;color:var(--nocturne-muted);text-transform:none;font:.75rem/1.35 var(--sans);letter-spacing:.02em}
+.shell.nocturne #studio-nav :is(nav a,nav button,.finder){font:400 .875rem/1.2 var(--sans);letter-spacing:0;border-radius:999px;padding-inline:16px}
+.shell.nocturne #studio-nav .finder{background:transparent}
+.shell.nocturne #studio-nav .aside-body::before{border-radius:999px;transition:transform var(--nocturne-nav) var(--nocturne-ease)}
+.shell.nocturne #studio-nav nav a[aria-current=page]{font-weight:650;color:var(--nocturne-paper);background:transparent;border:0}
+.shell.nocturne #studio-nav .aside-gap{min-height:24px}
+.shell.nocturne #studio-nav .user{border-top:1px solid var(--surface-edge);margin-top:12px;padding:12px 4px 16px}
+.shell.nocturne.compact-rail #studio-nav .brand{font-size:0;gap:0}
+.shell.nocturne.compact-rail #studio-nav .fold{position:static}
+.shell.nocturne.compact-rail #studio-nav :is(nav a,nav button,.finder){padding-inline:0;justify-content:center}
+.shell.nocturne .nocturne-mobile-nav{display:none}
+
+/* Data-driven overview: practice first, shortcuts after the customizable workspace. */
+.shell.nocturne .studio-progress{background:var(--edition-panel);margin-bottom:26px;padding:6px;box-shadow:none;border:1px solid var(--surface-edge);border-radius:var(--nocturne-panel)}
+.shell.nocturne .studio-progress > button{padding:12px 16px;gap:5px}
+.shell.nocturne .studio-progress > button + button{border-left:1px solid var(--surface-edge)}
+.shell.nocturne .studio-progress .progress-label{font-size:.8rem;color:var(--muted);font-weight:400}
+.shell.nocturne .studio-progress > button > strong{font:600 clamp(1.2rem,1.9vw,1.63rem)/1.2 var(--sans)}
+.shell.nocturne .dashboard{gap:16px}
+.shell.nocturne .dashboard > .card,.shell.nocturne .page-block > .card:not(.catalogue){
+  padding:clamp(16px,1.75vw,24px);background:var(--edition-panel);border:1px solid var(--surface-edge);
+  border-radius:var(--nocturne-panel);box-shadow:none;
+}
+.shell.nocturne .card-head h2,.shell.nocturne .card h2{font-size:clamp(1.75rem,2.4vw,2.2rem)}
+.shell.nocturne .dashboard .card .piece-row{border-radius:var(--nocturne-field);padding-block:9px}
+.shell.nocturne .nocturne-plan-progress{width:100%;height:4px;border:0;border-radius:999px;appearance:none;background:var(--nocturne-raised);color:var(--gold);margin-block:5px 13px}
+.nocturne-plan-progress::-webkit-progress-bar{background:var(--nocturne-raised);border-radius:999px}
+.nocturne-plan-progress::-webkit-progress-value{background:var(--nocturne-gold);border-radius:999px}
+.nocturne-plan-progress::-moz-progress-bar{background:var(--nocturne-gold);border-radius:999px}
+.shell.nocturne .tasks button{min-height:44px;border-radius:12px}
+.shell.nocturne .edition-shortcuts{margin-top:28px}
+.shell.nocturne .edition-shortcuts .ten-cards button{min-height:clamp(150px,17vw,224px);border:1px solid var(--surface-edge);border-radius:var(--nocturne-card);box-shadow:none}
+.shell.nocturne .edition-shortcuts .ten-cards span{font:400 clamp(1.45rem,2vw,2rem)/1.1 var(--serif)}
+.shell.nocturne .edition-shortcuts .ten-cards small{font:.8rem/1.35 var(--sans);color:var(--muted)}
+.shell.nocturne .edition-shortcuts .ten-cards img{object-position:72% 20%}
+
+/* Content surfaces have visual grouping, but no nested double-bezel or ornamental boxes. */
+.shell.nocturne :is(.card,.notebook,.ai-fold,.dict-fold,.cr-fold,.yb-fold,.pwm-section,.cr-feature,.cr-monitor,.v-feature,.yb-chapter,.editorial section){
+  border-color:var(--surface-edge);box-shadow:none;background-color:var(--edition-panel)
+}
+.shell.nocturne :is(.card,.notebook,.ai-fold,.dict-fold,.cr-fold,.yb-fold){border-radius:var(--nocturne-panel)}
+.shell.nocturne :is(.ai-fold,.dict-fold,.cr-fold,.yb-fold)[open]>summary{border-color:var(--surface-edge)}
+.shell.nocturne :is(.piece-row,.session-row,.dict-row,.cr-row,.yb-row,.op-list-item,.programme-row){border-color:var(--surface-edge)}
+.shell.nocturne .rep-page>.catalogue.card{background:none;border:0;padding:0}
+.shell.nocturne .rep-page>.catalogue .list-switch{border:0;padding-block:0 12px}
+.shell.nocturne .rep-page .edition-collection{gap:16px}
+.shell.nocturne .rep-page .edition-collection.has-featured{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.shell.nocturne .edition-collection-list{border-radius:var(--nocturne-card);background:var(--edition-panel);padding:8px;min-width:0}
+.shell.nocturne .rep-page .programme-row{padding:4px 6px}
+.shell.nocturne .rep-page .piece-row{min-height:70px;border-radius:var(--nocturne-field)}
+.shell.nocturne .edition-feature-piece,.shell.nocturne .opera-performance-card{padding:0;border:1px solid var(--surface-edge);border-radius:var(--nocturne-card);background:var(--edition-panel);box-shadow:none;overflow:hidden}
+.shell.nocturne .edition-feature-piece img{border-radius:0;height:clamp(140px,16vw,245px);object-position:center 42%}
+.shell.nocturne .edition-feature-piece>div{padding:18px}
+.shell.nocturne .edition-feature-piece h3{font-size:clamp(1.6rem,2.2vw,2.1rem)}
+.shell.nocturne .edition-feature-piece .btn{width:100%;justify-content:center;background:var(--nocturne-gold);color:#1b120b}
+.shell.nocturne .opera-card{padding:0;border:1px solid var(--surface-edge);border-radius:var(--nocturne-card);box-shadow:none;background:var(--edition-panel);overflow:hidden}
+.shell.nocturne .opera-card .op-poster{border-radius:0}
+.shell.nocturne .opera-card .op-info{padding:14px}
+.shell.nocturne .opera-card .op-info h2{font:400 clamp(1.35rem,1.8vw,1.8rem)/1.1 var(--serif);letter-spacing:-.02em}
+.shell.nocturne .opera-card .op-poster .opera-key{object-position:76% 32%}
+.shell.nocturne .opera-performance-art{border-radius:var(--nocturne-card) var(--nocturne-card) 0 0}
+.shell.nocturne .opera-performance-body{padding:16px}
+/* Consistent display grade. No mutation of uploaded sources, score/recording media or exports. */
+.shell.nocturne :is(.piece-row img,.edition-feature-piece>img,.op-poster .opera-key,.op-poster .opera-art,.pw-art img,.cover-trigger img,.list-tabs button img){
+  filter:var(--nocturne-grade);
+}
+.shell.nocturne .nocturne-opera-feature{
+  position:relative;isolation:isolate;display:flex;align-items:flex-end;
+  min-height:clamp(220px,23vw,300px);overflow:hidden;border-radius:var(--nocturne-dialog);
+  border:1px solid var(--surface-edge);padding:clamp(18px,3vw,32px);margin:16px 0 22px;
+  background:var(--edition-panel);
+}
+.nocturne-opera-feature>img,.nocturne-opera-feature::before{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.nocturne-opera-feature>img{object-fit:cover;object-position:78% 20%}
+.nocturne-opera-feature::before{content:'';z-index:-1;background:linear-gradient(90deg,#0c0a08f2,#0c0a08ae 30%,transparent 70%),linear-gradient(0deg,#0c0a08b0,transparent 60%)}
+.nocturne-opera-feature>div{max-width:64%}
+.nocturne-opera-feature small{font:400 .75rem/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.shell.nocturne .nocturne-opera-feature h2{font:700 clamp(3rem,5.7vw,5.2rem)/.98 var(--display);transform:scaleX(.66);transform-origin:left;text-transform:uppercase;letter-spacing:-.045em;margin:8px 0 12px}
+.nocturne-opera-feature p{color:var(--body);font-size:.9rem;margin-bottom:14px}
+.shell.nocturne .nocturne-opera-feature .btn{display:inline-flex;align-items:center}
+
+/* The original approved Tenebris Display uses a condensed horizontal transform.
+   Fit to container and wrap by word, including Cyrillic and European accents. */
+.shell.nocturne .immersive .opera-name{
+  font:700 min(var(--size-display),var(--fit,25cqi))/var(--leading-display) var(--display);
+  text-transform:uppercase;letter-spacing:var(--tracking-display);transform:scaleX(.66);
+  transform-origin:left;width:145%;text-wrap:balance;overflow-wrap:anywhere;
+}
+.shell.nocturne .immersive .opera-copy p{font:400 clamp(1.18rem,1.65vw,1.55rem)/1.36 var(--serif);color:var(--edition-ink);max-width:48ch}
+.shell.nocturne .immersive .opera-world{min-height:clamp(445px,46vw,665px);padding-block:70px 72px}
+.shell.nocturne .immersive .opera-copy{width:min(50%,620px)}
+.shell.nocturne .immersive .opera-sky{background-position:78% 30%}
+.shell.nocturne .immersive .opera-sky::after{background:linear-gradient(0deg,#0c0b0c 0%,transparent 26%),linear-gradient(90deg,#0c0b0cee,#0c0b0cbb 25%,#0c0b0c40 53%,transparent 79%)}
+.shell.nocturne .immersive .op-tabs{background:transparent;border:0;box-shadow:none}
+.shell.nocturne .immersive .op-tabs button{min-height:44px;padding:8px 12px}
+.shell.nocturne .immersive .op-tabs button[aria-pressed=true]{background:var(--control-active);color:var(--ink)}
+
+/* One consistent control geometry. Keep list rows, sliders, text editors and
+   large panels in their native structural role. */
+.shell.nocturne :is(.btn,.iconbtn,.round,.segmented>button,.pw-tabs button,.op-tabs button,.list-switch button){border-radius:999px;min-height:44px}
+.shell.nocturne :is(.btn,.iconbtn,.segmented>button){transition:transform var(--nocturne-press) var(--nocturne-ease),background-color var(--nocturne-control) var(--nocturne-ease),color var(--nocturne-control) var(--nocturne-ease)}
+.shell.nocturne .btn.gold{background:var(--nocturne-gold);color:#1b120b;box-shadow:none}
+.shell.nocturne .btn.outline{color:var(--edition-ink);background:var(--edition-panel);border:1px solid var(--surface-edge);box-shadow:none}
+.shell.nocturne .iconbtn{background:transparent;box-shadow:none}
+.shell.nocturne :is(.segmented,.pw-tabs,.list-switch .segmented){background:var(--edition-panel);box-shadow:none;border:1px solid var(--surface-edge);border-radius:999px}
+.shell.nocturne .segmented::before{box-shadow:none;transition:transform var(--nocturne-nav) var(--nocturne-ease),opacity var(--nocturne-control) var(--nocturne-ease)}
+.shell.nocturne .segmented[data-selected]>button[aria-pressed=true]{color:var(--edition-ink)}
+.shell.nocturne :is(input:not([type]),input:is([type=text],[type=search],[type=email],[type=url],[type=number],[type=date],[type=time]),textarea,select,.search):not([hidden]){
+  background:var(--nocturne-surface);border-color:var(--nocturne-line);border-radius:var(--nocturne-field);color:var(--edition-ink);
+}
+.shell.nocturne :is(input,textarea)::placeholder{color:var(--nocturne-muted);opacity:1}
+.shell.nocturne :is(button,a,summary,input,select,textarea):focus-visible{outline:2px solid var(--nocturne-gold-hover);outline-offset:3px}
+.shell.nocturne dialog:not(:has(.panel:not([hidden]) :is(.opera-detail.immersive,.piece-workspace))){
+  background:var(--nocturne-surface);border:1px solid var(--surface-edge);border-radius:var(--nocturne-dialog);box-shadow:none;
+}
+.shell.nocturne .modal-head h2{font-size:clamp(1.9rem,3vw,2.5rem)}
+.shell.nocturne .piece-workspace .pw-top{background:var(--nocturne-surface);backdrop-filter:none}
+.shell.nocturne :is(.pw-hero,.pw-top,.pwm-section,.reader,.editorial,.notebook){min-width:0;overflow-wrap:anywhere}
+.shell.nocturne .piece-workspace .pw-art{border-radius:var(--nocturne-card)}
+.shell.nocturne :is(.plot,.reader,.editorial,.notes){max-width:100%}
+.shell.nocturne .flow-list button{font-family:var(--serif);font-weight:400;border-color:var(--surface-edge)}
+.shell.nocturne .clock-float{bottom:22px}
+@media (hover:hover) and (pointer:fine){
+  .shell.nocturne .btn.gold:hover{background:var(--nocturne-gold-hover)}
+  .shell.nocturne :is(.btn.outline,.iconbtn):hover{background:var(--nocturne-raised);color:var(--edition-ink)}
+  .shell.nocturne :is(.opera-card,.edition-shortcuts .ten-cards button):hover{border-color:var(--surface-edge-hover);box-shadow:none}
+}
+/* Pin artwork instead of running parallax and scroll entrances. Only a short
+   optional opacity/transform reveal for cinematic navigation, not routine form work. */
+.shell.nocturne :is(.banner,.home .backdrop,.inner .backdrop::before){animation:none}
+.shell.nocturne .embers i {box-shadow:none}
+.shell.nocturne .embers b {animation:none;opacity:.38}
+.shell.nocturne .ten-cards img,.shell.nocturne .op-poster .opera-key{transition:transform var(--nocturne-reveal) var(--nocturne-ease)}
+@media(min-width:951px){
+  .shell.nocturne{--rail:248px}
+  .shell.nocturne.compact-rail{--rail:92px}
+  .shell.nocturne #studio-nav {inset:12px auto 12px 12px;width:calc(var(--rail) - 24px)}
+  .shell.nocturne .home .backdrop {inset:0 0 0 0}
+}
+@media(min-width:721px) and (max-width:950px){
+  .shell.nocturne .home .wrap{min-height:425px}
+  .shell.nocturne .home .backdrop{background-position:72% center}
+  .shell.nocturne .home .backdrop::after{background:linear-gradient(0deg,var(--edition-base),transparent 30%),linear-gradient(90deg,#0c0a08e0 0%,#0c0a085d 43%,transparent 73%)}
+  .shell.nocturne .inner .backdrop[data-section]::before{background-position:var(--nocturne-focus)}
+  .shell.nocturne .immersive .opera-sky{background-position:88% 24%}
+  .shell.nocturne .rep-page .edition-collection.has-featured{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+}
+@media(max-width:950px){
+  .shell.nocturne .mobile-header{background:var(--nocturne-surface);border:1px solid var(--surface-edge);box-shadow:none;min-height:56px;backdrop-filter:none}
+  .shell.nocturne .mobile-header .brand{font-size:1.5rem}
+  .shell.nocturne .nocturne-mobile-nav {
+    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;inset:auto 0 0;
+    z-index:4;padding:5px 8px max(5px,env(safe-area-inset-bottom));background:#14110ffa;
+    border-top:1px solid var(--surface-edge);gap:3px;
+  }
+  .shell.nocturne .nocturne-mobile-nav :is(a,button){min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 2px;text-align:center;gap:3px;min-width:0;color:var(--muted);border-radius:20px;font:.7rem/1.2 var(--sans);overflow-wrap:anywhere}
+  .shell.nocturne .nocturne-mobile-nav a[aria-current=page]{background:var(--control-active);color:var(--gold)}
+  .shell.nocturne .nocturne-mobile-nav :focus-visible{outline-offset:-2px}
+  .shell.nocturne #studio-main{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+  .shell.nocturne .clock-float{bottom:calc(76px + env(safe-area-inset-bottom))}
+  .shell.nocturne:has(#studio-nav.open) .nocturne-mobile-nav{visibility:hidden}
+}
+@media(max-width:720px){
+  .shell.nocturne{--px:17px;--size-overview:clamp(2.95rem,10vw,4.25rem);--size-section:clamp(2.65rem,9.5vw,4rem);--nocturne-panel:20px;--nocturne-card:18px}
+  .shell.nocturne .home .wrap{min-height:385px;padding-block:60px 24px;justify-content:flex-end}
+  .shell.nocturne .home .backdrop{background-position:70% 30%;background-size:cover}
+  .shell.nocturne .home .backdrop::after{background:linear-gradient(0deg,var(--edition-base),#0c0a08df 15%,#0c0a0888 32%,transparent 60%),linear-gradient(90deg,#0c0a08f2 0%,#0c0a08ba 32%,#0c0a0870 58%,transparent 93%)}
+  .shell.nocturne .home h1{font-size:var(--size-overview)}
+  .shell.nocturne .inner .wrap{min-height:205px;padding-block:25px 22px}
+  .shell.nocturne .inner .backdrop[data-section]::before{background-position:85% 20%;background-size:cover}
+  .shell.nocturne .inner .backdrop[data-section]::after{background:linear-gradient(0deg,var(--edition-base),transparent 38%),linear-gradient(90deg,#0c0a08ed,#0c0a087a 52%,transparent 96%)}
+  .shell.nocturne .studio-progress{padding:4px;margin-bottom:20px}
+  .shell.nocturne .studio-progress > button{padding:12px 9px;min-height:76px}
+  .shell.nocturne .studio-progress > button:nth-child(odd){border:none}
+  .shell.nocturne .studio-progress > button:nth-child(n+3){border-top:1px solid var(--surface-edge)}
+  .shell.nocturne .studio-progress .progress-label{font-size:.75rem}
+  .shell.nocturne .rep-page .edition-collection.has-featured{grid-template-columns:minmax(0,1fr)}
+  .shell.nocturne .nocturne-opera-feature{min-height:242px}
+  .nocturne-opera-feature>img{object-position:92% center}
+  .shell.nocturne .immersive .opera-world{min-height:0;padding:clamp(205px,68vw,335px) var(--edge) 18px}
+  .shell.nocturne .immersive .opera-copy{width:100%}
+  .shell.nocturne .immersive .opera-sky{height:clamp(360px,100vw,570px);max-height:none;background-position:92% top}
+  .shell.nocturne .immersive .opera-sky:not([data-panoramic]){background-position:97% 12%}
+  .shell.nocturne .immersive .opera-sky::after{background:linear-gradient(0deg,#0c0b0c 0%,#0c0b0cdd 18%,#0c0b0c64 44%,transparent 81%),linear-gradient(90deg,#0c0b0c4d,transparent 80%)}
+  .shell.nocturne .immersive .opera-name{font-size:min(clamp(3.4rem,15.8vw,6.8rem),var(--fit,25cqi));line-height:.98;margin:9px 0 12px}
+  .shell.nocturne .immersive .opera-copy p{font-size:1.22rem}
+  .shell.nocturne .immersive .op-summary{margin:0;min-height:0}
+  .shell.nocturne .immersive .op-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:4px;scrollbar-width:thin;padding:4px;max-width:100%}
+  .shell.nocturne .immersive .op-tabs button{flex:none;white-space:nowrap;max-width:none;font:.82rem/1.35 var(--sans)}
+  .shell.nocturne .voice-tabs.segmented{border-radius:24px}
+  .shell.nocturne :is(input,textarea,select):not([type=checkbox],[type=radio],[type=range]){font-size:16px}
+  .shell.nocturne .edition-shortcuts .ten-cards span{font-size:1.5rem}
+  .shell.nocturne .edition-shortcuts .ten-cards small{font-size:.76rem}
+}
+@media(max-width:355px){
+  .shell.nocturne{--px:13px;--size-overview:clamp(2.65rem,10vw,3rem)}
+  .shell.nocturne .home .hero-actions .btn{padding-inline:11px;font-size:.8rem}
+  .shell.nocturne .nocturne-mobile-nav :is(a,button){font-size:.63rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .shell.nocturne *, .shell.nocturne *::before,.shell.nocturne *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+.shell.nocturne[data-reduce=true] *, .shell.nocturne[data-reduce=true] *::before,.shell.nocturne[data-reduce=true] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(prefers-contrast:more){
+  .shell.nocturne{--nocturne-line:#997b5e;--nocturne-muted:#e0d5c6;--surface-edge:#997b5e}
+}
+@media(prefers-reduced-transparency:reduce){
+  .shell.nocturne .nocturne-mobile-nav{background:var(--nocturne-surface)}
+}
+
+/* Match the rail indicator to the approved pill geometry even before measurements settle. */
+.shell.nocturne #studio-nav .aside-body:has(a.active)::before{background:var(--rail-selected)}
+.shell.nocturne #studio-nav .aside-body:not([style*="--capsule-y"]) a.active{background:var(--rail-selected)}
+
+/* Second visual pass: short single entrance for each view, no delayed action or
+   scroll parallax. Use a stronger reading layer on the phone composition. */
+.shell.nocturne .rep-page>.voice-tabs>button{flex:1 1 0;min-width:0;justify-content:center}
+.shell.nocturne .rep-page .search,.shell.nocturne .op-search,.shell.nocturne .op-filters select{border-radius:var(--nocturne-field)}
+.shell.nocturne .immersive .opera-sky>.opera-art>span{animation:none!important;translate:none!important}
+@keyframes nocturne-enter{from{opacity:.82;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@keyframes nocturne-art-reveal{from{opacity:.88}to{opacity:1}}
+@media (prefers-reduced-motion:no-preference){
+ .shell.nocturne:not([data-reduce=true]) :is(.banner .wrap,.page-block,.opera-copy,.studio-progress){animation:nocturne-enter var(--nocturne-nav) var(--nocturne-ease)}
+ .shell.nocturne:not([data-reduce=true]) :is(.opera-sky,.ten-cards img,.opera-card .op-poster){animation:nocturne-art-reveal var(--nocturne-reveal) var(--nocturne-ease);animation-delay:0s}
+}
+@media (max-width:480px){.shell.nocturne .rep-page>.voice-tabs>button{font-size:.77rem;padding-inline:5px}}

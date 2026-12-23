@@ -1,0 +1,265 @@
+/* A web interpretation of WWDC25's separation of content and controls.
+   VOCE keeps its own artwork, dark surfaces and bronze action color. */
+.shell.tenebris-glass {
+  --glass-ink: #f5ebe1;
+  --glass-muted: #c4b8ac;
+  --glass-bronze: #d3aa86;
+  --glass-line: #c4a48845;
+  --glass-highlight: #edd7c827;
+  --glass-solid: #201a17;
+  --glass-chrome: #1d1714e8;
+  --glass-shade: 0 14px 42px #05030266, inset 0 1px 0 var(--glass-highlight);
+  --glass-item-inset: 10px;
+  --glass-frame: 32px;
+  --glass-tight: 15px;
+  --glass-inner: calc(var(--glass-frame) - var(--glass-item-inset));
+  --glass-control: 44px;
+  --glass-pill: calc(var(--glass-control) / 2);
+  --rail-radius: var(--glass-frame);
+  --rail-float: 12px;
+  --rail-selected: #d3aa8626;
+  --edition-ink: var(--glass-ink);
+  --edition-muted: var(--glass-muted);
+  --edition-fill: var(--glass-bronze);
+  --edition-edge: var(--glass-line);
+  --surface-edge: #be9e802e;
+  --radius-editorial: var(--glass-frame);
+  --radius-collection: var(--glass-frame);
+  --radius-panel: 26px;
+  --radius-dialog: var(--glass-frame);
+  --radius-field: 12px;
+  --control-track: #211a17;
+  --control-active: #c9a48329;
+}
+.shell.tenebris-glass #studio-nav,
+.shell.tenebris-glass .mobile-header,
+.shell.tenebris-glass .piece-workspace .pw-top {
+  background: var(--glass-solid);
+  border: 1px solid var(--glass-line);
+  box-shadow: var(--glass-shade);
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .shell.tenebris-glass #studio-nav,
+  .shell.tenebris-glass .mobile-header,
+  .shell.tenebris-glass .piece-workspace .pw-top {
+    background: var(--glass-chrome);
+    -webkit-backdrop-filter: blur(20px) saturate(115%);
+    backdrop-filter: blur(20px) saturate(115%);
+  }
+}
+.shell.tenebris-glass #studio-nav :is(nav a,nav button,.finder) {
+  border-radius: var(--glass-tight);
+}
+.shell.tenebris-glass #studio-nav .aside-body::before {border-radius:var(--glass-tight)}
+.shell.tenebris-glass #studio-nav .finder {background:#fff8ee0c}
+.shell.tenebris-glass .edition-strip {min-height:56px;border:0;color:var(--glass-muted)}
+.shell.tenebris-glass .edition-label {border:0;padding:0;color:var(--glass-bronze)}
+.shell.tenebris-glass .banner .date {gap:0;letter-spacing:.13em}
+.shell.tenebris-glass .banner .date::before {display:none}
+.shell.tenebris-glass :is(.home,.inner) h1 {
+  font-weight:645;letter-spacing:-.068em;text-wrap:balance;
+}
+.shell.tenebris-glass .home .wrap {min-height:clamp(423px,41vw,565px)}
+.shell.tenebris-glass .home .hero-actions {gap:10px}
+.shell.tenebris-glass .home .hero-actions .btn {min-height:48px;border-radius:999px}
+.shell.tenebris-glass .home .hero-actions .btn.outline {
+  background:#15110fad;border-color:var(--glass-line);color:var(--glass-ink);
+}
+.shell.tenebris-glass .home .hero-actions .btn.outline:hover {background:#3a2a21}
+.shell.tenebris-glass .edition-section-heading {padding-top:0;border-top:0}
+.shell.tenebris-glass .edition-section-heading h2 {margin-top:0}
+.shell.tenebris-glass .edition-shortcuts .ten-cards {gap:clamp(9px,1.35vw,22px);margin-bottom:26px}
+.shell.tenebris-glass .edition-shortcuts .ten-cards > button {
+  min-height:clamp(155px,17vw,235px);padding:clamp(14px,1.9vw,25px);
+  border-radius:var(--glass-frame);box-shadow:none;
+}
+.shell.tenebris-glass .edition-shortcuts .ten-cards span {line-height:1.13}
+.shell.tenebris-glass .studio-progress {border-block:1px solid var(--surface-edge);padding-block:12px}
+.shell.tenebris-glass .studio-progress > button {justify-content:flex-start;padding-top:13px}
+.shell.tenebris-glass .dashboard > .card {background:none;border-radius:0}
+.shell.tenebris-glass :is(.card-head,.pw-top-inner,.op-info,.cr-feature) h2 {text-wrap:balance}
+.shell.tenebris-glass :is(.list-switch,.segmented,.pw-tabs) {
+  --control-track:#211a17;
+  --control-active:#c9a4832e;
+}
+.shell.tenebris-glass :is(.list-switch,.pw-tabs,.op-tabs) button {border-radius:var(--glass-tight)}
+.shell.tenebris-glass .opera-card {
+  padding:var(--glass-item-inset);background:var(--edition-panel);border-radius:var(--glass-frame);
+}
+.shell.tenebris-glass .opera-card .op-poster {border-radius:var(--glass-inner)}
+.shell.tenebris-glass .opera-card .op-info {padding:12px 9px 10px}
+.shell.tenebris-glass .edition-feature-piece {
+  padding:var(--glass-item-inset);border-radius:var(--glass-frame);
+}
+.shell.tenebris-glass .edition-feature-piece img {border-radius:var(--glass-inner)}
+.shell.tenebris-glass .edition-feature-piece > div {padding:14px 9px 8px}
+.shell.tenebris-glass .opera-performance-card {
+  padding:var(--glass-item-inset);border-radius:var(--glass-frame);
+  background:var(--edition-panel);box-shadow:none;
+}
+.shell.tenebris-glass .opera-performance-art {border-radius:var(--glass-inner)}
+.shell.tenebris-glass .opera-performance-body {padding:11px 8px 8px}
+.shell.tenebris-glass .opera-performance-actions {gap:8px}
+.shell.tenebris-glass .opera-performance-actions .btn {border-radius:var(--glass-tight)}
+.shell.tenebris-glass .opera-performance-actions .btn.gold {border-radius:var(--glass-pill)}
+.shell.tenebris-glass .cr-monitor-list li {border-radius:var(--glass-tight);box-shadow:none}
+.shell.tenebris-glass .cr-row + .cr-row {border-radius:0}
+.shell.tenebris-glass dialog:not(:has(.panel:not([hidden]) :is(.opera-detail.immersive,.piece-workspace))) {
+  background:linear-gradient(145deg,#28211c,#191513 80%);
+}
+.shell.tenebris-glass dialog::backdrop {background:#090604bd;backdrop-filter:none}
+.shell.tenebris-glass .piece-workspace .pw-top {border-width:0 0 1px;box-shadow:none}
+.shell.tenebris-glass .piece-workspace .pw-art {border-radius:var(--glass-inner)}
+.shell.tenebris-glass .piece-workspace .pw-practice {border-radius:var(--glass-pill)}
+@media (min-width:951px) {
+  .shell.tenebris-glass {--rail:clamp(231px,18.3vw,274px)}
+  .shell.tenebris-glass.compact-rail {--rail:96px}
+  .shell.tenebris-glass #studio-nav {
+    inset:var(--rail-float) auto var(--rail-float) var(--rail-float);
+    width:calc(var(--rail) - 2 * var(--rail-float));border-radius:var(--glass-frame);
+  }
+  .shell.tenebris-glass.compact-rail #studio-nav {border-radius:26px}
+  .shell.tenebris-glass #studio-nav .aside-head {padding-block:17px 9px}
+  .shell.tenebris-glass #studio-nav .tools-label {margin-top:16px}
+  .shell.tenebris-glass .banner .backdrop {inset-inline-start:calc(-1 * var(--rail))}
+  .shell.tenebris-glass .banner .backdrop::after {
+    background:linear-gradient(0deg,var(--edition-base),transparent 68%),
+      linear-gradient(90deg,var(--edition-base) 1%,#0b0908dc 19%,#0b0908b9 42%,#0b090820 80%);
+  }
+}
+@media (max-width:950px) {
+  .shell.tenebris-glass .mobile-header {
+    position:sticky;z-index:3;top:max(8px,env(safe-area-inset-top));
+    margin:10px clamp(8px,2.4vw,25px) 0;padding-inline:8px;min-height:56px;height:auto;
+    border-radius:29px;gap:6px;isolation:isolate;
+  }
+  .shell.tenebris-glass .mobile-header .iconbtn {margin:0}
+  .shell.tenebris-glass .mobile-header > button:nth-child(2) {min-height:44px}
+  .shell.tenebris-glass #studio-nav {border-radius:var(--glass-frame)}
+  .shell.tenebris-glass .home .wrap {min-height:clamp(352px,55vw,480px)}
+  .shell.tenebris-glass #studio-main :is(button,a,input,select,summary) {scroll-margin-top:76px}
+}
+@media (max-width:480px) {
+  .shell.tenebris-glass {--glass-frame:26px;--glass-item-inset:8px}
+  .shell.tenebris-glass .edition-shortcuts .ten-cards > button {min-height:129px;padding:12px}
+  .shell.tenebris-glass .mobile-header .brand {font-size:1.35rem}
+  .shell.tenebris-glass .home .hero-actions .btn {padding-inline:13px}
+  .shell.tenebris-glass .opera-card .op-info {padding-inline:5px}
+}
+@media (prefers-contrast:more), (prefers-reduced-transparency:reduce) {
+  .shell.tenebris-glass {--glass-chrome:#201a17;--glass-line:#ae917c;--glass-muted:#e7d8cb}
+  .shell.tenebris-glass :is(#studio-nav,.mobile-header,.piece-workspace .pw-top) {
+    -webkit-backdrop-filter:none;backdrop-filter:none;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .shell.tenebris-glass :is(#studio-nav,.mobile-header,.ten-cards img,.opera-key) {transition:none}
+}
+.shell.tenebris-glass[data-reduce=true] :is(#studio-nav,.mobile-header,.ten-cards img,.opera-key) {transition:none}
+/* Keep the brand and sidebar controls visible while the section list scrolls. */
+.shell.tenebris-glass #studio-nav {scroll-padding-top:72px}
+.shell.tenebris-glass #studio-nav .aside-head {
+  position:sticky;top:0;z-index:1;background:var(--glass-solid);
+  border-bottom:1px solid var(--surface-edge);
+}
+
+/* Shared studio chrome, grouped surfaces and controls */
+.shell.tenebris-glass {
+  --glass-frame:26px;
+  --glass-tight:16px;
+  --radius-panel:22px;
+  --radius-dialog:28px;
+  --rail-radius:34px;
+  --studio-hairline:inset 0 0 0 1px var(--surface-edge);
+  --studio-motion:190ms cubic-bezier(.22,.68,.28,1);
+  --studio-inset:clamp(14px,1.55vw,24px);
+}
+.shell.tenebris-glass #studio-nav {border-radius:var(--rail-radius)}
+.shell.tenebris-glass #studio-nav :is(nav a,nav button,.finder),
+.shell.tenebris-glass #studio-nav .aside-body::before {border-radius:999px}
+.shell.tenebris-glass #studio-nav .tools-label {
+  font-size:.75rem;letter-spacing:.025em;text-transform:none;color:var(--glass-muted);font-weight:620
+}
+.shell.tenebris-glass #studio-nav nav a[aria-current=page] {color:var(--glass-ink);font-weight:650}
+.shell.tenebris-glass #studio-nav nav a[aria-current=page] svg {color:var(--glass-bronze)}
+.shell.tenebris-glass .edition-strip {min-height:64px;font-size:.875rem}
+.studio-path,.studio-utilities,.studio-utilities button {
+  display:flex;align-items:center;gap:8px;min-width:0
+}
+.studio-path button,.studio-utilities button {
+  min-height:44px;border-radius:999px;color:var(--glass-muted);font-weight:550;
+  transition:background var(--studio-motion),color var(--studio-motion)
+}
+.studio-utilities button:first-child {padding-inline:15px;background:var(--edition-panel);box-shadow:var(--studio-hairline)}
+.studio-path svg,.studio-utilities svg {color:var(--glass-bronze);flex-shrink:0}
+.studio-path button:hover,.studio-utilities button:hover {color:var(--glass-ink);background:var(--edition-tone)}
+.shell.tenebris-glass :is(.home,.inner) h1 {letter-spacing:-.05em;line-height:1.04}
+.shell.tenebris-glass .home .wrap {min-height:clamp(355px,34vw,492px);padding-block:40px}
+.shell.tenebris-glass .inner .wrap {min-height:clamp(185px,19vw,275px);padding-block:32px}
+.shell.tenebris-glass .studio-progress {
+  border:0;padding:6px;gap:4px;border-radius:var(--glass-frame);
+  background:var(--edition-panel);box-shadow:var(--studio-hairline)
+}
+.shell.tenebris-glass .studio-progress > button {
+  align-items:flex-start;justify-content:center;text-align:start;padding:14px var(--studio-inset);
+  border-radius:calc(var(--glass-frame) - 6px);gap:9px;min-width:0;
+  transition:background var(--studio-motion)
+}
+.shell.tenebris-glass .studio-progress > button .progress-label {
+  display:flex;align-items:center;gap:7px;order:-1;padding:0;text-decoration:none;
+  font-size:.815rem;line-height:1.32;font-weight:550
+}
+.shell.tenebris-glass .studio-progress .progress-label svg {flex:none;color:var(--glass-bronze)}
+.shell.tenebris-glass .studio-progress > button > strong {
+  font-size:clamp(1.25rem,2.1vw,1.95rem);font-variant-numeric:tabular-nums;letter-spacing:-.035em
+}
+.shell.tenebris-glass .studio-progress > button:is(:hover,:focus-visible) {background:var(--edition-tone)}
+.shell.tenebris-glass .studio-progress > button:focus-visible {outline:2px solid var(--edition-focus);outline-offset:-2px}
+.shell.tenebris-glass .studio-progress > button:focus-visible .progress-label {outline:none}
+.shell.tenebris-glass .dashboard {gap:clamp(12px,1.5vw,22px)}
+.shell.tenebris-glass .dashboard > .card,
+.shell.tenebris-glass .page-block > .card:not(.catalogue) {
+  background:var(--edition-panel);border:0;box-shadow:var(--studio-hairline);
+  padding:var(--studio-inset);border-radius:var(--radius-panel)
+}
+.shell.tenebris-glass :is(.card-head,.edition-section-heading) h2 {letter-spacing:-.032em}
+.shell.tenebris-glass :is(.btn,.opera-performance-actions .btn,.segmented button,.pw-tabs button,.op-tabs button,.list-switch button) {
+  border-radius:999px
+}
+.shell.tenebris-glass :is(.btn,.iconbtn,.segmented button) {
+  transition:background-color var(--studio-motion),color var(--studio-motion),transform var(--studio-motion),box-shadow var(--studio-motion)
+}
+.shell.tenebris-glass .btn.gold {box-shadow:inset 0 1px 0 var(--glass-highlight);font-weight:650}
+.shell.tenebris-glass .btn.outline {background-color:var(--edition-tone);border-color:transparent}
+.shell.tenebris-glass :is(.btn,.iconbtn):enabled:active {transform:scale(.97)}
+.shell.tenebris-glass :is(input:not([type]),input:is([type=text],[type=search],[type=email],[type=url],[type=number],[type=date]),textarea,select):not([hidden]) {
+  border-radius:var(--radius-field);border-color:var(--glass-line);caret-color:var(--glass-bronze)
+}
+.shell.tenebris-glass :is(input,textarea,select):focus-visible,
+.shell.tenebris-glass :is(.studio-utilities,.studio-path) button:focus-visible {
+  outline:2px solid var(--edition-focus);outline-offset:2px
+}
+.shell.tenebris-glass dialog:not(:has(.panel:not([hidden]) :is(.opera-detail.immersive,.piece-workspace))) {
+  background:var(--glass-solid);border-radius:var(--radius-dialog);
+  box-shadow:var(--glass-shade),var(--studio-hairline)
+}
+@media (max-width:950px) {
+  .shell.tenebris-glass .mobile-header {min-height:54px}
+  .shell.tenebris-glass .home .wrap {min-height:335px;padding-block:32px}
+  .shell.tenebris-glass .inner .wrap {min-height:173px}
+}
+@media (max-width:600px) {
+  .shell.tenebris-glass {--glass-frame:22px;--studio-inset:14px}
+  .shell.tenebris-glass .studio-progress > button {padding:12px 9px;justify-content:flex-start}
+  .shell.tenebris-glass .studio-progress > button .progress-label {font-size:.77rem;gap:5px}
+  .shell.tenebris-glass .studio-progress > button > strong {margin-top:auto}
+  .shell.tenebris-glass .home .hero-actions {flex-wrap:wrap}
+  .shell.tenebris-glass .inner .wrap {padding-block:25px;min-height:145px}
+}
+@media (prefers-reduced-motion:reduce) {
+  .shell.tenebris-glass {--studio-motion:0s}
+  .shell.tenebris-glass :is(.btn,.iconbtn):enabled:active {transform:none}
+}
+.shell.tenebris-glass[data-reduce=true] {--studio-motion:0s}
+.shell.tenebris-glass[data-reduce=true] :is(.btn,.iconbtn):enabled:active {transform:none}
+.shell.tenebris-glass .studio-utilities .iconbtn {width:44px;height:44px;min-height:44px;justify-content:center}

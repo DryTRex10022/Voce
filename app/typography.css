@@ -1,0 +1,97 @@
+/* Tenebris type roles. The display face uses the original Tosca horizontal scale. */
+@font-face {
+  font-family: 'Tenebris Display';
+  src: url('/fonts/DMSans_700Bold.woff') format('woff');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter.ttf') format('truetype');
+  font-weight: 400 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Bold.ttf') format('truetype');
+  font-weight: 600 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Voce IPA';
+  src: url('/fonts/DejaVuSans.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url(/fonts/CormorantGaramond_400Regular.woff) format('woff');
+  font-weight: 400 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url(/fonts/CormorantGaramond_400Regular_Italic.woff) format('woff');
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url(/fonts/CormorantGaramond_700Bold.woff) format('woff');
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --phonetics: 'Inter', 'Voce IPA', sans-serif;
+  --sans: var(--phonetics);
+  --serif: 'Cormorant Garamond', var(--sans);
+  --display: 'Tenebris Display', var(--sans);
+  --size-overview: clamp(3.625rem,5.75vw,6.625rem);
+  --size-section: clamp(2.75rem,5vw,5.125rem);
+  --size-heading: clamp(1.72rem,2.1vw,2.15rem);
+  --size-subhead: 1.54rem;
+  --size-body: 1rem;
+  --size-ui: .9375rem;
+  --size-nav: .8125rem;
+  --size-label: .75rem;
+  --size-stat: clamp(1.5rem,2.15vw,2.125rem);
+  --size-display: clamp(4.75rem,10.4vw,10rem);
+  --weight-book: 400;
+  --weight-bold: 700;
+  --tracking-display: -.045em;
+  --tracking-heading: -.03em;
+  --tracking-nav: .075em;
+  --leading-body: 1.5;
+  --leading-ui: 1.4;
+  --leading-heading: 1.08;
+  --leading-display: .98;
+}
+:where(button, input, select, textarea, table, nav, dialog, output, summary) {
+  font-family: var(--sans);
+}
+:where(blockquote, q, h4, h5, h6) {font-family: var(--serif)}
+:where(table, output, time, input[type=number]), .shell :is(.v-stats,.facts,.capture,.voice-summary) {
+  font-variant-numeric: tabular-nums;
+}
+/* Size to available copy width before the original .66 horizontal transform. */
+.shell .immersive .opera-copy {container-type:inline-size}
+.shell .immersive .opera-name {
+  font: var(--weight-bold) min(var(--size-display),var(--fit,25cqi))/var(--leading-display) var(--display);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-display);
+  transform: scaleX(.66);
+  transform-origin: left;
+  width: 145%;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.shell .opera-name.fit-compact {--fit:20cqi}
+.shell .opera-name.fit-medium {--fit:16cqi}
+.shell .opera-name.fit-wide {--fit:11.5cqi}
+@media (max-width:720px) {
+  :root {--size-display:clamp(3.5rem,17vw,5.75rem)}
+  .shell .immersive .opera-name {margin:6px 0 10px}
+  .shell :is(input,textarea,select):not([type=checkbox],[type=radio],[type=range]) {
+    font-size: max(16px,1rem);
+  }
+}

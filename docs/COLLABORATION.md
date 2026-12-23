@@ -1,0 +1,14 @@
+# Business Workspace development rules
+## Ownership and access
+The owner controls membership, runtime data, design approval, billing, secrets, and release authorization. Editors may work on assigned source tasks using synthetic test data; editor status in a workspace is not an entitlement to owner-only runtime records or MCP actions. Confirm actual Business Sites sharing/role capabilities in the destination UI; do not assume project collaboration is automatic. Do not forward the complete archive to other editors. Share source, instructions and cleared artwork only; keep storage/database backups in the owner's restricted location. Never place secrets or runtime data in Git, chat prompts, test fixtures or team logs.
+
+## Workflow
+1. Owner assigns a task with scope, acceptance criteria, impacted pages and no-go requirements. Record it in a shared issue list.
+2. Developers start from the same recorded baseline and branch off the new workspace's canonical repository if supported. Otherwise serialize edits through one assigned editor; never edit one Site checkout simultaneously.
+3. Before editing, inspect current HEAD and related contracts; claim modules and coordinate overlapping files. Use small commits with one purpose. Rebase or merge the current baseline before handing off; resolve conflicts in discussion rather than replacing others' changes.
+4. Preserve design tokens, existing English/localized content, source artwork, motion/reduced-motion, typography and all stored data. Use reusable current components. Retain the origin of changes and test failures.
+5. Run targeted isolated checks, TypeScript and production build. Broader regression for changes to auth, schema, files, MCP, AI, typography, routing or shared UI. Acceptance requires working behavior, no lost data, no unauthorized external calls, and no new critical or major regression. Check accessibility and narrow/wide layouts when UI changes.
+6. A second developer reviews diff, security and tests; owner resolves ambiguous product choices, destructive changes, architecture, privacy and spending. One release manager merges and records exact commit/version and previous rollback. Do not publish without owner authorization; deploy only the reviewed saved version, privately. Recheck access and core read-only flows; roll back critical failures.
+7. Save a compact report with task, commit, tests, genuine limitations, and next action. Use efficient-development and ponytail for narrow scope, no screenshots unless needed. Use caveman for concise communication; never omit security/verification caveats. Use graphify/OmniRoute only when independently available and authorized. RTK not available here.
+
+Before sharing source with developers, review any source-embedded personal seed/default content, references and artwork rights. Do not treat this exact personal snapshot as an anonymized template.
