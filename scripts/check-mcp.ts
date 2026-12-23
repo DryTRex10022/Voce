@@ -115,7 +115,7 @@ const bundle = await createBundle(
 )
 assert.equal((await openBundle(bundle)).files.get('photo/photo')?.blob.type, 'image/png')
 const active = rows.find((x) => x.kind === 'piece' && x.id === p.id)
-assert(active)
+assert(active?.kind === 'piece')
 active.ipa = 'Manual'
 active.studyText = { ...active.studyText, 'literal-ru': 'Original' }
 const res = await run('add_resource', {
